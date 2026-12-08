@@ -2,7 +2,7 @@
 
 # Link & maintenance report
 
-Checked 2026-12-02. 1 dead links · 4 archived projects · 21 projects without a push in 2+ years.
+Checked 2026-12-08. 2 dead links · 5 archived projects · 20 projects without a push in 2+ years.
 
 Links that fail on two weekly checks in a row are marked *broken* on the website. Please fix the URL or mark the resource `status: archived`.
 
@@ -10,7 +10,8 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 
 | Resource | URL | HTTP | Failed checks |
 |---|---|---|---|
-| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 5 |
+| `offensive/apisec-university` | https://www.apisecuniversity.com/ | 402 | 1 |
+| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 6 |
 
 ## Archived repositories
 
@@ -20,6 +21,7 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 | `ai-security/pyrit` | https://github.com/Azure/PyRIT |
 | `offensive/havoc` | https://github.com/HavocFramework/Havoc |
 | `offensive/injuredandroid` | https://github.com/B3nac/InjuredAndroid |
+| `offensive/thc-hydra` | https://github.com/vanhauser-thc/thc-hydra |
 
 ## No push in 2+ years
 
@@ -32,7 +34,6 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 | `defensive/splunk-boss-of-the-soc-v3-dataset` | https://github.com/splunk/botsv3 | 2020-06-18 |
 | `defensive/swiftonsecurity-sysmon-config` | https://github.com/SwiftOnSecurity/sysmon-config | 2024-07-03 |
 | `defensive/the-threathunting-project` | https://github.com/ThreatHuntingProject/ThreatHunting | 2021-11-17 |
-| `ics-ot/grfics-v2` | https://github.com/Fortiphyd/GRFICSv2 | 2023-04-21 |
 | `ics-ot/ics-pcap` | https://github.com/automayt/ICS-pcap | 2020-01-03 |
 | `offensive/allaboutbugbounty` | https://github.com/daffainfo/AllAboutBugBounty | 2023-09-08 |
 | `offensive/android-insecurebankv2` | https://github.com/dineshshetty/Android-InsecureBankv2 | 2024-04-17 |
