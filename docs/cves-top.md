@@ -9,1002 +9,1002 @@ Priority: **P1** patch immediately · **P2** this week · **P3** on schedule. �
 | # | Priority | CVE | Vulnerability | Vendor / product | CVSS | EPSS | 🔒 | Intel |
 |---|---|---|---|---|---|---|---|---|
 | 1 | P1 | [CVE-2025-53770](../data/cves/2025/CVE-2025-53770.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 2 | P1 | [CVE-2024-23897](../data/cves/2024/CVE-2024-23897.yml) | Jenkins Command Line Interface (CLI) Path Traversal Vulnerability | Jenkins Jenkins Command Line Interface (CLI) | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 3 | P1 | [CVE-2024-3400](../data/cves/2024/CVE-2024-3400.yml) | PAN-OS GlobalProtect | Palo Alto Networks PAN-OS (GlobalProtect) | 10 | 100.0% | 🔒 | 💥🛡 |
-| 4 | P2 | [CVE-2024-21893](../data/cves/2024/CVE-2024-21893.yml) | Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability | Ivanti Connect Secure, Policy Secure, and Neurons | 8.2 | 100.0% | 🔒 | 💥 |
-| 5 | P1 | [CVE-2023-22527](../data/cves/2023/CVE-2023-22527.yml) | Atlassian Confluence Data Center and Server Template Injection Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 6 | P1 | [CVE-2023-35082](../data/cves/2023/CVE-2023-35082.yml) | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core | 9.8 | 100.0% | 🔒 |  |
-| 7 | P1 | [CVE-2024-21887](../data/cves/2024/CVE-2024-21887.yml) | Ivanti Connect Secure and Policy Secure Command Injection Vulnerability | Ivanti Connect Secure and Policy Secure | 9.1 | 100.0% | 🔒 | 💥 |
-| 8 | P1 | [CVE-2023-22518](../data/cves/2023/CVE-2023-22518.yml) | Atlassian Confluence Data Center and Server Improper Authorization Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 9 | P2 | [CVE-2023-4966](../data/cves/2023/CVE-2023-4966.yml) | Citrix Bleed | Citrix NetScaler ADC / Gateway | 7.5 | 100.0% | 🔒 | 💥🛡 |
-| 10 | P1 | [CVE-2023-35078](../data/cves/2023/CVE-2023-35078.yml) | Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 100.0% | 🔒 |  |
-| 11 | P1 | [CVE-2023-27350](../data/cves/2023/CVE-2023-27350.yml) | PaperCut MF/NG Improper Access Control Vulnerability | PaperCut MF/NG | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 12 | P2 | [CVE-2023-0669](../data/cves/2023/CVE-2023-0669.yml) | Fortra GoAnywhere MFT Remote Code Execution Vulnerability | Fortra GoAnywhere MFT | 7.2 | 100.0% | 🔒 | 💥 |
-| 13 | P1 | [CVE-2022-26134](../data/cves/2022/CVE-2022-26134.yml) | Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability | Atlassian Confluence Server/Data Center | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 14 | P1 | [CVE-2022-29464](../data/cves/2022/CVE-2022-29464.yml) | WSO2 Multiple Products Unrestrictive Upload of File Vulnerability | WSO2 Multiple Products | 9.8 | 100.0% | 🔒 | 💥 |
-| 15 | P1 | [CVE-2021-44228](../data/cves/2021/CVE-2021-44228.yml) | Log4Shell | Apache Log4j 2 | 10 | 100.0% | 🔒 | 💥🧪🛡 |
-| 16 | P1 | [CVE-2021-40438](../data/cves/2021/CVE-2021-40438.yml) | Apache HTTP Server-Side Request Forgery (SSRF) | Apache Apache | 9 | 100.0% | 🔒 | 🧪 |
-| 17 | P1 | [CVE-2017-5638](../data/cves/2017/CVE-2017-5638.yml) | Apache Struts S2-045 | Apache Struts 2 | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 18 | P1 | [CVE-2021-26084](../data/cves/2021/CVE-2021-26084.yml) | Atlassian Confluence Server and Data Center Object-Graph Navigation Language (OGNL) Injection Vulnerability | Atlassian Confluence Server and Data Center | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 19 | P1 | [CVE-2019-19781](../data/cves/2019/CVE-2019-19781.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Code Execution Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 20 | P1 | [CVE-2020-5902](../data/cves/2020/CVE-2020-5902.yml) | F5 BIG-IP Traffic Management User Interface (TMUI) Remote Code Execution Vulnerability | F5 BIG-IP | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 21 | P1 | [CVE-2021-35464](../data/cves/2021/CVE-2021-35464.yml) | ForgeRock Access Management (AM) Core Server Remote Code Execution Vulnerability | ForgeRock Access Management (AM) | 9.8 | 100.0% | 🔒 | 💥 |
-| 22 | P1 | [CVE-2018-13379](../data/cves/2018/CVE-2018-13379.yml) | Fortinet FortiOS SSL VPN Path Traversal Vulnerability | Fortinet FortiOS | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 23 | P1 | [CVE-2019-0708](../data/cves/2019/CVE-2019-0708.yml) | BlueKeep | Microsoft Remote Desktop Services | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 24 | P1 | [CVE-2021-34473](../data/cves/2021/CVE-2021-34473.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 9.1 | 100.0% | 🔒 | 💥 |
-| 25 | P1 | [CVE-2019-11510](../data/cves/2019/CVE-2019-11510.yml) | Ivanti Pulse Connect Secure Arbitrary File Read Vulnerability | Ivanti Pulse Connect Secure | 10 | 100.0% | 🔒 | 💥🛡 |
-| 26 | P1 | [CVE-2021-22005](../data/cves/2021/CVE-2021-22005.yml) | VMware vCenter Server File Upload Vulnerability | VMware vCenter Server | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 27 | P1 | [CVE-2021-21985](../data/cves/2021/CVE-2021-21985.yml) | VMware vCenter Server Improper Input Validation Vulnerability | VMware vCenter Server | 9.8 | 100.0% | 🔒 | 💥 |
-| 28 | P1 | [CVE-2026-109618](../data/cves/2026/CVE-2026-109618.yml) | PHP Memory Corruption Vulnerability | PHP Group PHP | 9.2 | 100.0% |  | 💥🛡 |
-| 29 | P2 | [CVE-2026-109619](../data/cves/2026/CVE-2026-109619.yml) | PHP Stale Internal Request-State Vulnerability | PHP Group PHP | 9.2 | 100.0% |  | 🛡 |
-| 30 | P2 | [CVE-2026-31431](../data/cves/2026/CVE-2026-31431.yml) | Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability | Linux Kernel | 7.8 | 100.0% |  | 💥🧪🛡 |
-| 31 | P1 | [CVE-2025-59287](../data/cves/2025/CVE-2025-59287.yml) | Microsoft Windows Server Update Service (WSUS) Deserialization of Untrusted Data Vulnerability | Microsoft Windows | 9.8 | 100.0% |  | 💥🛡 |
-| 32 | P3 | [CVE-2021-26086](../data/cves/2021/CVE-2021-26086.yml) | Atlassian Jira Server and Data Center Path Traversal Vulnerability | Atlassian Jira Server and Data Center | 5.3 | 100.0% |  | 💥 |
-| 33 | P1 | [CVE-2024-7593](../data/cves/2024/CVE-2024-7593.yml) | Ivanti Virtual Traffic Manager Authentication Bypass Vulnerability | Ivanti Virtual Traffic Manager | 9.8 | 100.0% |  | 💥 |
-| 34 | P1 | [CVE-2023-1671](../data/cves/2023/CVE-2023-1671.yml) | Sophos Web Appliance Command Injection Vulnerability | Sophos Web Appliance | 9.8 | 100.0% |  | 💥 |
-| 35 | P2 | [CVE-2023-44487](../data/cves/2023/CVE-2023-44487.yml) | HTTP/2 Rapid Reset Attack Vulnerability | IETF HTTP/2 | 7.5 | 100.0% |  | 💥 |
-| 36 | P2 | [CVE-2023-32315](../data/cves/2023/CVE-2023-32315.yml) | Ignite Realtime Openfire Path Traversal Vulnerability | Ignite Realtime Openfire | 7.5 | 100.0% |  | 💥🧪 |
-| 37 | P2 | [CVE-2023-1389](../data/cves/2023/CVE-2023-1389.yml) | TP-Link Archer AX-21 Command Injection Vulnerability | TP-Link Archer AX21 | 8.8 | 100.0% |  | 💥🧪🛡 |
-| 38 | P2 | [CVE-2014-0160](../data/cves/2014/CVE-2014-0160.yml) | Heartbleed | OpenSSL OpenSSL | 7.5 | 100.0% |  | 💥🧪 |
-| 39 | P1 | [CVE-2012-1823](../data/cves/2012/CVE-2012-1823.yml) | PHP-CGI Query String Parameter Vulnerability | PHP PHP | 9.8 | 100.0% |  | 💥🧪 |
-| 40 | P1 | [CVE-2017-9841](../data/cves/2017/CVE-2017-9841.yml) | PHPUnit Command Injection Vulnerability | PHPUnit PHPUnit | 9.8 | 100.0% |  | 💥🧪 |
-| 41 | P1 | [CVE-2015-1635](../data/cves/2015/CVE-2015-1635.yml) | Microsoft HTTP.sys Remote Code Execution Vulnerability | Microsoft HTTP.sys | 9.8 | 100.0% |  | 💥 |
-| 42 | P1 | [CVE-2014-6271](../data/cves/2014/CVE-2014-6271.yml) | Shellshock | GNU Bash | 9.8 | 100.0% |  | 💥🧪 |
-| 43 | P1 | [CVE-2021-1498](../data/cves/2021/CVE-2021-1498.yml) | Cisco HyperFlex HX Data Platform Command Injection Vulnerability | Cisco HyperFlex HX | 9.8 | 100.0% |  | 💥 |
-| 44 | P2 | [CVE-2023-38831](../data/cves/2023/CVE-2023-38831.yml) | RARLAB WinRAR Code Execution Vulnerability | RARLAB WinRAR | 7.8 | 100.0% | 🔒 | 💥🛡🔬 |
-| 45 | P1 | [CVE-2022-22954](../data/cves/2022/CVE-2022-22954.yml) | VMware Workspace ONE Access and Identity Manager Server-Side Template Injection Vulnerability | VMware Workspace ONE Access and Identity Manager | 9.8 | 100.0% | 🔒 | 💥🛡 |
-| 46 | P2 | [CVE-2026-111497](../data/cves/2026/CVE-2026-111497.yml) | Google Brotli Unchecked Return Value Vulnerability | Google Brotli | 9.2 | 100.0% |  |  |
+| 2 | P1 | [CVE-2024-3400](../data/cves/2024/CVE-2024-3400.yml) | PAN-OS GlobalProtect | Palo Alto Networks PAN-OS (GlobalProtect) | 10 | 100.0% | 🔒 | 💥🛡 |
+| 3 | P2 | [CVE-2024-21893](../data/cves/2024/CVE-2024-21893.yml) | Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability | Ivanti Connect Secure, Policy Secure, and Neurons | 8.2 | 100.0% | 🔒 | 💥 |
+| 4 | P1 | [CVE-2023-22527](../data/cves/2023/CVE-2023-22527.yml) | Atlassian Confluence Data Center and Server Template Injection Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 5 | P1 | [CVE-2023-35082](../data/cves/2023/CVE-2023-35082.yml) | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core | 9.8 | 100.0% | 🔒 |  |
+| 6 | P1 | [CVE-2024-21887](../data/cves/2024/CVE-2024-21887.yml) | Ivanti Connect Secure and Policy Secure Command Injection Vulnerability | Ivanti Connect Secure and Policy Secure | 9.1 | 100.0% | 🔒 | 💥 |
+| 7 | P2 | [CVE-2023-4966](../data/cves/2023/CVE-2023-4966.yml) | Citrix Bleed | Citrix NetScaler ADC / Gateway | 7.5 | 100.0% | 🔒 | 💥🛡 |
+| 8 | P1 | [CVE-2023-35078](../data/cves/2023/CVE-2023-35078.yml) | Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 100.0% | 🔒 |  |
+| 9 | P1 | [CVE-2023-27350](../data/cves/2023/CVE-2023-27350.yml) | PaperCut MF/NG Improper Access Control Vulnerability | PaperCut MF/NG | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 10 | P2 | [CVE-2023-0669](../data/cves/2023/CVE-2023-0669.yml) | Fortra GoAnywhere MFT Remote Code Execution Vulnerability | Fortra GoAnywhere MFT | 7.2 | 100.0% | 🔒 | 💥 |
+| 11 | P1 | [CVE-2022-26134](../data/cves/2022/CVE-2022-26134.yml) | Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability | Atlassian Confluence Server/Data Center | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 12 | P1 | [CVE-2021-44228](../data/cves/2021/CVE-2021-44228.yml) | Log4Shell | Apache Log4j 2 | 10 | 100.0% | 🔒 | 💥🧪🛡 |
+| 13 | P1 | [CVE-2021-40438](../data/cves/2021/CVE-2021-40438.yml) | Apache HTTP Server-Side Request Forgery (SSRF) | Apache Apache | 9 | 100.0% | 🔒 | 🧪 |
+| 14 | P1 | [CVE-2019-19781](../data/cves/2019/CVE-2019-19781.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Code Execution Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 15 | P1 | [CVE-2018-7600](../data/cves/2018/CVE-2018-7600.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Drupal Core | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 16 | P1 | [CVE-2020-5902](../data/cves/2020/CVE-2020-5902.yml) | F5 BIG-IP Traffic Management User Interface (TMUI) Remote Code Execution Vulnerability | F5 BIG-IP | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 17 | P1 | [CVE-2021-35464](../data/cves/2021/CVE-2021-35464.yml) | ForgeRock Access Management (AM) Core Server Remote Code Execution Vulnerability | ForgeRock Access Management (AM) | 9.8 | 100.0% | 🔒 | 💥 |
+| 18 | P1 | [CVE-2018-13379](../data/cves/2018/CVE-2018-13379.yml) | Fortinet FortiOS SSL VPN Path Traversal Vulnerability | Fortinet FortiOS | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 19 | P1 | [CVE-2019-0708](../data/cves/2019/CVE-2019-0708.yml) | BlueKeep | Microsoft Remote Desktop Services | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 20 | P1 | [CVE-2021-34473](../data/cves/2021/CVE-2021-34473.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 9.1 | 100.0% | 🔒 | 💥 |
+| 21 | P1 | [CVE-2021-22005](../data/cves/2021/CVE-2021-22005.yml) | VMware vCenter Server File Upload Vulnerability | VMware vCenter Server | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 22 | P1 | [CVE-2021-21985](../data/cves/2021/CVE-2021-21985.yml) | VMware vCenter Server Improper Input Validation Vulnerability | VMware vCenter Server | 9.8 | 100.0% | 🔒 | 💥 |
+| 23 | P1 | [CVE-2026-109618](../data/cves/2026/CVE-2026-109618.yml) | PHP Memory Corruption Vulnerability | PHP Group PHP | 9.2 | 100.0% |  | 💥🛡 |
+| 24 | P1 | [CVE-2026-109619](../data/cves/2026/CVE-2026-109619.yml) | PHP Stale Internal Request-State Vulnerability | PHP Group PHP | 9.2 | 100.0% |  | 💥🛡 |
+| 25 | P2 | [CVE-2026-31431](../data/cves/2026/CVE-2026-31431.yml) | Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability | Linux Kernel | 7.8 | 100.0% |  | 💥🧪🛡 |
+| 26 | P1 | [CVE-2025-59287](../data/cves/2025/CVE-2025-59287.yml) | Microsoft Windows Server Update Service (WSUS) Deserialization of Untrusted Data Vulnerability | Microsoft Windows | 9.8 | 100.0% |  | 💥🛡 |
+| 27 | P1 | [CVE-2024-7593](../data/cves/2024/CVE-2024-7593.yml) | Ivanti Virtual Traffic Manager Authentication Bypass Vulnerability | Ivanti Virtual Traffic Manager | 9.8 | 100.0% |  | 💥 |
+| 28 | P1 | [CVE-2023-1671](../data/cves/2023/CVE-2023-1671.yml) | Sophos Web Appliance Command Injection Vulnerability | Sophos Web Appliance | 9.8 | 100.0% |  | 💥 |
+| 29 | P2 | [CVE-2023-44487](../data/cves/2023/CVE-2023-44487.yml) | HTTP/2 Rapid Reset Attack Vulnerability | IETF HTTP/2 | 7.5 | 100.0% |  | 💥 |
+| 30 | P2 | [CVE-2023-32315](../data/cves/2023/CVE-2023-32315.yml) | Ignite Realtime Openfire Path Traversal Vulnerability | Ignite Realtime Openfire | 7.5 | 100.0% |  | 💥🧪 |
+| 31 | P2 | [CVE-2023-1389](../data/cves/2023/CVE-2023-1389.yml) | TP-Link Archer AX-21 Command Injection Vulnerability | TP-Link Archer AX21 | 8.8 | 100.0% |  | 💥🧪🛡 |
+| 32 | P2 | [CVE-2014-0160](../data/cves/2014/CVE-2014-0160.yml) | Heartbleed | OpenSSL OpenSSL | 7.5 | 100.0% |  | 💥🧪 |
+| 33 | P1 | [CVE-2017-9841](../data/cves/2017/CVE-2017-9841.yml) | PHPUnit Command Injection Vulnerability | PHPUnit PHPUnit | 9.8 | 100.0% |  | 💥🧪 |
+| 34 | P1 | [CVE-2015-1635](../data/cves/2015/CVE-2015-1635.yml) | Microsoft HTTP.sys Remote Code Execution Vulnerability | Microsoft HTTP.sys | 9.8 | 100.0% |  | 💥 |
+| 35 | P1 | [CVE-2014-6271](../data/cves/2014/CVE-2014-6271.yml) | Shellshock | GNU Bash | 9.8 | 100.0% |  | 💥🧪 |
+| 36 | P1 | [CVE-2021-1498](../data/cves/2021/CVE-2021-1498.yml) | Cisco HyperFlex HX Data Platform Command Injection Vulnerability | Cisco HyperFlex HX | 9.8 | 100.0% |  | 💥 |
+| 37 | P1 | [CVE-2023-22518](../data/cves/2023/CVE-2023-22518.yml) | Atlassian Confluence Data Center and Server Improper Authorization Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🛡 |
+| 38 | P1 | [CVE-2012-1823](../data/cves/2012/CVE-2012-1823.yml) | PHP-CGI Query String Parameter Vulnerability | PHP PHP | 9.8 | 100.0% |  | 💥🧪 |
+| 39 | P2 | [CVE-2023-38831](../data/cves/2023/CVE-2023-38831.yml) | RARLAB WinRAR Code Execution Vulnerability | RARLAB WinRAR | 7.8 | 100.0% | 🔒 | 💥🛡🔬 |
+| 40 | P1 | [CVE-2022-29464](../data/cves/2022/CVE-2022-29464.yml) | WSO2 Multiple Products Unrestrictive Upload of File Vulnerability | WSO2 Multiple Products | 9.8 | 100.0% | 🔒 | 💥 |
+| 41 | P1 | [CVE-2019-11510](../data/cves/2019/CVE-2019-11510.yml) | Ivanti Pulse Connect Secure Arbitrary File Read Vulnerability | Ivanti Pulse Connect Secure | 10 | 100.0% | 🔒 | 💥🛡 |
+| 42 | P1 | [CVE-2023-29300](../data/cves/2023/CVE-2023-29300.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 100.0% | 🔒 | 🧪 |
+| 43 | P2 | [CVE-2019-16920](../data/cves/2019/CVE-2019-16920.yml) | D-Link Multiple Routers Command Injection Vulnerability | D-Link Multiple Routers | 9.8 | 100.0% |  |  |
+| 44 | P1 | [CVE-2020-14750](../data/cves/2020/CVE-2020-14750.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 100.0% |  | 💥 |
+| 45 | P1 | [CVE-2020-14882](../data/cves/2020/CVE-2020-14882.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 100.0% |  | 💥🧪🛡 |
+| 46 | P1 | [CVE-2023-22515](../data/cves/2023/CVE-2023-22515.yml) | Atlassian Confluence Data Center and Server Broken Access Control Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
 | 47 | P1 | [CVE-2017-7921](../data/cves/2017/CVE-2017-7921.yml) | Hikvision Multiple Products Improper Authentication Vulnerability | Hikvision Multiple Products | 9.8 | 100.0% |  | 💥 |
-| 48 | P1 | [CVE-2013-2251](../data/cves/2013/CVE-2013-2251.yml) | Apache Struts Improper Input Validation Vulnerability | Apache Struts | 9.8 | 100.0% |  | 💥 |
-| 49 | P1 | [CVE-2020-14750](../data/cves/2020/CVE-2020-14750.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 100.0% |  | 💥 |
-| 50 | P1 | [CVE-2020-14882](../data/cves/2020/CVE-2020-14882.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 100.0% |  | 💥🧪🛡 |
-| 51 | P1 | [CVE-2021-26855](../data/cves/2021/CVE-2021-26855.yml) | ProxyLogon | Microsoft Exchange Server | 9.1 | 100.0% | 🔒 | 💥🛡🔬 |
-| 52 | P2 | [CVE-2019-16920](../data/cves/2019/CVE-2019-16920.yml) | D-Link Multiple Routers Command Injection Vulnerability | D-Link Multiple Routers | 9.8 | 100.0% |  |  |
-| 53 | P2 | [CVE-2018-11776](../data/cves/2018/CVE-2018-11776.yml) | Apache Struts Remote Code Execution Vulnerability | Apache Struts | 8.1 | 100.0% |  | 💥 |
-| 54 | P1 | [CVE-2023-22515](../data/cves/2023/CVE-2023-22515.yml) | Atlassian Confluence Data Center and Server Broken Access Control Vulnerability | Atlassian Confluence Data Center and Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 55 | P1 | [CVE-2024-34102](../data/cves/2024/CVE-2024-34102.yml) | Adobe Commerce and Magento Open Source Improper Restriction of XML External Entity Reference (XXE) Vulnerability | Adobe Commerce and Magento Open Source | 9.8 | 100.0% |  | 💥 |
-| 56 | P2 | [CVE-2024-3273](../data/cves/2024/CVE-2024-3273.yml) | D-Link Multiple NAS Devices Command Injection Vulnerability | D-Link Multiple NAS Devices | 9.8 | 100.0% |  |  |
-| 57 | P1 | [CVE-2022-44877](../data/cves/2022/CVE-2022-44877.yml) | CWP Control Web Panel OS Command Injection Vulnerability | CWP Control Web Panel | 9.8 | 100.0% |  | 💥🛡 |
-| 58 | P2 | [CVE-2025-49704](../data/cves/2025/CVE-2025-49704.yml) | Microsoft SharePoint Code Injection Vulnerability | Microsoft SharePoint | 8.8 | 100.0% | 🔒 | 💥🛡 |
+| 48 | P2 | [CVE-2024-3273](../data/cves/2024/CVE-2024-3273.yml) | D-Link Multiple NAS Devices Command Injection Vulnerability | D-Link Multiple NAS Devices | 9.8 | 100.0% |  |  |
+| 49 | P1 | [CVE-2013-2251](../data/cves/2013/CVE-2013-2251.yml) | Apache Struts Improper Input Validation Vulnerability | Apache Struts | 9.8 | 100.0% |  | 💥 |
+| 50 | P2 | [CVE-2025-49704](../data/cves/2025/CVE-2025-49704.yml) | Microsoft SharePoint Code Injection Vulnerability | Microsoft SharePoint | 8.8 | 100.0% | 🔒 | 💥🛡 |
+| 51 | P1 | [CVE-2024-23897](../data/cves/2024/CVE-2024-23897.yml) | Jenkins Command Line Interface (CLI) Path Traversal Vulnerability | Jenkins Jenkins Command Line Interface (CLI) | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 52 | P1 | [CVE-2017-5638](../data/cves/2017/CVE-2017-5638.yml) | Apache Struts S2-045 | Apache Struts 2 | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 53 | P2 | [CVE-2024-13159](../data/cves/2024/CVE-2024-13159.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 100.0% |  |  |
+| 54 | P1 | [CVE-2024-34102](../data/cves/2024/CVE-2024-34102.yml) | Adobe Commerce and Magento Open Source Improper Restriction of XML External Entity Reference (XXE) Vulnerability | Adobe Commerce and Magento Open Source | 9.8 | 100.0% |  | 💥 |
+| 55 | P1 | [CVE-2020-8515](../data/cves/2020/CVE-2020-8515.yml) | Multiple DrayTek Vigor Routers Web Management Page Vulnerability | DrayTek Multiple Vigor Routers | 9.8 | 100.0% |  | 💥 |
+| 56 | P1 | [CVE-2019-3396](../data/cves/2019/CVE-2019-3396.yml) | Atlassian Confluence Server and Data Center Server-Side Template Injection Vulnerability | Atlassian Confluence Server and Data Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 57 | P2 | [CVE-2023-46805](../data/cves/2023/CVE-2023-46805.yml) | Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability | Ivanti Connect Secure and Policy Secure | 8.2 | 100.0% | 🔒 | 💥 |
+| 58 | P1 | [CVE-2026-142748](../data/cves/2026/CVE-2026-142748.yml) | Microsoft .NET Framework Code Injection Vulnerability | Microsoft .NET Framework | 9.8 | 100.0% | 🔒 | 🛡 |
 | 59 | P2 | [CVE-2017-10271](../data/cves/2017/CVE-2017-10271.yml) | Oracle Corporation WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 7.5 | 100.0% | 🔒 | 💥🧪 |
-| 60 | P2 | [CVE-2024-13159](../data/cves/2024/CVE-2024-13159.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 100.0% |  |  |
-| 61 | P1 | [CVE-2020-8515](../data/cves/2020/CVE-2020-8515.yml) | Multiple DrayTek Vigor Routers Web Management Page Vulnerability | DrayTek Multiple Vigor Routers | 9.8 | 100.0% |  | 💥 |
-| 62 | P1 | [CVE-2025-3248](../data/cves/2025/CVE-2025-3248.yml) | Langflow Missing Authentication Vulnerability | Langflow Langflow | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 60 | P1 | [CVE-2021-26084](../data/cves/2021/CVE-2021-26084.yml) | Atlassian Confluence Server and Data Center Object-Graph Navigation Language (OGNL) Injection Vulnerability | Atlassian Confluence Server and Data Center | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 61 | P1 | [CVE-2022-44877](../data/cves/2022/CVE-2022-44877.yml) | CWP Control Web Panel OS Command Injection Vulnerability | CWP Control Web Panel | 9.8 | 100.0% |  | 💥🛡 |
+| 62 | P1 | [CVE-2023-29357](../data/cves/2023/CVE-2023-29357.yml) | Microsoft SharePoint Server Privilege Escalation Vulnerability | Microsoft SharePoint Server | 9.8 | 100.0% | 🔒 | 💥 |
 | 63 | P1 | [CVE-2023-46604](../data/cves/2023/CVE-2023-46604.yml) | Apache ActiveMQ Deserialization of Untrusted Data Vulnerability | Apache ActiveMQ | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 64 | P1 | [CVE-2021-41773](../data/cves/2021/CVE-2021-41773.yml) | Apache HTTP Server Path Traversal Vulnerability | Apache HTTP Server | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 65 | P2 | [CVE-2020-3452](../data/cves/2020/CVE-2020-3452.yml) | Cisco ASA and FTD Read-Only Path Traversal Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7.5 | 100.0% |  | 💥🛡 |
-| 66 | P2 | [CVE-2024-27199](../data/cves/2024/CVE-2024-27199.yml) | JetBrains TeamCity Relative Path Traversal Vulnerability | JetBrains TeamCity | 7.3 | 100.0% | 🔒 |  |
-| 67 | P1 | [CVE-2023-29300](../data/cves/2023/CVE-2023-29300.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 100.0% | 🔒 | 🧪 |
-| 68 | P1 | [CVE-2018-7600](../data/cves/2018/CVE-2018-7600.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Drupal Core | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 69 | P1 | [CVE-2023-29357](../data/cves/2023/CVE-2023-29357.yml) | Microsoft SharePoint Server Privilege Escalation Vulnerability | Microsoft SharePoint Server | 9.8 | 100.0% | 🔒 | 💥 |
-| 70 | P1 | [CVE-2021-34523](../data/cves/2021/CVE-2021-34523.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 9 | 100.0% | 🔒 | 💥 |
-| 71 | P2 | [CVE-2021-33044](../data/cves/2021/CVE-2021-33044.yml) | Dahua IP Camera Authentication Bypass Vulnerability | Dahua IP Camera Firmware | 9.8 | 100.0% |  |  |
-| 72 | P2 | [CVE-2020-9054](../data/cves/2020/CVE-2020-9054.yml) | Zyxel Multiple NAS Devices OS Command Injection Vulnerability | Zyxel Multiple Network-Attached Storage (NAS) Devices | 9.8 | 100.0% |  |  |
-| 73 | P1 | [CVE-2023-42793](../data/cves/2023/CVE-2023-42793.yml) | JetBrains TeamCity Authentication Bypass Vulnerability | JetBrains TeamCity | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 74 | P1 | [CVE-2019-9670](../data/cves/2019/CVE-2019-9670.yml) | Synacor Zimbra Collaboration Suite (ZCS) Improper Restriction of XML External Entity Reference | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 100.0% |  | 💥 |
-| 75 | P1 | [CVE-2024-4577](../data/cves/2024/CVE-2024-4577.yml) | PHP-CGI OS Command Injection Vulnerability | PHP Group PHP | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 76 | P2 | [CVE-2023-46805](../data/cves/2023/CVE-2023-46805.yml) | Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability | Ivanti Connect Secure and Policy Secure | 8.2 | 100.0% | 🔒 | 💥 |
-| 77 | P1 | [CVE-2022-40684](../data/cves/2022/CVE-2022-40684.yml) | Fortinet Multiple Products Authentication Bypass Vulnerability | Fortinet Multiple Products | 9.8 | 100.0% | 🔒 | 💥 |
-| 78 | P2 | [CVE-2023-26360](../data/cves/2023/CVE-2023-26360.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 8.6 | 100.0% |  | 💥🧪 |
-| 79 | P2 | [CVE-2024-24919](../data/cves/2024/CVE-2024-24919.yml) | Check Point Quantum Security Gateways Information Disclosure Vulnerability | Check Point Quantum Security Gateways | 8.6 | 100.0% | 🔒 | 💥 |
-| 80 | P1 | [CVE-2024-1709](../data/cves/2024/CVE-2024-1709.yml) | ConnectWise ScreenConnect Authentication Bypass Vulnerability | ConnectWise ScreenConnect | 10 | 100.0% | 🔒 | 💥🛡 |
-| 81 | P2 | [CVE-2024-45195](../data/cves/2024/CVE-2024-45195.yml) | Apache OFBiz Forced Browsing Vulnerability | Apache OFBiz | 7.5 | 100.0% |  | 🧪 |
-| 82 | P3 | [CVE-2022-23134](../data/cves/2022/CVE-2022-23134.yml) | Zabbix Frontend Improper Access Control Vulnerability | Zabbix Frontend | 5.3 | 100.0% |  |  |
-| 83 | P2 | [CVE-2021-20090](../data/cves/2021/CVE-2021-20090.yml) | Arcadyan Buffalo Firmware Path Traversal Vulnerability | Arcadyan Buffalo Firmware | 9.8 | 100.0% |  | 🛡 |
-| 84 | P1 | [CVE-2025-22457](../data/cves/2025/CVE-2025-22457.yml) | Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 9.8 | 100.0% | 🔒 | 💥 |
-| 85 | P2 | [CVE-2021-22204](../data/cves/2021/CVE-2021-22204.yml) | ExifTool Remote Code Execution Vulnerability | Perl Exiftool | 7.8 | 100.0% |  | 💥🧪 |
-| 86 | P1 | [CVE-2025-0282](../data/cves/2025/CVE-2025-0282.yml) | Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 9 | 100.0% | 🔒 | 💥 |
-| 87 | P2 | [CVE-2023-4863](../data/cves/2023/CVE-2023-4863.yml) | Google Chromium WebP Heap-Based Buffer Overflow Vulnerability | Google Chromium WebP | 8.8 | 100.0% |  |  |
-| 88 | P1 | [CVE-2019-10068](../data/cves/2019/CVE-2019-10068.yml) | Kentico Xperience Deserialization of Untrusted Data Vulnerability | Kentico Xperience | 9.8 | 100.0% |  | 💥 |
-| 89 | P1 | [CVE-2021-45046](../data/cves/2021/CVE-2021-45046.yml) | Apache Log4j2 Deserialization of Untrusted Data Vulnerability | Apache Log4j2 | 9 | 100.0% | 🔒 | 💥🛡 |
+| 64 | P2 | [CVE-2020-9054](../data/cves/2020/CVE-2020-9054.yml) | Zyxel Multiple NAS Devices OS Command Injection Vulnerability | Zyxel Multiple Network-Attached Storage (NAS) Devices | 9.8 | 100.0% |  |  |
+| 65 | P2 | [CVE-2026-111497](../data/cves/2026/CVE-2026-111497.yml) | Google Brotli Unchecked Return Value Vulnerability | Google Brotli | 9.2 | 100.0% |  |  |
+| 66 | P2 | [CVE-2018-11776](../data/cves/2018/CVE-2018-11776.yml) | Apache Struts Remote Code Execution Vulnerability | Apache Struts | 8.1 | 100.0% |  | 💥 |
+| 67 | P2 | [CVE-2024-45195](../data/cves/2024/CVE-2024-45195.yml) | Apache OFBiz Forced Browsing Vulnerability | Apache OFBiz | 7.5 | 100.0% |  | 🧪 |
+| 68 | P1 | [CVE-2025-3248](../data/cves/2025/CVE-2025-3248.yml) | Langflow Missing Authentication Vulnerability | Langflow Langflow | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 69 | P2 | [CVE-2021-20090](../data/cves/2021/CVE-2021-20090.yml) | Arcadyan Buffalo Firmware Path Traversal Vulnerability | Arcadyan Buffalo Firmware | 9.8 | 100.0% |  | 🛡 |
+| 70 | P1 | [CVE-2025-22457](../data/cves/2025/CVE-2025-22457.yml) | Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 9.8 | 100.0% | 🔒 | 💥 |
+| 71 | P1 | [CVE-2021-41773](../data/cves/2021/CVE-2021-41773.yml) | Apache HTTP Server Path Traversal Vulnerability | Apache HTTP Server | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 72 | P2 | [CVE-2021-33044](../data/cves/2021/CVE-2021-33044.yml) | Dahua IP Camera Authentication Bypass Vulnerability | Dahua IP Camera Firmware | 9.8 | 100.0% |  |  |
+| 73 | P1 | [CVE-2025-0282](../data/cves/2025/CVE-2025-0282.yml) | Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 9 | 100.0% | 🔒 | 💥 |
+| 74 | P2 | [CVE-2023-26360](../data/cves/2023/CVE-2023-26360.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 8.6 | 100.0% |  | 💥🧪 |
+| 75 | P2 | [CVE-2024-27199](../data/cves/2024/CVE-2024-27199.yml) | JetBrains TeamCity Relative Path Traversal Vulnerability | JetBrains TeamCity | 7.3 | 100.0% | 🔒 |  |
+| 76 | P2 | [CVE-2012-0158](../data/cves/2012/CVE-2012-0158.yml) | Microsoft MSCOMCTL.OCX Remote Code Execution Vulnerability | Microsoft MSCOMCTL.OCX | 8.8 | 100.0% | 🔒 | 💥 |
+| 77 | P1 | [CVE-2019-9670](../data/cves/2019/CVE-2019-9670.yml) | Synacor Zimbra Collaboration Suite (ZCS) Improper Restriction of XML External Entity Reference | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 100.0% |  | 💥 |
+| 78 | P1 | [CVE-2024-4577](../data/cves/2024/CVE-2024-4577.yml) | PHP-CGI OS Command Injection Vulnerability | PHP Group PHP | 9.8 | 100.0% | 🔒 | 💥🧪 |
+| 79 | P1 | [CVE-2022-40684](../data/cves/2022/CVE-2022-40684.yml) | Fortinet Multiple Products Authentication Bypass Vulnerability | Fortinet Multiple Products | 9.8 | 100.0% | 🔒 | 💥 |
+| 80 | P1 | [CVE-2023-42793](../data/cves/2023/CVE-2023-42793.yml) | JetBrains TeamCity Authentication Bypass Vulnerability | JetBrains TeamCity | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 81 | P3 | [CVE-2022-23134](../data/cves/2022/CVE-2022-23134.yml) | Zabbix Frontend Improper Access Control Vulnerability | Zabbix Frontend | 5.3 | 100.0% |  |  |
+| 82 | P1 | [CVE-2014-8361](../data/cves/2014/CVE-2014-8361.yml) | Realtek SDK Improper Input Validation Vulnerability | Realtek SDK | 9.8 | 100.0% |  | 💥 |
+| 83 | P2 | [CVE-2020-25506](../data/cves/2020/CVE-2020-25506.yml) | D-Link DNS-320 Device Command Injection Vulnerability | D-Link DNS-320 Device | 9.8 | 100.0% |  |  |
+| 84 | P1 | [CVE-2021-34523](../data/cves/2021/CVE-2021-34523.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 9 | 100.0% | 🔒 | 💥 |
+| 85 | P1 | [CVE-2019-18935](../data/cves/2019/CVE-2019-18935.yml) | Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability | Progress Telerik UI for ASP.NET AJAX | 9.8 | 100.0% | 🔒 | 💥 |
+| 86 | P1 | [CVE-2024-1709](../data/cves/2024/CVE-2024-1709.yml) | ConnectWise ScreenConnect Authentication Bypass Vulnerability | ConnectWise ScreenConnect | 10 | 100.0% | 🔒 | 💥🛡 |
+| 87 | P1 | [CVE-2023-38035](../data/cves/2023/CVE-2023-38035.yml) | Ivanti Sentry Authentication Bypass Vulnerability | Ivanti Sentry | 9.8 | 100.0% | 🔒 | 💥 |
+| 88 | P2 | [CVE-2022-41082](../data/cves/2022/CVE-2022-41082.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 8 | 100.0% | 🔒 | 💥🛡 |
+| 89 | P2 | [CVE-2025-4427](../data/cves/2025/CVE-2025-4427.yml) | Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 7.5 | 100.0% |  | 💥🛡 |
 | 90 | P1 | [CVE-2019-2725](../data/cves/2019/CVE-2019-2725.yml) | Oracle WebLogic Server, Injection | Oracle WebLogic Server | 9.8 | 100.0% | 🔒 | 💥 |
-| 91 | P2 | [CVE-2012-0158](../data/cves/2012/CVE-2012-0158.yml) | Microsoft MSCOMCTL.OCX Remote Code Execution Vulnerability | Microsoft MSCOMCTL.OCX | 8.8 | 100.0% | 🔒 | 💥 |
-| 92 | P1 | [CVE-2024-4879](../data/cves/2024/CVE-2024-4879.yml) | ServiceNow Improper Input Validation Vulnerability | ServiceNow Utah, Vancouver, and Washington DC Now Platform | 9.3 | 100.0% |  | 💥 |
-| 93 | P1 | [CVE-2025-31161](../data/cves/2025/CVE-2025-31161.yml) | CrushFTP Authentication Bypass Vulnerability | CrushFTP CrushFTP | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
-| 94 | P1 | [CVE-2014-8361](../data/cves/2014/CVE-2014-8361.yml) | Realtek SDK Improper Input Validation Vulnerability | Realtek SDK | 9.8 | 100.0% |  | 💥 |
-| 95 | P2 | [CVE-2022-41082](../data/cves/2022/CVE-2022-41082.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 8 | 100.0% | 🔒 | 💥🛡 |
-| 96 | P2 | [CVE-2017-12617](../data/cves/2017/CVE-2017-12617.yml) | Apache Tomcat Remote Code Execution Vulnerability | Apache Tomcat | 8.1 | 100.0% |  | 💥 |
-| 97 | P2 | [CVE-2020-25506](../data/cves/2020/CVE-2020-25506.yml) | D-Link DNS-320 Device Command Injection Vulnerability | D-Link DNS-320 Device | 9.8 | 100.0% |  |  |
-| 98 | P1 | [CVE-2022-47986](../data/cves/2022/CVE-2022-47986.yml) | IBM Aspera Faspex Code Execution Vulnerability | IBM Aspera Faspex | 9.8 | 100.0% | 🔒 | 💥 |
-| 99 | P2 | [CVE-2021-26085](../data/cves/2021/CVE-2021-26085.yml) | Atlassian Confluence Server Pre-Authorization Arbitrary File Read Vulnerability | Atlassian Confluence Server | 5.3 | 100.0% | 🔒 | 💥 |
-| 100 | P1 | [CVE-2021-42013](../data/cves/2021/CVE-2021-42013.yml) | Apache HTTP Server Path Traversal Vulnerability | Apache HTTP Server | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 101 | P2 | [CVE-2022-41040](../data/cves/2022/CVE-2022-41040.yml) | Microsoft Exchange Server Server-Side Request Forgery Vulnerability | Microsoft Exchange Server | 8.8 | 100.0% | 🔒 | 💥🛡 |
-| 102 | P2 | [CVE-2021-3156](../data/cves/2021/CVE-2021-3156.yml) | Sudo Heap-Based Buffer Overflow Vulnerability | Sudo Sudo | 7.8 | 100.0% |  | 💥🧪🛡 |
-| 103 | P1 | [CVE-2019-10149](../data/cves/2019/CVE-2019-10149.yml) | Exim Mail Transfer Agent (MTA) Improper Input Validation | Exim Mail Transfer Agent (MTA) | 9.8 | 100.0% |  | 💥🧪 |
-| 104 | P2 | [CVE-2024-38475](../data/cves/2024/CVE-2024-38475.yml) | Apache HTTP Server Improper Escaping of Output Vulnerability | Apache HTTP Server | 9.1 | 100.0% |  |  |
-| 105 | P2 | [CVE-2020-0688](../data/cves/2020/CVE-2020-0688.yml) | Microsoft Exchange Server Validation Key Remote Code Execution Vulnerability | Microsoft Exchange Server | 8.8 | 100.0% | 🔒 | 💥🛡 |
-| 106 | P1 | [CVE-2024-27198](../data/cves/2024/CVE-2024-27198.yml) | JetBrains TeamCity Authentication Bypass Vulnerability | JetBrains TeamCity | 9.8 | 100.0% | 🔒 | 💥🧪 |
-| 107 | P1 | [CVE-2022-1388](../data/cves/2022/CVE-2022-1388.yml) | F5 BIG-IP Missing Authentication Vulnerability | F5 BIG-IP | 9.8 | 100.0% | 🔒 | 💥 |
-| 108 | P1 | [CVE-2023-38035](../data/cves/2023/CVE-2023-38035.yml) | Ivanti Sentry Authentication Bypass Vulnerability | Ivanti Sentry | 9.8 | 100.0% | 🔒 | 💥 |
-| 109 | P1 | [CVE-2018-10562](../data/cves/2018/CVE-2018-10562.yml) | Dasan GPON Routers Command Injection Vulnerability | Dasan Gigabit Passive Optical Network (GPON) Routers | 9.8 | 99.9% | 🔒 | 💥 |
-| 110 | P1 | [CVE-2014-7169](../data/cves/2014/CVE-2014-7169.yml) | GNU Bourne-Again Shell (Bash) Arbitrary Code Execution Vulnerability | GNU Bourne-Again Shell (Bash) | 9.8 | 99.9% |  | 💥 |
-| 111 | P1 | [CVE-2018-15961](../data/cves/2018/CVE-2018-15961.yml) | Adobe ColdFusion Unrestricted File Upload Vulnerability | Adobe ColdFusion | 9.8 | 99.9% |  | 💥 |
-| 112 | P2 | [CVE-2017-11882](../data/cves/2017/CVE-2017-11882.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 99.9% | 🔒 | 💥🛡 |
-| 113 | P1 | [CVE-2022-30525](../data/cves/2022/CVE-2022-30525.yml) | Zyxel Multiple Firewalls OS Command Injection Vulnerability | Zyxel Multiple Firewalls | 9.8 | 99.9% |  | 💥 |
-| 114 | P1 | [CVE-2021-3129](../data/cves/2021/CVE-2021-3129.yml) | Laravel Ignition File Upload Vulnerability | Laravel Ignition | 9.8 | 99.9% | 🔒 | 💥🧪 |
-| 115 | P1 | [CVE-2025-24813](../data/cves/2025/CVE-2025-24813.yml) | Apache Tomcat Path Equivalence Vulnerability | Apache Tomcat | 9.8 | 99.9% |  | 💥🧪 |
-| 116 | P1 | [CVE-2020-10189](../data/cves/2020/CVE-2020-10189.yml) | Zoho ManageEngine Desktop Central File Upload Vulnerability | Zoho ManageEngine | 9.8 | 99.9% |  | 💥🛡 |
-| 117 | P1 | [CVE-2024-32113](../data/cves/2024/CVE-2024-32113.yml) | Apache OFBiz Path Traversal Vulnerability | Apache OFBiz | 9.8 | 99.9% |  | 💥 |
-| 118 | P2 | [CVE-2024-29824](../data/cves/2024/CVE-2024-29824.yml) | Ivanti Endpoint Manager (EPM) SQL Injection Vulnerability | Ivanti Endpoint Manager (EPM) | 8.8 | 99.9% |  | 💥 |
-| 119 | P1 | [CVE-2022-22963](../data/cves/2022/CVE-2022-22963.yml) | VMware Tanzu Spring Cloud Function Remote Code Execution Vulnerability | VMware Tanzu Spring Cloud | 9.8 | 99.9% |  | 💥🧪 |
+| 91 | P1 | [CVE-2024-4879](../data/cves/2024/CVE-2024-4879.yml) | ServiceNow Improper Input Validation Vulnerability | ServiceNow Utah, Vancouver, and Washington DC Now Platform | 9.3 | 100.0% |  | 💥 |
+| 92 | P1 | [CVE-2025-31161](../data/cves/2025/CVE-2025-31161.yml) | CrushFTP Authentication Bypass Vulnerability | CrushFTP CrushFTP | 9.8 | 100.0% | 🔒 | 💥🧪🛡 |
+| 93 | P1 | [CVE-2018-10562](../data/cves/2018/CVE-2018-10562.yml) | Dasan GPON Routers Command Injection Vulnerability | Dasan Gigabit Passive Optical Network (GPON) Routers | 9.8 | 99.9% | 🔒 | 💥 |
+| 94 | P3 | [CVE-2021-26086](../data/cves/2021/CVE-2021-26086.yml) | Atlassian Jira Server and Data Center Path Traversal Vulnerability | Atlassian Jira Server and Data Center | 5.3 | 99.9% |  | 💥 |
+| 95 | P2 | [CVE-2017-11882](../data/cves/2017/CVE-2017-11882.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 99.9% | 🔒 | 💥🛡 |
+| 96 | P1 | [CVE-2022-30525](../data/cves/2022/CVE-2022-30525.yml) | Zyxel Multiple Firewalls OS Command Injection Vulnerability | Zyxel Multiple Firewalls | 9.8 | 99.9% |  | 💥 |
+| 97 | P2 | [CVE-2022-41040](../data/cves/2022/CVE-2022-41040.yml) | Microsoft Exchange Server Server-Side Request Forgery Vulnerability | Microsoft Exchange Server | 8.8 | 99.9% | 🔒 | 💥🛡 |
+| 98 | P2 | [CVE-2017-12617](../data/cves/2017/CVE-2017-12617.yml) | Apache Tomcat Remote Code Execution Vulnerability | Apache Tomcat | 8.1 | 99.9% |  | 💥 |
+| 99 | P1 | [CVE-2019-10149](../data/cves/2019/CVE-2019-10149.yml) | Exim Mail Transfer Agent (MTA) Improper Input Validation | Exim Mail Transfer Agent (MTA) | 9.8 | 99.9% |  | 💥🧪 |
+| 100 | P1 | [CVE-2024-32113](../data/cves/2024/CVE-2024-32113.yml) | Apache OFBiz Path Traversal Vulnerability | Apache OFBiz | 9.8 | 99.9% |  | 💥 |
+| 101 | P2 | [CVE-2024-29824](../data/cves/2024/CVE-2024-29824.yml) | Ivanti Endpoint Manager (EPM) SQL Injection Vulnerability | Ivanti Endpoint Manager (EPM) | 8.8 | 99.9% |  | 💥 |
+| 102 | P2 | [CVE-2021-3156](../data/cves/2021/CVE-2021-3156.yml) | Sudo Heap-Based Buffer Overflow Vulnerability | Sudo Sudo | 7.8 | 99.9% |  | 💥🧪🛡 |
+| 103 | P2 | [CVE-2024-38475](../data/cves/2024/CVE-2024-38475.yml) | Apache HTTP Server Improper Escaping of Output Vulnerability | Apache HTTP Server | 9.1 | 99.9% |  |  |
+| 104 | P1 | [CVE-2022-1388](../data/cves/2022/CVE-2022-1388.yml) | F5 BIG-IP Missing Authentication Vulnerability | F5 BIG-IP | 9.8 | 99.9% | 🔒 | 💥 |
+| 105 | P1 | [CVE-2022-47986](../data/cves/2022/CVE-2022-47986.yml) | IBM Aspera Faspex Code Execution Vulnerability | IBM Aspera Faspex | 9.8 | 99.9% | 🔒 | 💥 |
+| 106 | P1 | [CVE-2021-1497](../data/cves/2021/CVE-2021-1497.yml) | Cisco HyperFlex HX Installer Virtual Machine Command Injection Vulnerability | Cisco HyperFlex HX | 9.8 | 99.9% |  | 💥 |
+| 107 | P1 | [CVE-2022-22954](../data/cves/2022/CVE-2022-22954.yml) | VMware Workspace ONE Access and Identity Manager Server-Side Template Injection Vulnerability | VMware Workspace ONE Access and Identity Manager | 9.8 | 99.9% | 🔒 | 💥🛡 |
+| 108 | P1 | [CVE-2021-26855](../data/cves/2021/CVE-2021-26855.yml) | ProxyLogon | Microsoft Exchange Server | 9.1 | 99.9% | 🔒 | 💥🛡🔬 |
+| 109 | P1 | [CVE-2018-15961](../data/cves/2018/CVE-2018-15961.yml) | Adobe ColdFusion Unrestricted File Upload Vulnerability | Adobe ColdFusion | 9.8 | 99.9% |  | 💥 |
+| 110 | P2 | [CVE-2026-10520](../data/cves/2026/CVE-2026-10520.yml) | Ivanti Sentry OS Command Injection Vulnerability | Ivanti Sentry | 10 | 99.9% |  |  |
+| 111 | P1 | [CVE-2021-42013](../data/cves/2021/CVE-2021-42013.yml) | Apache HTTP Server Path Traversal Vulnerability | Apache HTTP Server | 9.8 | 99.9% | 🔒 | 💥🧪 |
+| 112 | P2 | [CVE-2023-4863](../data/cves/2023/CVE-2023-4863.yml) | Google Chromium WebP Heap-Based Buffer Overflow Vulnerability | Google Chromium WebP | 8.8 | 99.9% |  |  |
+| 113 | P1 | [CVE-2024-27198](../data/cves/2024/CVE-2024-27198.yml) | JetBrains TeamCity Authentication Bypass Vulnerability | JetBrains TeamCity | 9.8 | 99.9% | 🔒 | 💥🧪 |
+| 114 | P1 | [CVE-2020-10189](../data/cves/2020/CVE-2020-10189.yml) | Zoho ManageEngine Desktop Central File Upload Vulnerability | Zoho ManageEngine | 9.8 | 99.9% |  | 💥🛡 |
+| 115 | P1 | [CVE-2019-10068](../data/cves/2019/CVE-2019-10068.yml) | Kentico Xperience Deserialization of Untrusted Data Vulnerability | Kentico Xperience | 9.8 | 99.9% |  | 💥 |
+| 116 | P1 | [CVE-2025-25257](../data/cves/2025/CVE-2025-25257.yml) | Fortinet FortiWeb SQL Injection Vulnerability | Fortinet FortiWeb | 9.8 | 99.9% |  | 💥 |
+| 117 | P1 | [CVE-2025-24813](../data/cves/2025/CVE-2025-24813.yml) | Apache Tomcat Path Equivalence Vulnerability | Apache Tomcat | 9.8 | 99.9% |  | 💥🧪 |
+| 118 | P2 | [CVE-2023-21839](../data/cves/2023/CVE-2023-21839.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.5 | 99.9% |  | 💥🧪 |
+| 119 | P1 | [CVE-2021-38647](../data/cves/2021/CVE-2021-38647.yml) | Microsoft Open Management Infrastructure (OMI) Remote Code Execution Vulnerability | Microsoft Open Management Infrastructure (OMI) | 9.8 | 99.9% | 🔒 | 💥🧪🛡 |
 | 120 | P1 | [CVE-2023-34362](../data/cves/2023/CVE-2023-34362.yml) | MOVEit Transfer SQLi | Progress MOVEit Transfer | 9.8 | 99.9% | 🔒 | 💥🧪🛡 |
-| 121 | P1 | [CVE-2021-38647](../data/cves/2021/CVE-2021-38647.yml) | Microsoft Open Management Infrastructure (OMI) Remote Code Execution Vulnerability | Microsoft Open Management Infrastructure (OMI) | 9.8 | 99.9% | 🔒 | 💥🧪🛡 |
-| 122 | P2 | [CVE-2021-39226](../data/cves/2021/CVE-2021-39226.yml) | Grafana Authentication Bypass Vulnerability | Grafana Labs Grafana | 7.3 | 99.9% |  |  |
-| 123 | P2 | [CVE-2022-24816](../data/cves/2022/CVE-2022-24816.yml) | OSGeo GeoServer JAI-EXT Code Injection Vulnerability | OSGeo JAI-EXT | 10 | 99.9% |  | 🧪 |
-| 124 | P2 | [CVE-2025-4427](../data/cves/2025/CVE-2025-4427.yml) | Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 7.5 | 99.9% |  | 💥🛡 |
-| 125 | P1 | [CVE-2025-5777](../data/cves/2025/CVE-2025-5777.yml) | Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability | Citrix NetScaler ADC and Gateway | 9.3 | 99.9% | 🔒 | 💥 |
-| 126 | P1 | [CVE-2021-1497](../data/cves/2021/CVE-2021-1497.yml) | Cisco HyperFlex HX Installer Virtual Machine Command Injection Vulnerability | Cisco HyperFlex HX | 9.8 | 99.9% |  | 💥 |
-| 127 | P1 | [CVE-2025-25257](../data/cves/2025/CVE-2025-25257.yml) | Fortinet FortiWeb SQL Injection Vulnerability | Fortinet FortiWeb | 9.8 | 99.9% |  | 💥 |
-| 128 | P2 | [CVE-2026-10520](../data/cves/2026/CVE-2026-10520.yml) | Ivanti Sentry OS Command Injection Vulnerability | Ivanti Sentry | 10 | 99.9% |  |  |
-| 129 | P2 | [CVE-2021-37415](../data/cves/2021/CVE-2021-37415.yml) | Zoho ManageEngine ServiceDesk Authentication Bypass Vulnerability | Zoho ManageEngine ServiceDesk Plus (SDP) | 9.8 | 99.9% |  |  |
-| 130 | P1 | [CVE-2019-3396](../data/cves/2019/CVE-2019-3396.yml) | Atlassian Confluence Server and Data Center Server-Side Template Injection Vulnerability | Atlassian Confluence Server and Data Server | 9.8 | 99.9% | 🔒 | 💥🧪 |
-| 131 | P1 | [CVE-2019-0604](../data/cves/2019/CVE-2019-0604.yml) | Microsoft SharePoint Remote Code Execution Vulnerability | Microsoft SharePoint | 9.8 | 99.9% | 🔒 | 💥 |
-| 132 | P1 | [CVE-2021-20038](../data/cves/2021/CVE-2021-20038.yml) | SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability | SonicWall SMA 100 Appliances | 9.8 | 99.9% | 🔒 |  |
-| 133 | P2 | [CVE-2024-45519](../data/cves/2024/CVE-2024-45519.yml) | Synacor Zimbra Collaboration Suite (ZCS) Command Execution Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 99.9% |  |  |
-| 134 | P1 | [CVE-2018-2628](../data/cves/2018/CVE-2018-2628.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 9.8 | 99.9% |  | 💥🧪 |
-| 135 | P2 | [CVE-2019-7481](../data/cves/2019/CVE-2019-7481.yml) | SonicWall SMA100 SQL Injection Vulnerability | SonicWall SMA100 | 7.5 | 99.9% | 🔒 |  |
-| 136 | P1 | [CVE-2015-1427](../data/cves/2015/CVE-2015-1427.yml) | Elasticsearch Groovy Scripting Engine Remote Code Execution Vulnerability | Elastic Elasticsearch | 9.8 | 99.9% |  | 💥🧪 |
-| 137 | P1 | [CVE-2020-7961](../data/cves/2020/CVE-2020-7961.yml) | Liferay Portal Deserialization of Untrusted Data Vulnerability | Liferay Liferay Portal | 9.8 | 99.9% |  | 💥🧪 |
-| 138 | P2 | [CVE-2026-48282](../data/cves/2026/CVE-2026-48282.yml) | Adobe ColdFusion Path Traversal Vulnerability | Adobe ColdFusion | 10 | 99.9% |  |  |
-| 139 | P2 | [CVE-2023-21839](../data/cves/2023/CVE-2023-21839.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.5 | 99.9% |  | 💥🧪 |
-| 140 | P1 | [CVE-2021-22986](../data/cves/2021/CVE-2021-22986.yml) | F5 BIG-IP and BIG-IQ Centralized Management iControl REST Remote Code Execution Vulnerability | F5 BIG-IP and BIG-IQ Centralized Management | 9.8 | 99.9% | 🔒 | 💥 |
-| 141 | P2 | [CVE-2018-0296](../data/cves/2018/CVE-2018-0296.yml) | Cisco Adaptive Security Appliance (ASA) Denial-of-Service Vulnerability | Cisco Adaptive Security Appliance (ASA) | 7.5 | 99.9% |  | 💥 |
-| 142 | P1 | [CVE-2014-0497](../data/cves/2014/CVE-2014-0497.yml) | Adobe Flash Player Integer Underflow Vulnerablity | Adobe Flash Player | 9.8 | 99.9% |  | 💥 |
-| 143 | P1 | [CVE-2022-35405](../data/cves/2022/CVE-2022-35405.yml) | Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability | Zoho ManageEngine | 9.8 | 99.9% |  | 💥 |
-| 144 | P2 | [CVE-2021-27065](../data/cves/2021/CVE-2021-27065.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 99.9% | 🔒 | 💥 |
-| 145 | P1 | [CVE-2025-24893](../data/cves/2025/CVE-2025-24893.yml) | XWiki Platform Eval Injection Vulnerability | XWiki Platform | 9.8 | 99.9% |  | 💥🧪 |
-| 146 | P2 | [CVE-2019-1653](../data/cves/2019/CVE-2019-1653.yml) | Cisco Small Business RV320 and RV325 Routers Information Disclosure Vulnerability | Cisco Small Business RV320 and RV325 Routers | 7.5 | 99.9% |  | 💥 |
-| 147 | P1 | [CVE-2021-36260](../data/cves/2021/CVE-2021-36260.yml) | Hikvision Improper Input Validation | Hikvision Security cameras web server | 9.8 | 99.9% |  | 💥 |
-| 148 | P2 | [CVE-2021-35394](../data/cves/2021/CVE-2021-35394.yml) | Realtek Jungle SDK Remote Code Execution Vulnerability | Realtek Jungle Software Development Kit (SDK) | 9.8 | 99.9% |  |  |
-| 149 | P1 | [CVE-2021-31166](../data/cves/2021/CVE-2021-31166.yml) | Microsoft HTTP Protocol Stack Remote Code Execution Vulnerability | Microsoft HTTP Protocol Stack | 9.8 | 99.9% |  | 💥 |
-| 150 | P2 | [CVE-2021-44515](../data/cves/2021/CVE-2021-44515.yml) | Zoho Desktop Central Authentication Bypass Vulnerability | Zoho Desktop Central | 9.8 | 99.9% |  |  |
-| 151 | P1 | [CVE-2021-21972](../data/cves/2021/CVE-2021-21972.yml) | VMware vCenter Server Remote Code Execution Vulnerability | VMware vCenter Server | 9.8 | 99.9% | 🔒 | 💥🛡 |
-| 152 | P1 | [CVE-2022-35914](../data/cves/2022/CVE-2022-35914.yml) | Teclib GLPI Remote Code Execution Vulnerability | Teclib GLPI | 9.8 | 99.9% |  | 💥 |
-| 153 | P2 | [CVE-2016-6277](../data/cves/2016/CVE-2016-6277.yml) | NETGEAR Multiple Routers Remote Code Execution Vulnerability | NETGEAR Multiple Routers | 8.8 | 99.8% |  | 💥 |
-| 154 | P1 | [CVE-2025-10035](../data/cves/2025/CVE-2025-10035.yml) | Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability | Fortra GoAnywhere MFT | 9.8 | 99.8% | 🔒 | 🛡 |
-| 155 | P1 | [CVE-2024-0012](../data/cves/2024/CVE-2024-0012.yml) | Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 9.3 | 99.8% | 🔒 | 💥 |
-| 156 | P1 | [CVE-2022-46169](../data/cves/2022/CVE-2022-46169.yml) | Cacti Command Injection Vulnerability | Cacti Cacti | 9.8 | 99.8% |  | 💥🧪🛡 |
-| 157 | P1 | [CVE-2017-7269](../data/cves/2017/CVE-2017-7269.yml) | Microsoft Windows Server Buffer Overflow Vulnerability | Microsoft Internet Information Services (IIS) | 9.8 | 99.8% |  | 💥🧪 |
-| 158 | P1 | [CVE-2024-36401](../data/cves/2024/CVE-2024-36401.yml) | OSGeo GeoServer GeoTools Eval Injection Vulnerability | OSGeo GeoServer | 9.8 | 99.8% |  | 💥🧪 |
-| 159 | P1 | [CVE-2020-0796](../data/cves/2020/CVE-2020-0796.yml) | Microsoft SMBv3 Remote Code Execution Vulnerability | Microsoft SMBv3 | 10 | 99.8% | 🔒 | 💥 |
-| 160 | P3 | [CVE-2023-23752](../data/cves/2023/CVE-2023-23752.yml) | Joomla! Improper Access Control Vulnerability | Joomla! Joomla! | 5.3 | 99.8% |  | 💥🧪🛡 |
-| 161 | P1 | [CVE-2015-3113](../data/cves/2015/CVE-2015-3113.yml) | Adobe Flash Player Heap-Based Buffer Overflow Vulnerability | Adobe Flash Player | 9.8 | 99.8% |  | 💥 |
-| 162 | P1 | [CVE-2025-61882](../data/cves/2025/CVE-2025-61882.yml) | Oracle E-Business Suite Unspecified Vulnerability | Oracle E-Business Suite | 9.8 | 99.8% | 🔒 | 💥 |
-| 163 | P2 | [CVE-2023-38205](../data/cves/2023/CVE-2023-38205.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.5 | 99.8% |  |  |
-| 164 | P2 | [CVE-2025-49706](../data/cves/2025/CVE-2025-49706.yml) | Microsoft SharePoint Improper Authentication Vulnerability | Microsoft SharePoint | 6.5 | 99.8% | 🔒 | 💥🛡 |
-| 165 | P1 | [CVE-2022-1040](../data/cves/2022/CVE-2022-1040.yml) | Sophos Firewall Authentication Bypass Vulnerability | Sophos Firewall | 9.8 | 99.8% |  | 💥 |
-| 166 | P2 | [CVE-2008-2992](../data/cves/2008/CVE-2008-2992.yml) | Adobe Reader and Acrobat Input Validation Vulnerability | Adobe Acrobat and Reader | 7.8 | 99.8% | 🔒 | 💥 |
-| 167 | P2 | [CVE-2021-34527](../data/cves/2021/CVE-2021-34527.yml) | PrintNightmare | Microsoft Windows Print Spooler | 8.8 | 99.8% | 🔒 | 💥🧪🛡 |
-| 168 | P1 | [CVE-2025-32432](../data/cves/2025/CVE-2025-32432.yml) | Craft CMS Code Injection Vulnerability | Craft CMS Craft CMS | 10 | 99.8% |  | 💥🧪 |
-| 169 | P2 | [CVE-2023-29298](../data/cves/2023/CVE-2023-29298.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.5 | 99.8% |  |  |
-| 170 | P1 | [CVE-2019-11043](../data/cves/2019/CVE-2019-11043.yml) | PHP FastCGI Process Manager (FPM) Buffer Overflow Vulnerability | PHP FastCGI Process Manager (FPM) | 9.8 | 99.8% | 🔒 | 💥🧪 |
-| 171 | P2 | [CVE-2021-31207](../data/cves/2021/CVE-2021-31207.yml) | Microsoft Exchange Server Security Feature Bypass Vulnerability | Microsoft Exchange Server | 6.6 | 99.8% | 🔒 | 💥 |
-| 172 | P1 | [CVE-2023-20198](../data/cves/2023/CVE-2023-20198.yml) | Cisco IOS XE Web UI Privilege Escalation Vulnerability | Cisco IOS XE Web UI | 10 | 99.8% |  | 💥🛡 |
-| 173 | P1 | [CVE-2020-13927](../data/cves/2020/CVE-2020-13927.yml) | Apache Airflow's Experimental API Authentication Bypass | Apache Airflow's Experimental API | 9.8 | 99.8% |  | 💥 |
-| 174 | P1 | [CVE-2026-39987](../data/cves/2026/CVE-2026-39987.yml) | Marimo Remote Code Execution Vulnerability | Marimo Marimo | 9.3 | 99.8% |  | 💥 |
-| 175 | P1 | [CVE-2022-47966](../data/cves/2022/CVE-2022-47966.yml) | Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability | Zoho ManageEngine | 9.8 | 99.8% | 🔒 | 💥🧪🛡 |
-| 176 | P1 | [CVE-2023-3519](../data/cves/2023/CVE-2023-3519.yml) | Citrix NetScaler ADC and NetScaler Gateway Code Injection Vulnerability | Citrix NetScaler ADC and NetScaler Gateway | 9.8 | 99.7% | 🔒 | 💥 |
-| 177 | P1 | [CVE-2010-2861](../data/cves/2010/CVE-2010-2861.yml) | Adobe ColdFusion Directory Traversal Vulnerability | Adobe ColdFusion | 9.8 | 99.7% | 🔒 | 💥🧪 |
-| 178 | P2 | [CVE-2014-6278](../data/cves/2014/CVE-2014-6278.yml) | GNU Bash OS Command Injection Vulnerability | GNU GNU Bash | 8.8 | 99.7% |  | 💥 |
-| 179 | P1 | [CVE-2019-18935](../data/cves/2019/CVE-2019-18935.yml) | Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability | Progress Telerik UI for ASP.NET AJAX | 9.8 | 99.7% | 🔒 | 💥 |
-| 180 | P1 | [CVE-2020-15505](../data/cves/2020/CVE-2020-15505.yml) | Ivanti MobileIron Multiple Products Remote Code Execution Vulnerability | Ivanti MobileIron Multiple Products | 9.8 | 99.7% |  | 💥 |
-| 181 | P1 | [CVE-2019-15107](../data/cves/2019/CVE-2019-15107.yml) | Webmin Command Injection Vulnerability | Webmin Webmin | 9.8 | 99.7% | 🔒 | 💥🧪 |
-| 182 | P1 | [CVE-2025-55182](../data/cves/2025/CVE-2025-55182.yml) | Meta React Server Components Remote Code Execution Vulnerability | Meta React Server Components | 10 | 99.7% | 🔒 | 💥🧪🛡 |
-| 183 | P1 | [CVE-2021-22205](../data/cves/2021/CVE-2021-22205.yml) | GitLab Community and Enterprise Editions Remote Code Execution Vulnerability | GitLab Community and Enterprise Editions | 10 | 99.7% | 🔒 | 💥🧪 |
-| 184 | P1 | [CVE-2019-16759](../data/cves/2019/CVE-2019-16759.yml) | vBulletin PHP Module Remote Code Execution Vulnerability | vBulletin vBulletin | 9.8 | 99.7% |  | 💥 |
-| 185 | P1 | [CVE-2016-10033](../data/cves/2016/CVE-2016-10033.yml) | PHPMailer Command Injection Vulnerability | PHP PHPMailer | 9.8 | 99.7% |  | 💥 |
-| 186 | P2 | [CVE-2017-12615](../data/cves/2017/CVE-2017-12615.yml) | Apache Tomcat on Windows Remote Code Execution Vulnerability | Apache Tomcat | 8.1 | 99.7% | 🔒 | 💥🧪 |
-| 187 | P2 | [CVE-2017-0147](../data/cves/2017/CVE-2017-0147.yml) | Microsoft Windows SMBv1 Information Disclosure Vulnerability | Microsoft SMBv1 server | 7.5 | 99.7% | 🔒 | 💥 |
-| 188 | P1 | [CVE-2017-1000353](../data/cves/2017/CVE-2017-1000353.yml) | Jenkins Remote Code Execution Vulnerability | Jenkins Jenkins | 9.8 | 99.7% |  | 💥🧪 |
-| 189 | P2 | [CVE-2021-22054](../data/cves/2021/CVE-2021-22054.yml) | Omnissa Workspace ONE Server-Side Request Forgery | Omnissa Workspace One UEM | 7.5 | 99.7% |  |  |
-| 190 | P1 | [CVE-2025-31324](../data/cves/2025/CVE-2025-31324.yml) | SAP NetWeaver Unrestricted File Upload Vulnerability | SAP NetWeaver | 9.8 | 99.7% | 🔒 | 🛡 |
-| 191 | P2 | [CVE-2025-48703](../data/cves/2025/CVE-2025-48703.yml) | CWP Control Web Panel OS Command Injection Vulnerability | CWP Control Web Panel | 9 | 99.7% |  |  |
-| 192 | P1 | [CVE-2022-22965](../data/cves/2022/CVE-2022-22965.yml) | Spring4Shell | VMware Spring Framework | 9.8 | 99.6% |  | 💥🧪🛡 |
-| 193 | P2 | [CVE-2024-5217](../data/cves/2024/CVE-2024-5217.yml) | ServiceNow Incomplete List of Disallowed Inputs Vulnerability | ServiceNow Utah, Vancouver, and Washington DC Now Platform | 9.2 | 99.6% |  |  |
-| 194 | P2 | [CVE-2024-9465](../data/cves/2024/CVE-2024-9465.yml) | Palo Alto Networks Expedition SQL Injection Vulnerability | Palo Alto Networks Expedition | 9.2 | 99.6% |  |  |
-| 195 | P2 | [CVE-2024-28995](../data/cves/2024/CVE-2024-28995.yml) | SolarWinds Serv-U Path Traversal Vulnerability | SolarWinds Serv-U | 7.5 | 99.6% |  | 💥 |
-| 196 | P2 | [CVE-2026-8037](../data/cves/2026/CVE-2026-8037.yml) | Progress LoadMaster Command Injection Vulnerability | Progress LoadMaster | 9.8 | 99.6% |  |  |
-| 197 | P2 | [CVE-2025-49113](../data/cves/2025/CVE-2025-49113.yml) | RoundCube Webmail Deserialization of Untrusted Data Vulnerability | Roundcube Webmail | 8.8 | 99.6% |  | 💥🧪 |
-| 198 | P2 | [CVE-2021-33045](../data/cves/2021/CVE-2021-33045.yml) | Dahua IP Camera Authentication Bypass Vulnerability | Dahua IP Camera Firmware | 9.8 | 99.6% |  |  |
-| 199 | P2 | [CVE-2026-75650](../data/cves/2026/CVE-2026-75650.yml) | Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | Adobe Commerce and Magento | 10 | 99.6% |  |  |
-| 200 | P1 | [CVE-2020-16846](../data/cves/2020/CVE-2020-16846.yml) | SaltStack Salt Shell Injection Vulnerability | SaltStack Salt | 9.8 | 99.6% |  | 💥🧪 |
-| 201 | P2 | [CVE-2015-5477](../data/cves/2015/CVE-2015-5477.yml) | ISC BIND Data Processing Errors Vulnerability | ISC BIND | 7.5 | 99.6% |  | 💥 |
-| 202 | P2 | [CVE-2020-12641](../data/cves/2020/CVE-2020-12641.yml) | Roundcube Webmail Remote Code Execution Vulnerability | Roundcube Roundcube Webmail | 9.8 | 99.5% |  |  |
-| 203 | P1 | [CVE-2024-4040](../data/cves/2024/CVE-2024-4040.yml) | CrushFTP VFS Sandbox Escape Vulnerability | CrushFTP CrushFTP | 10 | 99.5% |  | 💥 |
-| 204 | P1 | [CVE-2018-20062](../data/cves/2018/CVE-2018-20062.yml) | ThinkPHP "noneCms" Remote Code Execution Vulnerability | ThinkPHP noneCms | 9.8 | 99.5% |  | 💥 |
-| 205 | P2 | [CVE-2017-0199](../data/cves/2017/CVE-2017-0199.yml) | Microsoft Office and WordPad Remote Code Execution Vulnerability | Microsoft Office and WordPad | 7.8 | 99.5% | 🔒 | 💥🧪 |
-| 206 | P1 | [CVE-2015-3306](../data/cves/2015/CVE-2015-3306.yml) | ProFTPD Improper Access Control Vulnerability | ProFTPD ProFTPD | 10 | 99.5% |  | 💥 |
-| 207 | P1 | [CVE-2024-23692](../data/cves/2024/CVE-2024-23692.yml) | Rejetto HTTP File Server Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | Rejetto HTTP File Server | 9.8 | 99.5% | 🔒 | 💥 |
-| 208 | P1 | [CVE-2018-0171](../data/cves/2018/CVE-2018-0171.yml) | Cisco IOS and IOS XE Software Smart Install Remote Code Execution Vulnerability | Cisco IOS and IOS XE | 9.8 | 99.5% |  | 💥 |
-| 209 | P1 | [CVE-2024-38856](../data/cves/2024/CVE-2024-38856.yml) | Apache OFBiz Incorrect Authorization Vulnerability | Apache OFBiz | 9.8 | 99.5% |  | 💥🧪 |
-| 210 | P1 | [CVE-2017-7494](../data/cves/2017/CVE-2017-7494.yml) | Samba Remote Code Execution Vulnerability | Samba Samba | 9.8 | 99.4% | 🔒 | 💥🧪 |
-| 211 | P2 | [CVE-2023-36884](../data/cves/2023/CVE-2023-36884.yml) | Microsoft Windows Search Remote Code Execution Vulnerability | Microsoft Windows | 7.5 | 99.4% | 🔒 | 🛡 |
-| 212 | P2 | [CVE-2024-21412](../data/cves/2024/CVE-2024-21412.yml) | Microsoft Windows Internet Shortcut Files Security Feature Bypass Vulnerability | Microsoft Windows | 8.1 | 99.4% | 🔒 | 🛡 |
-| 213 | P2 | [CVE-2011-0611](../data/cves/2011/CVE-2011-0611.yml) | Adobe Flash Player Remote Code Execution Vulnerability | Adobe Flash Player | 8.8 | 99.4% |  | 💥 |
-| 214 | P2 | [CVE-2017-9805](../data/cves/2017/CVE-2017-9805.yml) | Apache Struts Deserialization of Untrusted Data Vulnerability | Apache Struts | 8.1 | 99.4% |  | 💥🧪 |
-| 215 | P2 | [CVE-2021-32030](../data/cves/2021/CVE-2021-32030.yml) | ASUS Routers Improper Authentication Vulnerability | ASUS Routers | 9.8 | 99.4% |  |  |
-| 216 | P2 | [CVE-2020-1472](../data/cves/2020/CVE-2020-1472.yml) | Zerologon | Microsoft Netlogon (Windows Server) | 5.5 | 99.4% | 🔒 | 💥🧪🛡 |
-| 217 | P2 | [CVE-2017-0148](../data/cves/2017/CVE-2017-0148.yml) | Microsoft SMBv1 Server Remote Code Execution Vulnerability | Microsoft SMBv1 server | 8.1 | 99.4% | 🔒 | 💥 |
-| 218 | P1 | [CVE-2014-6287](../data/cves/2014/CVE-2014-6287.yml) | Rejetto HTTP File Server (HFS) Remote Code Execution Vulnerability | Rejetto HTTP File Server (HFS) | 9.8 | 99.3% |  | 💥🧪🛡 |
-| 219 | P2 | [CVE-2024-4885](../data/cves/2024/CVE-2024-4885.yml) | Progress WhatsUp Gold Path Traversal Vulnerability | Progress WhatsUp Gold | 9.8 | 99.3% |  |  |
-| 220 | P1 | [CVE-2023-28771](../data/cves/2023/CVE-2023-28771.yml) | Zyxel Multiple Firewalls OS Command Injection Vulnerability | Zyxel Multiple Firewalls | 9.8 | 99.3% |  | 💥 |
-| 221 | P1 | [CVE-2020-1938](../data/cves/2020/CVE-2020-1938.yml) | Apache Tomcat Improper Privilege Management Vulnerability | Apache Tomcat | 9.8 | 99.3% |  | 💥🧪 |
-| 222 | P1 | [CVE-2026-24061](../data/cves/2026/CVE-2026-24061.yml) | GNU InetUtils Argument Injection Vulnerability | GNU InetUtils | 9.8 | 99.3% |  | 💥🧪🛡 |
-| 223 | P2 | [CVE-2023-34048](../data/cves/2023/CVE-2023-34048.yml) | VMware vCenter Server Out-of-Bounds Write Vulnerability | VMware vCenter Server | 9.8 | 99.2% |  |  |
-| 224 | P2 | [CVE-2022-30333](../data/cves/2022/CVE-2022-30333.yml) | RARLAB UnRAR Directory Traversal Vulnerability | RARLAB UnRAR | 7.5 | 99.2% | 🔒 | 💥 |
-| 225 | P2 | [CVE-2017-0144](../data/cves/2017/CVE-2017-0144.yml) | EternalBlue | Microsoft Windows SMBv1 | 8.8 | 99.2% | 🔒 | 💥🛡 |
-| 226 | P1 | [CVE-2020-0646](../data/cves/2020/CVE-2020-0646.yml) | Microsoft .NET Framework Remote Code Execution Vulnerability | Microsoft .NET Framework | 9.8 | 99.2% |  | 💥 |
-| 227 | P1 | [CVE-2024-27348](../data/cves/2024/CVE-2024-27348.yml) | Apache HugeGraph-Server Improper Access Control Vulnerability | Apache HugeGraph-Server | 9.8 | 99.2% |  | 💥🧪 |
-| 228 | P2 | [CVE-2022-24086](../data/cves/2022/CVE-2022-24086.yml) | Adobe Commerce and Magento Open Source Improper Input Validation Vulnerability | Adobe Commerce and Magento Open Source | 9.8 | 99.2% |  |  |
-| 229 | P2 | [CVE-2020-11978](../data/cves/2020/CVE-2020-11978.yml) | Apache Airflow Command Injection | Apache Airflow | 8.8 | 99.2% |  | 💥🧪 |
-| 230 | P2 | [CVE-2026-50522](../data/cves/2026/CVE-2026-50522.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 99.2% |  |  |
-| 231 | P2 | [CVE-2025-0108](../data/cves/2025/CVE-2025-0108.yml) | Palo Alto Networks PAN-OS Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 8.8 | 99.1% |  |  |
-| 232 | P1 | [CVE-2018-7602](../data/cves/2018/CVE-2018-7602.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Core | 9.8 | 99.1% | 🔒 | 💥🧪 |
-| 233 | P1 | [CVE-2021-44529](../data/cves/2021/CVE-2021-44529.yml) | Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability | Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) | 9.8 | 99.1% | 🔒 | 💥 |
-| 234 | P2 | [CVE-2026-72898](../data/cves/2026/CVE-2026-72898.yml) | Metabase SQL Injection Vulnerability | Metabase Metabase | 10 | 99.1% |  |  |
-| 235 | P2 | [CVE-2020-10199](../data/cves/2020/CVE-2020-10199.yml) | Sonatype Nexus Repository Remote Code Execution Vulnerability | Sonatype Nexus Repository | 8.8 | 99.1% |  | 💥🧪 |
-| 236 | P1 | [CVE-2026-1340](../data/cves/2026/CVE-2026-1340.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 99.1% |  | 💥 |
-| 237 | P2 | [CVE-2026-60004](../data/cves/2026/CVE-2026-60004.yml) | Gitea Code Injection Vulnerability | Gitea Gitea | 9.8 | 99.0% |  |  |
-| 238 | P2 | [CVE-2020-0618](../data/cves/2020/CVE-2020-0618.yml) | Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability | Microsoft SQL Server | 8.8 | 99.0% | 🔒 | 💥 |
-| 239 | P1 | [CVE-2019-16278](../data/cves/2019/CVE-2019-16278.yml) | Nostromo nhttpd Directory Traversal Vulnerability | Nostromo nhttpd | 9.8 | 99.0% |  | 💥 |
-| 240 | P1 | [CVE-2023-47246](../data/cves/2023/CVE-2023-47246.yml) | SysAid Server Path Traversal Vulnerability | SysAid SysAid Server | 9.8 | 99.0% | 🔒 | 🛡 |
-| 241 | P1 | [CVE-2017-3881](../data/cves/2017/CVE-2017-3881.yml) | Cisco IOS and IOS XE Remote Code Execution Vulnerability | Cisco IOS and IOS XE | 9.8 | 99.0% |  | 💥 |
-| 242 | P1 | [CVE-2020-7247](../data/cves/2020/CVE-2020-7247.yml) | OpenSMTPD Remote Code Execution Vulnerability | OpenBSD OpenSMTPD | 9.8 | 99.0% |  | 💥🧪 |
-| 243 | P1 | [CVE-2021-40539](../data/cves/2021/CVE-2021-40539.yml) | Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability | Zoho ManageEngine | 9.8 | 99.0% | 🔒 | 💥🛡 |
-| 244 | P2 | [CVE-2022-36804](../data/cves/2022/CVE-2022-36804.yml) | Atlassian Bitbucket Server and Data Center Command Injection Vulnerability | Atlassian Bitbucket Server and Data Center | 8.8 | 99.0% |  | 💥🛡 |
-| 245 | P1 | [CVE-2019-3929](../data/cves/2019/CVE-2019-3929.yml) | Crestron Multiple Products Command Injection Vulnerability | Crestron Multiple Products | 9.8 | 99.0% |  | 💥 |
-| 246 | P1 | [CVE-2025-32433](../data/cves/2025/CVE-2025-32433.yml) | Erlang Erlang/OTP SSH Server Missing Authentication for Critical Function Vulnerability | Erlang Erlang/OTP | 10 | 98.9% |  | 💥🧪 |
-| 247 | P2 | [CVE-2022-3236](../data/cves/2022/CVE-2022-3236.yml) | Sophos Firewall Code Injection Vulnerability | Sophos Firewall | 9.8 | 98.9% |  |  |
-| 248 | P1 | [CVE-2012-3152](../data/cves/2012/CVE-2012-3152.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.1 | 98.9% |  | 💥 |
-| 249 | P2 | [CVE-2025-6218](../data/cves/2025/CVE-2025-6218.yml) | RARLAB WinRAR Path Traversal Vulnerability | RARLAB WinRAR | 7.8 | 98.8% |  | 🛡 |
-| 250 | P1 | [CVE-2013-2465](../data/cves/2013/CVE-2013-2465.yml) | Oracle Java SE Unspecified Vulnerability | Oracle Java SE | 9.8 | 98.8% | 🔒 | 💥 |
-| 251 | P1 | [CVE-2015-4852](../data/cves/2015/CVE-2015-4852.yml) | Oracle WebLogic Server Deserialization of Untrusted Data Vulnerability | Oracle WebLogic Server | 9.8 | 98.8% |  | 💥 |
-| 252 | P1 | [CVE-2017-9791](../data/cves/2017/CVE-2017-9791.yml) | Apache Struts 1 Improper Input Validation Vulnerability | Apache Struts 1 | 9.8 | 98.8% |  | 💥 |
-| 253 | P1 | [CVE-2008-4250](../data/cves/2008/CVE-2008-4250.yml) | Microsoft Windows Buffer Overflow Vulnerability | Microsoft Windows | 9.8 | 98.8% |  | 💥 |
-| 254 | P1 | [CVE-2026-41940](../data/cves/2026/CVE-2026-41940.yml) | WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability | WebPros cPanel & WHM and WP2 (WordPress Squared) | 9.3 | 98.7% | 🔒 | 💥🛡 |
-| 255 | P1 | [CVE-2026-1281](../data/cves/2026/CVE-2026-1281.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 98.7% |  | 💥 |
-| 256 | P2 | [CVE-2022-27925](../data/cves/2022/CVE-2022-27925.yml) | Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.2 | 98.7% | 🔒 | 💥🛡 |
-| 257 | P1 | [CVE-2023-36845](../data/cves/2023/CVE-2023-36845.yml) | Juniper Junos OS EX Series and SRX Series PHP External Variable Modification Vulnerability | Juniper Junos OS | 9.8 | 98.7% |  | 💥 |
-| 258 | P2 | [CVE-2024-29059](../data/cves/2024/CVE-2024-29059.yml) | Microsoft .NET Framework Information Disclosure Vulnerability | Microsoft .NET Framework | 7.5 | 98.6% |  |  |
-| 259 | P1 | [CVE-2015-5119](../data/cves/2015/CVE-2015-5119.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 98.6% |  | 💥 |
-| 260 | P1 | [CVE-2024-50623](../data/cves/2024/CVE-2024-50623.yml) | Cleo Multiple Products Unrestricted File Upload Vulnerability | Cleo Multiple Products | 9.8 | 98.6% | 🔒 | 🛡 |
-| 261 | P2 | [CVE-2024-8963](../data/cves/2024/CVE-2024-8963.yml) | Ivanti Cloud Services Appliance (CSA) Path Traversal Vulnerability | Ivanti Cloud Services Appliance (CSA) | 9.1 | 98.6% |  |  |
-| 262 | P2 | [CVE-2019-17558](../data/cves/2019/CVE-2019-17558.yml) | Apache Solr VelocityResponseWriter Plug-In Remote Code Execution Vulnerability | Apache Solr | 7.5 | 98.6% |  | 💥🧪 |
-| 263 | P2 | [CVE-2026-34197](../data/cves/2026/CVE-2026-34197.yml) | Apache ActiveMQ Improper Input Validation Vulnerability | Apache ActiveMQ | 8.8 | 98.6% |  | 💥🧪 |
-| 264 | P1 | [CVE-2013-4810](../data/cves/2013/CVE-2013-4810.yml) | HP Multiple Products Remote Code Execution Vulnerability | Hewlett Packard (HP) ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management | 9.8 | 98.5% |  | 💥 |
-| 265 | P2 | [CVE-2024-9463](../data/cves/2024/CVE-2024-9463.yml) | Palo Alto Networks Expedition OS Command Injection Vulnerability | Palo Alto Networks Expedition | 9.9 | 98.5% |  |  |
-| 266 | P2 | [CVE-2019-11539](../data/cves/2019/CVE-2019-11539.yml) | Ivanti Pulse Connect Secure and Policy Secure Command Injection Vulnerability | Ivanti Pulse Connect Secure and Pulse Policy Secure | 7.2 | 98.5% | 🔒 | 💥 |
-| 267 | P1 | [CVE-2012-4681](../data/cves/2012/CVE-2012-4681.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 98.5% | 🔒 | 💥 |
-| 268 | P1 | [CVE-2016-3088](../data/cves/2016/CVE-2016-3088.yml) | Apache ActiveMQ Improper Input Validation Vulnerability | Apache ActiveMQ | 9.8 | 98.5% |  | 💥🧪 |
-| 269 | P2 | [CVE-2024-20767](../data/cves/2024/CVE-2024-20767.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.4 | 98.5% |  | 💥 |
-| 270 | P2 | [CVE-2019-5418](../data/cves/2019/CVE-2019-5418.yml) | Rails Ruby on Rails Path Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 98.5% |  | 💥🧪 |
-| 271 | P2 | [CVE-2022-30190](../data/cves/2022/CVE-2022-30190.yml) | Follina | Microsoft Windows MSDT | 7.8 | 98.5% | 🔒 | 💥🧪🛡 |
-| 272 | P2 | [CVE-2024-50603](../data/cves/2024/CVE-2024-50603.yml) | Aviatrix Controllers OS Command Injection Vulnerability | Aviatrix Controllers | 9.8 | 98.5% |  |  |
-| 273 | P2 | [CVE-2021-21311](../data/cves/2021/CVE-2021-21311.yml) | Adminer Server-Side Request Forgery Vulnerability | Adminer Adminer | 7.2 | 98.5% |  | 🧪 |
-| 274 | P1 | [CVE-2023-48788](../data/cves/2023/CVE-2023-48788.yml) | Fortinet FortiClient EMS SQL Injection Vulnerability | Fortinet FortiClient EMS | 9.8 | 98.4% | 🔒 | 💥 |
-| 275 | P2 | [CVE-2026-34486](../data/cves/2026/CVE-2026-34486.yml) | Apache Tomcat Missing Encryption of Sensitive Data Vulnerability | Apache Tomcat | 7.5 | 98.4% |  | 🧪 |
-| 276 | P1 | [CVE-2022-21587](../data/cves/2022/CVE-2022-21587.yml) | Oracle E-Business Suite Unspecified Vulnerability | Oracle E-Business Suite | 9.8 | 98.3% | 🔒 | 💥🛡 |
-| 277 | P1 | [CVE-2017-15944](../data/cves/2017/CVE-2017-15944.yml) | Palo Alto Networks PAN-OS Remote Code Execution Vulnerability | Palo Alto Networks PAN-OS | 9.8 | 98.3% |  | 💥 |
-| 278 | P1 | [CVE-2018-1000861](../data/cves/2018/CVE-2018-1000861.yml) | Jenkins Stapler Web Framework Deserialization of Untrusted Data Vulnerability | Jenkins Jenkins Stapler Web Framework | 9.8 | 98.3% |  | 💥🧪 |
-| 279 | P1 | [CVE-2016-1555](../data/cves/2016/CVE-2016-1555.yml) | NETGEAR Multiple WAP Devices Command Injection Vulnerability | NETGEAR Wireless Access Point (WAP) Devices | 9.8 | 98.3% |  | 💥 |
-| 280 | P1 | [CVE-2020-11651](../data/cves/2020/CVE-2020-11651.yml) | SaltStack Salt Authentication Bypass Vulnerability | SaltStack Salt | 9.8 | 98.3% |  | 💥🧪 |
-| 281 | P1 | [CVE-2022-22947](../data/cves/2022/CVE-2022-22947.yml) | VMware Spring Cloud Gateway Code Injection Vulnerability | VMware Spring Cloud Gateway | 10 | 98.3% |  | 💥🧪 |
-| 282 | P3 | [CVE-2024-12987](../data/cves/2024/CVE-2024-12987.yml) | DrayTek Vigor Routers OS Command Injection Vulnerability | DrayTek Vigor Routers | 6.9 | 98.2% |  |  |
-| 283 | P2 | [CVE-2020-11738](../data/cves/2020/CVE-2020-11738.yml) | WordPress Snap Creek Duplicator Plugin File Download Vulnerability | WordPress Snap Creek Duplicator Plugin | 7.5 | 98.2% |  | 💥 |
-| 284 | P1 | [CVE-2012-0507](../data/cves/2012/CVE-2012-0507.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 98.2% | 🔒 | 💥 |
-| 285 | P2 | [CVE-2021-33766](../data/cves/2021/CVE-2021-33766.yml) | Microsoft Exchange Server Information Disclosure | Microsoft Exchange Server | 7.3 | 98.2% |  | 🛡 |
-| 286 | P1 | [CVE-2020-6207](../data/cves/2020/CVE-2020-6207.yml) | SAP Solution Manager Missing Authentication for Critical Function Vulnerability | SAP Solution Manager | 9.8 | 98.2% |  | 💥 |
-| 287 | P2 | [CVE-2021-39144](../data/cves/2021/CVE-2021-39144.yml) | XStream Remote Code Execution Vulnerability | XStream XStream | 8.5 | 98.2% |  | 💥 |
-| 288 | P1 | [CVE-2023-27524](../data/cves/2023/CVE-2023-27524.yml) | Apache Superset Insecure Default Initialization of Resource Vulnerability | Apache Superset | 9.8 | 98.1% |  | 💥🧪 |
-| 289 | P1 | [CVE-2019-5544](../data/cves/2019/CVE-2019-5544.yml) | VMware ESXi and Horizon DaaS OpenSLP Heap-Based Buffer Overflow Vulnerability | VMware VMware ESXi and Horizon DaaS | 9.8 | 98.1% | 🔒 |  |
-| 290 | P2 | [CVE-2024-3272](../data/cves/2024/CVE-2024-3272.yml) | D-Link Multiple NAS Devices Use of Hard-Coded Credentials Vulnerability | D-Link Multiple NAS Devices | 9.8 | 98.1% |  |  |
-| 291 | P3 | [CVE-2020-11652](../data/cves/2020/CVE-2020-11652.yml) | SaltStack Salt Path Traversal Vulnerability | SaltStack Salt | 6.5 | 98.1% |  | 💥🧪 |
-| 292 | P2 | [CVE-2022-26138](../data/cves/2022/CVE-2022-26138.yml) | Atlassian Questions For Confluence App Hard-coded Credentials Vulnerability | Atlassian Confluence | 9.8 | 98.1% |  |  |
-| 293 | P2 | [CVE-2023-25717](../data/cves/2023/CVE-2023-25717.yml) | Multiple Ruckus Wireless Products CSRF and RCE Vulnerability | Ruckus Wireless Multiple Products | 9.8 | 98.1% |  | 🛡 |
-| 294 | P2 | [CVE-2021-35395](../data/cves/2021/CVE-2021-35395.yml) | Realtek AP-Router SDK Buffer Overflow Vulnerability | Realtek AP-Router SDK | 9.8 | 98.1% |  |  |
-| 295 | P1 | [CVE-2022-29303](../data/cves/2022/CVE-2022-29303.yml) | SolarView Compact Command Injection Vulnerability | SolarView Compact | 9.8 | 98.0% |  | 💥 |
-| 296 | P2 | [CVE-2020-17519](../data/cves/2020/CVE-2020-17519.yml) | Apache Flink Improper Access Control Vulnerability | Apache Flink | 7.5 | 98.0% |  | 💥🧪 |
-| 297 | P2 | [CVE-2020-14864](../data/cves/2020/CVE-2020-14864.yml) | Oracle Business Intelligence Enterprise Edition Path Transversal | Oracle Intelligence Enterprise Edition | 7.5 | 98.0% |  | 💥 |
-| 298 | P2 | [CVE-2025-68613](../data/cves/2025/CVE-2025-68613.yml) | n8n Improper Control of Dynamically-Managed Code Resources Vulnerability | n8n n8n | 8.8 | 98.0% |  | 💥🧪 |
-| 299 | P1 | [CVE-2022-22536](../data/cves/2022/CVE-2022-22536.yml) | SAP Multiple Products HTTP Request Smuggling Vulnerability | SAP Multiple Products | 10 | 97.9% |  | 💥 |
-| 300 | P2 | [CVE-2018-19410](../data/cves/2018/CVE-2018-19410.yml) | Paessler PRTG Network Monitor Local File Inclusion Vulnerability | Paessler PRTG Network Monitor | 9.8 | 97.9% |  |  |
-| 301 | P2 | [CVE-2020-14883](../data/cves/2020/CVE-2020-14883.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.2 | 97.9% |  | 💥 |
-| 302 | P2 | [CVE-2023-25280](../data/cves/2023/CVE-2023-25280.yml) | D-Link DIR-820 Router OS Command Injection Vulnerability | D-Link DIR-820 Router | 9.8 | 97.9% |  |  |
-| 303 | P2 | [CVE-2021-40444](../data/cves/2021/CVE-2021-40444.yml) | Microsoft MSHTML Remote Code Execution Vulnerability | Microsoft MSHTML | 8.8 | 97.8% | 🔒 | 💥🛡 |
-| 304 | P2 | [CVE-2021-45382](../data/cves/2021/CVE-2021-45382.yml) | D-Link Multiple Routers Remote Code Execution Vulnerability | D-Link Multiple Routers | 9.8 | 97.8% |  |  |
-| 305 | P1 | [CVE-2024-40711](../data/cves/2024/CVE-2024-40711.yml) | Veeam Backup and Replication Deserialization Vulnerability | Veeam Backup & Replication | 9.8 | 97.8% | 🔒 |  |
-| 306 | P3 | [CVE-2020-8193](../data/cves/2020/CVE-2020-8193.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Authorization Bypass Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 6.5 | 97.8% |  | 💥🛡 |
-| 307 | P1 | [CVE-2023-20887](../data/cves/2023/CVE-2023-20887.yml) | Vmware Aria Operations for Networks Command Injection Vulnerability | VMware Aria Operations for Networks | 9.8 | 97.8% |  | 💥 |
-| 308 | P2 | [CVE-2021-36380](../data/cves/2021/CVE-2021-36380.yml) | Sunhillo SureLine OS Command Injection Vulnerablity | Sunhillo SureLine | 9.8 | 97.8% |  |  |
-| 309 | P2 | [CVE-2025-20281](../data/cves/2025/CVE-2025-20281.yml) | Cisco Identity Services Engine Injection Vulnerability | Cisco Identity Services Engine | 10 | 97.8% |  |  |
-| 310 | P1 | [CVE-2015-7450](../data/cves/2015/CVE-2015-7450.yml) | IBM WebSphere Application Server and Server Hypervisor Edition Code Injection. | IBM WebSphere Application Server and Server Hypervisor Edition | 9.8 | 97.8% |  | 💥 |
-| 311 | P2 | [CVE-2026-21643](../data/cves/2026/CVE-2026-21643.yml) | Fortinet FortiClient EMS SQL Injection Vulnerability | Fortinet FortiClient EMS | 9.8 | 97.7% |  |  |
-| 312 | P2 | [CVE-2022-43769](../data/cves/2022/CVE-2022-43769.yml) | Hitachi Vantara Pentaho BA Server Special Element Injection Vulnerability | Hitachi Vantara Pentaho Business Analytics (BA) Server | 7.2 | 97.7% |  | 💥 |
-| 313 | P2 | [CVE-2025-34028](../data/cves/2025/CVE-2025-34028.yml) | Commvault Command Center Path Traversal Vulnerability | Commvault Command Center | 9.3 | 97.6% |  |  |
-| 314 | P1 | [CVE-2021-42237](../data/cves/2021/CVE-2021-42237.yml) | Sitecore XP Remote Command Execution Vulnerability | Sitecore XP | 9.8 | 97.6% | 🔒 | 💥🛡 |
-| 315 | P1 | [CVE-2022-42475](../data/cves/2022/CVE-2022-42475.yml) | Fortinet FortiOS Heap-Based Buffer Overflow Vulnerability | Fortinet FortiOS | 9.8 | 97.5% | 🔒 | 🛡 |
-| 316 | P2 | [CVE-2020-25078](../data/cves/2020/CVE-2020-25078.yml) | D-Link DCS-2530L and DCS-2670L Devices Unspecified Vulnerability | D-Link DCS-2530L and DCS-2670L Devices | 7.5 | 97.5% |  |  |
-| 317 | P2 | [CVE-2016-3714](../data/cves/2016/CVE-2016-3714.yml) | ImageMagick Improper Input Validation Vulnerability | ImageMagick ImageMagick | 8.4 | 97.5% |  | 💥🧪 |
-| 318 | P1 | [CVE-2024-4358](../data/cves/2024/CVE-2024-4358.yml) | Progress Telerik Report Server Authentication Bypass by Spoofing Vulnerability | Progress Telerik Report Server | 9.8 | 97.5% |  | 💥 |
-| 319 | P1 | [CVE-2026-35273](../data/cves/2026/CVE-2026-35273.yml) | Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability | Oracle PeopleSoft Enterprise PeopleTools | 9.8 | 97.5% | 🔒 |  |
-| 320 | P1 | [CVE-2026-23760](../data/cves/2026/CVE-2026-23760.yml) | SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability | SmarterTools SmarterMail | 9.3 | 97.5% | 🔒 |  |
-| 321 | P2 | [CVE-2019-9082](../data/cves/2019/CVE-2019-9082.yml) | ThinkPHP Remote Code Execution Vulnerability | ThinkPHP ThinkPHP | 8.8 | 97.4% |  | 💥 |
-| 322 | P2 | [CVE-2020-1956](../data/cves/2020/CVE-2020-1956.yml) | Apache Kylin OS Command Injection Vulnerability | Apache Kylin | 8.8 | 97.4% |  |  |
-| 323 | P1 | [CVE-2007-3010](../data/cves/2007/CVE-2007-3010.yml) | Alcatel OmniPCX Enterprise Remote Code Execution Vulnerability | Alcatel OmniPCX Enterprise | 9.8 | 97.4% |  | 💥 |
-| 324 | P1 | [CVE-2026-85706](../data/cves/2026/CVE-2026-85706.yml) | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | GitLab Community Edition and Enterprise Edition | 10 | 97.4% |  | 💥🧪 |
-| 325 | P1 | [CVE-2020-25213](../data/cves/2020/CVE-2020-25213.yml) | WordPress File Manager Plugin Remote Code Execution Vulnerability | WordPress File Manager Plugin | 9.8 | 97.3% |  | 💥 |
-| 326 | P2 | [CVE-2015-1641](../data/cves/2015/CVE-2015-1641.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 97.3% |  | 🛡 |
-| 327 | P1 | [CVE-2024-56145](../data/cves/2024/CVE-2024-56145.yml) | Craft CMS Code Injection Vulnerability | Craft CMS Craft CMS | 9.3 | 97.3% |  | 💥🧪 |
-| 328 | P1 | [CVE-2019-1003030](../data/cves/2019/CVE-2019-1003030.yml) | Jenkins Matrix Project Plugin Remote Code Execution Vulnerability | Jenkins Matrix Project Plugin | 9.9 | 97.2% |  | 💥 |
-| 329 | P1 | [CVE-2024-41713](../data/cves/2024/CVE-2024-41713.yml) | Mitel MiCollab Path Traversal Vulnerability | Mitel MiCollab | 9.1 | 97.2% | 🔒 |  |
-| 330 | P2 | [CVE-2023-24489](../data/cves/2023/CVE-2023-24489.yml) | Citrix Content Collaboration ShareFile Improper Access Control Vulnerability | Citrix Content Collaboration | 9.8 | 97.2% |  |  |
-| 331 | P2 | [CVE-2019-3398](../data/cves/2019/CVE-2019-3398.yml) | Atlassian Confluence Server and Data Center Path Traversal Vulnerability | Atlassian Confluence Server and Data Center | 8.8 | 97.2% |  | 💥🛡 |
-| 332 | P2 | [CVE-2025-2747](../data/cves/2025/CVE-2025-2747.yml) | Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability | Kentico Xperience CMS | 9.8 | 97.2% |  |  |
-| 333 | P2 | [CVE-2023-23397](../data/cves/2023/CVE-2023-23397.yml) | Microsoft Office Outlook Privilege Escalation Vulnerability | Microsoft Office | 9.8 | 97.2% |  | 🛡 |
-| 334 | P2 | [CVE-2025-5086](../data/cves/2025/CVE-2025-5086.yml) | Dassault Systèmes DELMIA Apriso Deserialization of Untrusted Data Vulnerability | Dassault Systèmes DELMIA Apriso | 9 | 97.2% |  |  |
-| 335 | P2 | [CVE-2024-20439](../data/cves/2024/CVE-2024-20439.yml) | Cisco Smart Licensing Utility Static Credential Vulnerability | Cisco Smart Licensing Utility | 9.8 | 97.1% |  |  |
-| 336 | P1 | [CVE-2020-17463](../data/cves/2020/CVE-2020-17463.yml) | Fuel CMS SQL Injection Vulnerability | Fuel CMS Fuel CMS | 9.8 | 97.1% |  | 💥 |
-| 337 | P2 | [CVE-2017-17562](../data/cves/2017/CVE-2017-17562.yml) | Embedthis GoAhead Remote Code Execution Vulnerability | Embedthis GoAhead | 8.1 | 97.1% |  | 💥🧪 |
-| 338 | P1 | [CVE-2020-2555](../data/cves/2020/CVE-2020-2555.yml) | Oracle Multiple Products Remote Code Execution Vulnerability | Oracle Multiple Products | 9.8 | 97.1% |  | 💥 |
-| 339 | P2 | [CVE-2023-52163](../data/cves/2023/CVE-2023-52163.yml) | Digiever DS-2105 Pro Missing Authorization Vulnerability | Digiever DS-2105 Pro | 8.8 | 97.1% |  |  |
-| 340 | P2 | [CVE-2015-2051](../data/cves/2015/CVE-2015-2051.yml) | D-Link DIR-645 Router Remote Code Execution Vulnerability | D-Link DIR-645 Router | 8.8 | 97.1% |  | 💥 |
-| 341 | P1 | [CVE-2013-0422](../data/cves/2013/CVE-2013-0422.yml) | Oracle JRE Remote Code Execution Vulnerability | Oracle Java Runtime Environment (JRE) | 9.8 | 97.1% | 🔒 | 💥 |
-| 342 | P1 | [CVE-2023-38203](../data/cves/2023/CVE-2023-38203.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 97.1% | 🔒 |  |
-| 343 | P1 | [CVE-2022-0543](../data/cves/2022/CVE-2022-0543.yml) | Debian-specific Redis Server Lua Sandbox Escape Vulnerability | Redis Debian-specific Redis Servers | 10 | 97.0% |  | 💥🧪 |
-| 344 | P1 | [CVE-2014-0780](../data/cves/2014/CVE-2014-0780.yml) | InduSoft Web Studio NTWebServer Directory Traversal Vulnerability | InduSoft Web Studio | 9.8 | 97.0% |  | 💥 |
-| 345 | P2 | [CVE-2017-8291](../data/cves/2017/CVE-2017-8291.yml) | Artifex Ghostscript Type Confusion Vulnerability | Artifex Ghostscript | 7.8 | 97.0% |  | 💥 |
-| 346 | P1 | [CVE-2018-1273](../data/cves/2018/CVE-2018-1273.yml) | VMware Tanzu Spring Data Commons Property Binder Vulnerability | VMware Tanzu Spring Data Commons | 9.8 | 97.0% | 🔒 | 🧪 |
-| 347 | P2 | [CVE-2026-20253](../data/cves/2026/CVE-2026-20253.yml) | Splunk Enterprise Missing Authentication for Critical Function Vulnerability | Splunk Enterprise | 9.8 | 96.9% |  | 🛡 |
-| 348 | P2 | [CVE-2024-57727](../data/cves/2024/CVE-2024-57727.yml) | SimpleHelp Path Traversal Vulnerability | SimpleHelp SimpleHelp | 7.5 | 96.9% | 🔒 | 💥 |
-| 349 | P2 | [CVE-2016-3081](../data/cves/2016/CVE-2016-3081.yml) | Apache Struts Command Injection Vulnerability | Apache Struts | 8.1 | 96.9% |  | 💥 |
-| 350 | P2 | [CVE-2010-3962](../data/cves/2010/CVE-2010-3962.yml) | Microsoft Internet Explorer Uninitialized Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.1 | 96.9% |  | 💥 |
-| 351 | P2 | [CVE-2021-41277](../data/cves/2021/CVE-2021-41277.yml) | Metabase GeoJSON API Local File Inclusion Vulnerability | Metabase Metabase | 7.5 | 96.9% |  | 🧪 |
-| 352 | P2 | [CVE-2026-33017](../data/cves/2026/CVE-2026-33017.yml) | Langflow Code Injection Vulnerability | Langflow Langflow | 9.3 | 96.8% |  | 💥🧪 |
-| 353 | P2 | [CVE-2018-14847](../data/cves/2018/CVE-2018-14847.yml) | MikroTik Router OS Directory Traversal Vulnerability | MikroTik RouterOS | 9.1 | 96.8% |  | 💥 |
-| 354 | P2 | [CVE-2020-25223](../data/cves/2020/CVE-2020-25223.yml) | Sophos SG UTM Remote Code Execution Vulnerability | Sophos SG UTM | 9.8 | 96.8% |  | 💥 |
-| 355 | P2 | [CVE-2021-22502](../data/cves/2021/CVE-2021-22502.yml) | Micro Focus Operation Bridge Report (OBR) Remote Code Execution Vulnerability | Micro Focus Operation Bridge Reporter (OBR) | 9.8 | 96.7% |  | 💥 |
-| 356 | P2 | [CVE-2020-1350](../data/cves/2020/CVE-2020-1350.yml) | Microsoft Windows DNS Server Remote Code Execution Vulnerability | Microsoft Windows | 10 | 96.7% |  | 🛡 |
-| 357 | P1 | [CVE-2023-46747](../data/cves/2023/CVE-2023-46747.yml) | F5 BIG-IP Configuration Utility Authentication Bypass Vulnerability | F5 BIG-IP Configuration Utility | 9.8 | 96.7% | 🔒 | 💥🛡 |
-| 358 | P2 | [CVE-2019-20500](../data/cves/2019/CVE-2019-20500.yml) | D-Link DWL-2600AP Access Point Command Injection Vulnerability | D-Link DWL-2600AP Access Point | 7.8 | 96.7% |  | 💥 |
-| 359 | P1 | [CVE-2019-7192](../data/cves/2019/CVE-2019-7192.yml) | QNAP Photo Station Improper Access Control Vulnerability | QNAP Photo Station | 9.8 | 96.7% | 🔒 | 💥 |
-| 360 | P1 | [CVE-2018-6530](../data/cves/2018/CVE-2018-6530.yml) | D-Link Multiple Routers OS Command Injection Vulnerability | D-Link Multiple Routers | 9.8 | 96.7% | 🔒 |  |
-| 361 | P2 | [CVE-2011-3544](../data/cves/2011/CVE-2011-3544.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE JDK and JRE | 9.8 | 96.7% |  | 💥 |
-| 362 | P2 | [CVE-2009-0927](../data/cves/2009/CVE-2009-0927.yml) | Adobe Reader and Adobe Acrobat Stack-Based Buffer Overflow Vulnerability | Adobe Reader and Acrobat | 8.8 | 96.6% |  | 💥 |
-| 363 | P2 | [CVE-2023-33246](../data/cves/2023/CVE-2023-33246.yml) | Apache RocketMQ Command Execution Vulnerability | Apache RocketMQ | 9.8 | 96.6% |  | 💥🧪 |
-| 364 | P2 | [CVE-2009-1151](../data/cves/2009/CVE-2009-1151.yml) | phpMyAdmin Remote Code Execution Vulnerability | phpMyAdmin phpMyAdmin | 9.8 | 96.6% |  | 💥 |
-| 365 | P2 | [CVE-2020-8260](../data/cves/2020/CVE-2020-8260.yml) | Ivanti Pulse Connect Secure Code Execution Vulnerability | Ivanti Pulse Connect Secure | 7.2 | 96.5% |  | 💥 |
-| 366 | P2 | [CVE-2020-17530](../data/cves/2020/CVE-2020-17530.yml) | Apache Struts Remote Code Execution Vulnerability | Apache Struts | 9.8 | 96.5% |  | 💥 |
-| 367 | P2 | [CVE-2010-0840](../data/cves/2010/CVE-2010-0840.yml) | Oracle JRE Unspecified Vulnerability | Oracle Java Runtime Environment (JRE) | 9.8 | 96.3% |  | 💥 |
-| 368 | P2 | [CVE-2025-11371](../data/cves/2025/CVE-2025-11371.yml) | Gladinet CentreStack and Triofox Files or Directories Accessible to External Parties Vulnerability | Gladinet CentreStack and Triofox | 7.5 | 96.3% |  | 💥 |
-| 369 | P1 | [CVE-2019-7195](../data/cves/2019/CVE-2019-7195.yml) | QNAP Photo Station Path Traversal Vulnerability | QNAP Photo Station | 9.8 | 96.3% | 🔒 | 💥 |
-| 370 | P2 | [CVE-2025-54068](../data/cves/2025/CVE-2025-54068.yml) | Laravel Livewire Code Injection Vulnerability | Laravel Livewire | 9.2 | 96.3% |  | 🧪 |
-| 371 | P2 | [CVE-2021-35587](../data/cves/2021/CVE-2021-35587.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.8 | 96.3% |  | 💥 |
-| 372 | P2 | [CVE-2017-3506](../data/cves/2017/CVE-2017-3506.yml) | Oracle WebLogic Server OS Command Injection Vulnerability | Oracle WebLogic Server | 7.4 | 96.3% |  |  |
-| 373 | P2 | [CVE-2026-63030](../data/cves/2026/CVE-2026-63030.yml) | WordPress Core Interpretation Conflict Vulnerability | WordPress Core | 9.8 | 96.3% |  | 💥🧪🛡 |
-| 374 | P2 | [CVE-2025-61884](../data/cves/2025/CVE-2025-61884.yml) | Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability | Oracle E-Business Suite | 7.5 | 96.2% | 🔒 |  |
-| 375 | P2 | [CVE-2026-0257](../data/cves/2026/CVE-2026-0257.yml) | Palo Alto Networks PAN-OS Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 7.8 | 96.1% | 🔒 |  |
-| 376 | P2 | [CVE-2019-20085](../data/cves/2019/CVE-2019-20085.yml) | TVT NVMS-1000 Directory Traversal Vulnerability | TVT NVMS-1000 | 7.5 | 96.1% |  | 💥 |
-| 377 | P2 | [CVE-2022-24112](../data/cves/2022/CVE-2022-24112.yml) | Apache APISIX Authentication Bypass Vulnerability | Apache APISIX | 9.8 | 96.1% |  | 💥🧪 |
-| 378 | P2 | [CVE-2018-20250](../data/cves/2018/CVE-2018-20250.yml) | WinRAR Absolute Path Traversal Vulnerability | RARLAB WinRAR | 7.8 | 96.0% | 🔒 | 💥 |
-| 379 | P1 | [CVE-2024-55591](../data/cves/2024/CVE-2024-55591.yml) | Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability | Fortinet FortiOS and FortiProxy | 9.8 | 95.9% | 🔒 |  |
-| 380 | P2 | [CVE-2019-1652](../data/cves/2019/CVE-2019-1652.yml) | Cisco Small Business Routers Improper Input Validation Vulnerability | Cisco Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers | 7.2 | 95.9% |  | 💥 |
-| 381 | P2 | [CVE-2021-20124](../data/cves/2021/CVE-2021-20124.yml) | Draytek VigorConnect Path Traversal Vulnerability | DrayTek VigorConnect | 7.5 | 95.9% |  |  |
-| 382 | P2 | [CVE-2019-7256](../data/cves/2019/CVE-2019-7256.yml) | Nice Linear eMerge E3-Series OS Command Injection Vulnerability | Nice Linear eMerge E3-Series | 9.8 | 95.9% |  | 💥 |
-| 383 | P2 | [CVE-2020-5847](../data/cves/2020/CVE-2020-5847.yml) | Unraid Remote Code Execution Vulnerability | Unraid Unraid | 9.8 | 95.8% |  | 💥 |
-| 384 | P2 | [CVE-2020-1147](../data/cves/2020/CVE-2020-1147.yml) | Microsoft .NET Framework, SharePoint, and Visual Studio Remote Code Execution Vulnerability | Microsoft .NET Framework, SharePoint, Visual Studio | 7.8 | 95.8% |  | 💥 |
-| 385 | P2 | [CVE-2022-36537](../data/cves/2022/CVE-2022-36537.yml) | ZK Framework AuUploader Unspecified Vulnerability | ZK Framework AuUploader | 7.5 | 95.8% | 🔒 |  |
-| 386 | P2 | [CVE-2026-87902](../data/cves/2026/CVE-2026-87902.yml) | WordPress Core Remote File Inclusion Vulnerability | WordPress Core | 8.1 | 95.8% |  | 💥 |
-| 387 | P2 | [CVE-2024-47575](../data/cves/2024/CVE-2024-47575.yml) | Fortinet FortiManager Missing Authentication Vulnerability | Fortinet FortiManager | 9.8 | 95.8% |  | 💥 |
-| 388 | P2 | [CVE-2021-26857](../data/cves/2021/CVE-2021-26857.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 95.8% | 🔒 | 🛡 |
-| 389 | P2 | [CVE-2025-12480](../data/cves/2025/CVE-2025-12480.yml) | Gladinet Triofox Improper Access Control Vulnerability | Gladinet Triofox | 9.1 | 95.7% |  |  |
-| 390 | P2 | [CVE-2025-54236](../data/cves/2025/CVE-2025-54236.yml) | Adobe Commerce and Magento Improper Input Validation Vulnerability | Adobe Commerce and Magento | 9.1 | 95.7% |  | 💥 |
-| 391 | P2 | [CVE-2022-23131](../data/cves/2022/CVE-2022-23131.yml) | Zabbix Frontend Authentication Bypass Vulnerability | Zabbix Frontend | 9.8 | 95.7% |  |  |
-| 392 | P2 | [CVE-2020-5410](../data/cves/2020/CVE-2020-5410.yml) | VMware Tanzu Spring Cloud Config Directory Traversal Vulnerability | VMware Tanzu Spring Cloud Configuration (Config) Server | 7.5 | 95.6% |  | 💥 |
-| 393 | P2 | [CVE-2016-0752](../data/cves/2016/CVE-2016-0752.yml) | Ruby on Rails Directory Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 95.5% |  | 💥 |
-| 394 | P1 | [CVE-2018-11138](../data/cves/2018/CVE-2018-11138.yml) | Quest KACE System Management Appliance Remote Command Execution Vulnerability | Quest KACE System Management Appliance | 9.8 | 95.5% | 🔒 | 💥 |
-| 395 | P1 | [CVE-2022-41352](../data/cves/2022/CVE-2022-41352.yml) | Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 95.5% | 🔒 | 💥 |
-| 396 | P2 | [CVE-2025-24016](../data/cves/2025/CVE-2025-24016.yml) | Wazuh Server Deserialization of Untrusted Data Vulnerability | Wazuh Wazuh Server | 9.9 | 95.5% |  | 💥 |
-| 397 | P1 | [CVE-2025-26399](../data/cves/2025/CVE-2025-26399.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 95.5% | 🔒 | 🛡 |
-| 398 | P2 | [CVE-2024-1708](../data/cves/2024/CVE-2024-1708.yml) | ConnectWise ScreenConnect Path Traversal Vulnerability | ConnectWise ScreenConnect | 8.4 | 95.4% | 🔒 | 💥🛡 |
-| 399 | P2 | [CVE-2019-12989](../data/cves/2019/CVE-2019-12989.yml) | Citrix SD-WAN and NetScaler SQL Injection Vulnerability | Citrix SD-WAN and NetScaler | 9.8 | 95.4% |  | 💥 |
-| 400 | P2 | [CVE-2024-1212](../data/cves/2024/CVE-2024-1212.yml) | Progress Kemp LoadMaster OS Command Injection Vulnerability | Progress Kemp LoadMaster | 9.8 | 95.4% |  | 💥🛡 |
-| 401 | P1 | [CVE-2019-11580](../data/cves/2019/CVE-2019-11580.yml) | Atlassian Crowd and Crowd Data Center Remote Code Execution Vulnerability | Atlassian Crowd and Crowd Data Center | 9.8 | 95.4% | 🔒 | 💥 |
-| 402 | P2 | [CVE-2015-0313](../data/cves/2015/CVE-2015-0313.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 95.3% |  | 💥 |
-| 403 | P2 | [CVE-2019-7609](../data/cves/2019/CVE-2019-7609.yml) | Kibana Arbitrary Code Execution | Elastic Kibana | 10 | 95.3% |  | 💥🧪 |
-| 404 | P1 | [CVE-2024-53704](../data/cves/2024/CVE-2024-53704.yml) | SonicWall SonicOS SSLVPN Improper Authentication Vulnerability | SonicWall SonicOS | 9.8 | 95.3% | 🔒 |  |
-| 405 | P2 | [CVE-2018-14933](../data/cves/2018/CVE-2018-14933.yml) | NUUO NVRmini Devices OS Command Injection Vulnerability | NUUO NVRmini Devices | 9.8 | 95.2% |  | 💥 |
-| 406 | P2 | [CVE-2018-0798](../data/cves/2018/CVE-2018-0798.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 8.8 | 95.1% |  |  |
-| 407 | P2 | [CVE-2017-12637](../data/cves/2017/CVE-2017-12637.yml) | SAP NetWeaver Directory Traversal Vulnerability | SAP NetWeaver | 7.5 | 95.1% |  |  |
-| 408 | P2 | [CVE-2020-2883](../data/cves/2020/CVE-2020-2883.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 9.8 | 94.9% |  | 💥 |
-| 409 | P2 | [CVE-2021-4034](../data/cves/2021/CVE-2021-4034.yml) | PwnKit | polkit pkexec | 7.8 | 94.9% | 🔒 | 💥🧪🛡 |
-| 410 | P2 | [CVE-2014-6332](../data/cves/2014/CVE-2014-6332.yml) | Microsoft Windows Object Linking & Embedding (OLE) Automation Array Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 94.9% |  | 💥 |
-| 411 | P2 | [CVE-2023-7028](../data/cves/2023/CVE-2023-7028.yml) | GitLab Community and Enterprise Editions Improper Access Control Vulnerability | GitLab GitLab CE/EE | 9.8 | 94.9% |  | 💥 |
-| 412 | P2 | [CVE-2017-9822](../data/cves/2017/CVE-2017-9822.yml) | DotNetNuke (DNN) Remote Code Execution Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 8.8 | 94.8% | 🔒 | 💥 |
-| 413 | P2 | [CVE-2025-30406](../data/cves/2025/CVE-2025-30406.yml) | Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability | Gladinet CentreStack | 9.8 | 94.7% |  | 💥🛡 |
-| 414 | P2 | [CVE-2020-6287](../data/cves/2020/CVE-2020-6287.yml) | SAP NetWeaver Missing Authentication for Critical Function Vulnerability | SAP NetWeaver | 10 | 94.7% |  | 💥 |
-| 415 | P2 | [CVE-2024-21413](../data/cves/2024/CVE-2024-21413.yml) | Microsoft Outlook Improper Input Validation Vulnerability | Microsoft Office Outlook | 9.8 | 94.7% |  | 🧪 |
-| 416 | P1 | [CVE-2026-20131](../data/cves/2026/CVE-2026-20131.yml) | Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability | Cisco Secure Firewall Management Center (FMC) | 10 | 94.5% | 🔒 |  |
-| 417 | P2 | [CVE-2017-18368](../data/cves/2017/CVE-2017-18368.yml) | Zyxel P660HN-T1A Routers Command Injection Vulnerability | Zyxel P660HN-T1A Routers | 9.8 | 94.5% |  | 💥 |
-| 418 | P2 | [CVE-2026-42271](../data/cves/2026/CVE-2026-42271.yml) | BerriAI LiteLLM Command Injection Vulnerability | BerriAI LiteLLM | 8.7 | 94.5% |  | 💥 |
-| 419 | P2 | [CVE-2020-14644](../data/cves/2020/CVE-2020-14644.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 94.5% |  |  |
-| 420 | P2 | [CVE-2023-38950](../data/cves/2023/CVE-2023-38950.yml) | ZKTeco BioTime Path Traversal Vulnerability | ZKTeco BioTime | 7.5 | 94.4% |  |  |
-| 421 | P1 | [CVE-2019-7194](../data/cves/2019/CVE-2019-7194.yml) | QNAP Photo Station Path Traversal Vulnerability | QNAP Photo Station | 9.8 | 94.4% | 🔒 | 💥 |
-| 422 | P2 | [CVE-2024-48248](../data/cves/2024/CVE-2024-48248.yml) | NAKIVO Backup and Replication Absolute Path Traversal Vulnerability | NAKIVO Backup and Replication | 8.6 | 94.4% |  |  |
-| 423 | P2 | [CVE-2025-8088](../data/cves/2025/CVE-2025-8088.yml) | RARLAB WinRAR Path Traversal Vulnerability | RARLAB WinRAR | 8.4 | 94.3% | 🔒 | 🛡 |
-| 424 | P1 | [CVE-2016-4117](../data/cves/2016/CVE-2016-4117.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 9.8 | 94.3% | 🔒 | 💥 |
-| 425 | P2 | [CVE-2024-20353](../data/cves/2024/CVE-2024-20353.yml) | Cisco ASA and FTD Denial of Service Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 8.6 | 94.2% |  |  |
-| 426 | P2 | [CVE-2025-57819](../data/cves/2025/CVE-2025-57819.yml) | Sangoma FreePBX Authentication Bypass Vulnerability | Sangoma FreePBX | 10 | 94.2% |  | 💥 |
-| 427 | P2 | [CVE-2017-1000486](../data/cves/2017/CVE-2017-1000486.yml) | Primetek Primefaces Remote Code Execution Vulnerability | Primetek Primefaces Application | 9.8 | 94.1% |  | 💥 |
-| 428 | P2 | [CVE-2026-35616](../data/cves/2026/CVE-2026-35616.yml) | Fortinet FortiClient EMS Improper Access Control Vulnerability | Fortinet FortiClient EMS | 9.8 | 94.1% |  |  |
-| 429 | P1 | [CVE-2024-55956](../data/cves/2024/CVE-2024-55956.yml) | Cleo Multiple Products Unauthenticated File Upload Vulnerability | Cleo Multiple Products | 9.8 | 94.0% | 🔒 | 💥 |
-| 430 | P1 | [CVE-2024-51378](../data/cves/2024/CVE-2024-51378.yml) | CyberPanel Incorrect Default Permissions Vulnerability | CyberPersons CyberPanel | 9.8 | 94.0% | 🔒 | 💥 |
-| 431 | P1 | [CVE-2026-63077](../data/cves/2026/CVE-2026-63077.yml) | JetBrains TeamCity Deserialization of Untrusted Data Vulnerability | JetBrains TeamCity | 9.8 | 93.9% | 🔒 | 💥 |
-| 432 | P2 | [CVE-2022-27924](../data/cves/2022/CVE-2022-27924.yml) | Synacor Zimbra Collaboration Suite (ZCS) Command Injection Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.5 | 93.9% | 🔒 |  |
-| 433 | P2 | [CVE-2025-47812](../data/cves/2025/CVE-2025-47812.yml) | Wing FTP Server Improper Neutralization of Null Byte or NUL Character Vulnerability | Wing FTP Server Wing FTP Server | 10 | 93.9% |  | 💥🧪 |
-| 434 | P1 | [CVE-2026-1731](../data/cves/2026/CVE-2026-1731.yml) | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) | 9.9 | 93.9% | 🔒 | 💥 |
-| 435 | P2 | [CVE-2013-0625](../data/cves/2013/CVE-2013-0625.yml) | Adobe ColdFusion Authentication Bypass Vulnerability | Adobe ColdFusion | 9.8 | 93.8% |  | 💥 |
-| 436 | P2 | [CVE-2016-0189](../data/cves/2016/CVE-2016-0189.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 93.8% | 🔒 | 💥 |
-| 437 | P2 | [CVE-2024-9474](../data/cves/2024/CVE-2024-9474.yml) | Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability | Palo Alto Networks PAN-OS | 6.9 | 93.8% | 🔒 | 💥 |
-| 438 | P2 | [CVE-2025-25181](../data/cves/2025/CVE-2025-25181.yml) | Advantive VeraCore SQL Injection Vulnerability | Advantive VeraCore | 7.5 | 93.7% |  |  |
-| 439 | P2 | [CVE-2025-34291](../data/cves/2025/CVE-2025-34291.yml) | Langflow Origin Validation Error Vulnerability | Langflow Langflow | 9.4 | 93.7% |  |  |
-| 440 | P2 | [CVE-2021-26858](../data/cves/2021/CVE-2021-26858.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 93.7% | 🔒 | 🛡 |
-| 441 | P2 | [CVE-2020-7796](../data/cves/2020/CVE-2020-7796.yml) | Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability | Synacor Zimbra Collaboration Suite | 9.8 | 93.6% |  |  |
-| 442 | P2 | [CVE-2020-2551](../data/cves/2020/CVE-2020-2551.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.8 | 93.6% |  |  |
-| 443 | P2 | [CVE-2026-39808](../data/cves/2026/CVE-2026-39808.yml) | Fortinet FortiSandbox OS Command Injection Vulnerability | Fortinet FortiSandbox | 9.8 | 93.6% |  |  |
-| 444 | P1 | [CVE-2012-1723](../data/cves/2012/CVE-2012-1723.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 93.6% | 🔒 | 💥 |
-| 445 | P2 | [CVE-2025-4008](../data/cves/2025/CVE-2025-4008.yml) | Smartbedded Meteobridge Command Injection Vulnerability | Smartbedded Meteobridge | 8.7 | 93.5% |  |  |
-| 446 | P2 | [CVE-2024-28987](../data/cves/2024/CVE-2024-28987.yml) | SolarWinds Web Help Desk Hardcoded Credential Vulnerability | SolarWinds Web Help Desk | 9.1 | 93.5% |  | 💥 |
-| 447 | P2 | [CVE-2025-54309](../data/cves/2025/CVE-2025-54309.yml) | CrushFTP Unprotected Alternate Channel Vulnerability | CrushFTP CrushFTP | 9.8 | 93.5% |  | 🧪🛡 |
-| 448 | P3 | [CVE-2023-36846](../data/cves/2023/CVE-2023-36846.yml) | Juniper Junos OS SRX Series Missing Authentication for Critical Function Vulnerability | Juniper Junos OS | 5.3 | 93.5% |  |  |
-| 449 | P2 | [CVE-2018-14667](../data/cves/2018/CVE-2018-14667.yml) | Red Hat JBoss RichFaces Framework Expression Language Injection Vulnerability | Red Hat JBoss RichFaces Framework | 9.8 | 93.5% |  |  |
-| 450 | P2 | [CVE-2025-11953](../data/cves/2025/CVE-2025-11953.yml) | React Native Community CLI OS Command Injection Vulnerability | React Native Community CLI | 9.8 | 93.4% |  |  |
-| 451 | P2 | [CVE-2021-27561](../data/cves/2021/CVE-2021-27561.yml) | Yealink Device Management Server-Side Request Forgery (SSRF) Vulnerability | Yealink Device Management | 9.8 | 93.3% |  |  |
-| 452 | P2 | [CVE-2017-0143](../data/cves/2017/CVE-2017-0143.yml) | Microsoft Windows Server Message Block (SMBv1) Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 93.3% | 🔒 | 💥 |
-| 453 | P2 | [CVE-2021-44077](../data/cves/2021/CVE-2021-44077.yml) | Zoho ManageEngine ServiceDesk Plus Remote Code Execution Vulnerability | Zoho ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus | 9.8 | 93.3% |  | 💥🛡 |
-| 454 | P2 | [CVE-2018-0802](../data/cves/2018/CVE-2018-0802.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 93.3% | 🔒 |  |
-| 455 | P2 | [CVE-2020-5849](../data/cves/2020/CVE-2020-5849.yml) | Unraid Authentication Bypass Vulnerability | Unraid Unraid | 7.5 | 93.2% |  | 💥 |
-| 456 | P2 | [CVE-2026-104935](../data/cves/2026/CVE-2026-104935.yml) | Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability | Ivanti Connect Secure | 8.6 | 93.1% |  |  |
-| 457 | P2 | [CVE-2013-0632](../data/cves/2013/CVE-2013-0632.yml) | Adobe ColdFusion Authentication Bypass Vulnerability | Adobe ColdFusion | 9.8 | 93.1% |  | 💥 |
-| 458 | P2 | [CVE-2016-4437](../data/cves/2016/CVE-2016-4437.yml) | Apache Shiro Code Execution Vulnerability | Apache Shiro | 9.8 | 93.0% |  | 💥🧪 |
-| 459 | P2 | [CVE-2023-20273](../data/cves/2023/CVE-2023-20273.yml) | Cisco IOS XE Web UI Command Injection Vulnerability | Cisco Cisco IOS XE Web UI | 7.2 | 92.9% |  | 💥 |
-| 460 | P2 | [CVE-2022-33891](../data/cves/2022/CVE-2022-33891.yml) | Apache Spark Command Injection Vulnerability | Apache Spark | 8.8 | 92.9% |  | 💥🛡 |
-| 461 | P1 | [CVE-2024-6670](../data/cves/2024/CVE-2024-6670.yml) | Progress WhatsUp Gold SQL Injection Vulnerability | Progress WhatsUp Gold | 9.8 | 92.9% | 🔒 | 💥 |
-| 462 | P2 | [CVE-2010-1871](../data/cves/2010/CVE-2010-1871.yml) | Red Hat Linux JBoss Seam 2 Remote Code Execution Vulnerability | Red Hat JBoss Seam 2 | 8.8 | 92.9% |  | 💥 |
-| 463 | P2 | [CVE-2018-10561](../data/cves/2018/CVE-2018-10561.yml) | Dasan GPON Routers Authentication Bypass Vulnerability | Dasan Gigabit Passive Optical Network (GPON) Routers | 9.8 | 92.8% |  | 💥 |
-| 464 | P2 | [CVE-2022-0847](../data/cves/2022/CVE-2022-0847.yml) | Dirty Pipe | Linux Linux kernel | 7.8 | 92.8% |  | 💥🧪 |
-| 465 | P2 | [CVE-2021-40870](../data/cves/2021/CVE-2021-40870.yml) | Aviatrix Controller Unrestricted Upload of File | Aviatrix Aviatrix Controller | 9.8 | 92.7% |  |  |
-| 466 | P2 | [CVE-2024-28986](../data/cves/2024/CVE-2024-28986.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 92.5% |  |  |
-| 467 | P2 | [CVE-2025-9242](../data/cves/2025/CVE-2025-9242.yml) | WatchGuard Firebox Out-of-Bounds Write Vulnerability | WatchGuard Firebox | 9.3 | 92.5% |  |  |
-| 468 | P2 | [CVE-2022-24706](../data/cves/2022/CVE-2022-24706.yml) | Apache CouchDB Insecure Default Initialization of Resource Vulnerability | Apache CouchDB | 9.8 | 92.4% |  | 💥🧪 |
-| 469 | P2 | [CVE-2019-19006](../data/cves/2019/CVE-2019-19006.yml) | Sangoma FreePBX Improper Authentication Vulnerability | Sangoma FreePBX | 9.8 | 92.4% |  |  |
-| 470 | P2 | [CVE-2016-3427](../data/cves/2016/CVE-2016-3427.yml) | Oracle Java SE and JRockit Unspecified Vulnerability | Oracle Java SE and JRockit | 9.8 | 92.3% |  |  |
-| 471 | P2 | [CVE-2022-43939](../data/cves/2022/CVE-2022-43939.yml) | Hitachi Vantara Pentaho BA Server Authorization Bypass Vulnerability | Hitachi Vantara Pentaho Business Analytics (BA) Server | 9.8 | 92.3% |  | 💥 |
-| 472 | P2 | [CVE-2025-8110](../data/cves/2025/CVE-2025-8110.yml) | Gogs Path Traversal Vulnerability | Gogs Gogs | 8.7 | 92.3% |  | 🧪 |
-| 473 | P2 | [CVE-2017-5689](../data/cves/2017/CVE-2017-5689.yml) | Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability Privilege Escalation Vulnerability | Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability | 9.8 | 92.2% |  | 💥 |
-| 474 | P2 | [CVE-2019-2616](../data/cves/2019/CVE-2019-2616.yml) | Oracle BI Publisher Unauthorized Access Vulnerability | Oracle BI Publisher (Formerly XML Publisher) | 7.2 | 92.2% |  | 💥 |
-| 475 | P1 | [CVE-2022-37042](../data/cves/2022/CVE-2022-37042.yml) | Synacor Zimbra Collaboration Suite (ZCS) Authentication Bypass Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 92.1% | 🔒 | 💥 |
-| 476 | P2 | [CVE-2019-6340](../data/cves/2019/CVE-2019-6340.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Core | 8.1 | 92.0% |  | 💥🧪 |
-| 477 | P2 | [CVE-2025-64446](../data/cves/2025/CVE-2025-64446.yml) | Fortinet FortiWeb Path Traversal Vulnerability | Fortinet FortiWeb | 9.8 | 92.0% |  | 💥 |
-| 478 | P2 | [CVE-2020-10148](../data/cves/2020/CVE-2020-10148.yml) | SolarWinds Orion Authentication Bypass Vulnerability | SolarWinds Orion | 9.8 | 92.0% |  | 🛡 |
-| 479 | P2 | [CVE-2026-20127](../data/cves/2026/CVE-2026-20127.yml) | Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability | Cisco Catalyst SD-WAN Controller and Manager | 10 | 91.9% |  | 💥 |
-| 480 | P2 | [CVE-2024-7399](../data/cves/2024/CVE-2024-7399.yml) | Samsung MagicINFO 9 Server Path Traversal Vulnerability | Samsung MagicINFO 9 Server | 9.8 | 91.9% |  | 💥 |
-| 481 | P2 | [CVE-2010-0249](../data/cves/2010/CVE-2010-0249.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 91.9% |  | 💥 |
-| 482 | P2 | [CVE-2020-8657](../data/cves/2020/CVE-2020-8657.yml) | EyesOfNetwork Use of Hard-Coded Credentials Vulnerability | EyesOfNetwork EyesOfNetwork | 9.8 | 91.9% |  | 💥 |
-| 483 | P2 | [CVE-2024-58136](../data/cves/2024/CVE-2024-58136.yml) | Yiiframework Yii Improper Protection of Alternate Path Vulnerability | Yiiframework Yii | 9.8 | 91.8% |  | 🧪 |
-| 484 | P2 | [CVE-2024-11680](../data/cves/2024/CVE-2024-11680.yml) | ProjectSend Improper Authentication Vulnerability | ProjectSend ProjectSend | 9.8 | 91.8% |  | 💥 |
-| 485 | P2 | [CVE-2024-5910](../data/cves/2024/CVE-2024-5910.yml) | Palo Alto Networks Expedition Missing Authentication Vulnerability | Palo Alto Networks Expedition | 9.3 | 91.8% |  | 💥 |
-| 486 | P2 | [CVE-2021-42321](../data/cves/2021/CVE-2021-42321.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange | 8.8 | 91.7% | 🔒 | 💥🛡 |
-| 487 | P2 | [CVE-2026-71362](../data/cves/2026/CVE-2026-71362.yml) | Adobe Commerce and Magento Incorrect Authorization Vulnerability | Adobe Commerce and Magento | 9.1 | 91.7% |  |  |
-| 488 | P2 | [CVE-2022-26258](../data/cves/2022/CVE-2022-26258.yml) | D-Link DIR-820L Remote Code Execution Vulnerability | D-Link DIR-820L | 9.8 | 91.6% |  |  |
-| 489 | P2 | [CVE-2026-93616](../data/cves/2026/CVE-2026-93616.yml) | Check Point Multiple Products Path Traversal Vulnerability | Check Point Multiple Products | 9.8 | 91.6% |  |  |
-| 490 | P1 | [CVE-2026-15409](../data/cves/2026/CVE-2026-15409.yml) | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | SonicWall SMA1000 Appliances | 10 | 91.5% | 🔒 | 💥 |
-| 491 | P2 | [CVE-2012-5076](../data/cves/2012/CVE-2012-5076.yml) | Oracle Java SE Sandbox Bypass Vulnerability | Oracle Java SE | 9.8 | 91.3% |  | 💥 |
-| 492 | P1 | [CVE-2022-26352](../data/cves/2022/CVE-2022-26352.yml) | dotCMS Unrestricted Upload of File Vulnerability | dotCMS dotCMS | 9.8 | 91.2% | 🔒 | 💥 |
-| 493 | P2 | [CVE-2021-32648](../data/cves/2021/CVE-2021-32648.yml) | October CMS Improper Authentication | October CMS October CMS | 9.1 | 91.2% |  |  |
-| 494 | P2 | [CVE-2026-48939](../data/cves/2026/CVE-2026-48939.yml) | iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability | iCagenda iCagenda | 10 | 91.2% |  |  |
-| 495 | P2 | [CVE-2012-0754](../data/cves/2012/CVE-2012-0754.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 8.1 | 91.2% |  | 💥 |
-| 496 | P1 | [CVE-2021-35211](../data/cves/2021/CVE-2021-35211.yml) | SolarWinds Serv-U Remote Code Execution Vulnerability | SolarWinds Serv-U | 10 | 91.2% | 🔒 | 🛡 |
-| 497 | P2 | [CVE-2026-20182](../data/cves/2026/CVE-2026-20182.yml) | Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability | Cisco Catalyst SD-WAN | 10 | 91.1% |  | 💥 |
-| 498 | P2 | [CVE-2024-13160](../data/cves/2024/CVE-2024-13160.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 91.0% |  |  |
-| 499 | P2 | [CVE-2026-21589](../data/cves/2026/CVE-2026-21589.yml) | Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability | Atlassian Multiple Products | 9.3 | 91.0% |  | 💥 |
-| 500 | P2 | [CVE-2026-9082](../data/cves/2026/CVE-2026-9082.yml) | Drupal Core SQL Injection Vulnerability | Drupal Core | 9.8 | 90.8% |  | 💥 |
-| 501 | P2 | [CVE-2020-8243](../data/cves/2020/CVE-2020-8243.yml) | Ivanti Pulse Connect Secure Code Execution Vulnerability | Ivanti Pulse Connect Secure | 7.2 | 90.8% |  |  |
-| 502 | P1 | [CVE-2017-12149](../data/cves/2017/CVE-2017-12149.yml) | Red Hat JBoss Application Server Remote Code Execution Vulnerability | Red Hat JBoss Application Server | 9.8 | 90.7% | 🔒 | 💥🧪 |
-| 503 | P2 | [CVE-2021-21315](../data/cves/2021/CVE-2021-21315.yml) | System Information Library for Node.JS Command Injection | Npm package System Information Library for Node.JS | 7.8 | 90.7% |  |  |
-| 504 | P2 | [CVE-2015-3035](../data/cves/2015/CVE-2015-3035.yml) | TP-Link Multiple Archer Devices Directory Traversal Vulnerability | TP-Link Multiple Archer Devices | 7.5 | 90.6% |  | 💥 |
-| 505 | P2 | [CVE-2019-17621](../data/cves/2019/CVE-2019-17621.yml) | D-Link DIR-859 Router Command Execution Vulnerability | D-Link DIR-859 Router | 9.8 | 90.6% |  | 💥 |
-| 506 | P2 | [CVE-2017-3066](../data/cves/2017/CVE-2017-3066.yml) | Adobe ColdFusion Deserialization Vulnerability | Adobe ColdFusion | 9.8 | 90.6% |  | 💥🧪 |
-| 507 | P2 | [CVE-2023-36025](../data/cves/2023/CVE-2023-36025.yml) | Microsoft Windows SmartScreen Security Feature Bypass Vulnerability | Microsoft Windows | 8.8 | 90.4% |  |  |
-| 508 | P2 | [CVE-2020-3952](../data/cves/2020/CVE-2020-3952.yml) | VMware vCenter Server Information Disclosure Vulnerability | VMware vCenter Server | 9.8 | 90.4% |  | 💥 |
-| 509 | P2 | [CVE-2016-8735](../data/cves/2016/CVE-2016-8735.yml) | Apache Tomcat Remote Code Execution Vulnerability | Apache Tomcat | 9.8 | 90.3% |  |  |
-| 510 | P2 | [CVE-2021-20123](../data/cves/2021/CVE-2021-20123.yml) | Draytek VigorConnect Path Traversal Vulnerability | DrayTek VigorConnect | 7.5 | 90.3% |  |  |
-| 511 | P3 | [CVE-2023-41763](../data/cves/2023/CVE-2023-41763.yml) | Microsoft Skype for Business Privilege Escalation Vulnerability | Microsoft Skype for Business | 5.3 | 90.3% |  |  |
-| 512 | P2 | [CVE-2018-4878](../data/cves/2018/CVE-2018-4878.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 7.8 | 90.3% | 🔒 | 💥 |
-| 513 | P2 | [CVE-2023-40044](../data/cves/2023/CVE-2023-40044.yml) | Progress WS_FTP Server Deserialization of Untrusted Data Vulnerability | Progress WS_FTP Server | 8.8 | 90.3% | 🔒 | 💥 |
-| 514 | P2 | [CVE-2025-37164](../data/cves/2025/CVE-2025-37164.yml) | Hewlett Packard Enterprise (HPE) OneView Code Injection Vulnerability | Hewlett Packard Enterprise (HPE) OneView | 9.8 | 90.2% |  | 💥 |
-| 515 | P2 | [CVE-2013-0431](../data/cves/2013/CVE-2013-0431.yml) | Oracle JRE Sandbox Bypass Vulnerability | Oracle Java Runtime Environment (JRE) | 3.7 | 90.1% | 🔒 | 💥 |
-| 516 | P1 | [CVE-2026-24423](../data/cves/2026/CVE-2026-24423.yml) | SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability | SmarterTools SmarterMail | 9.3 | 90.1% | 🔒 |  |
-| 517 | P2 | [CVE-2009-3960](../data/cves/2009/CVE-2009-3960.yml) | Adobe BlazeDS Information Disclosure Vulnerability | Adobe BlazeDS | 6.5 | 90.1% | 🔒 | 💥 |
-| 518 | P2 | [CVE-2020-29583](../data/cves/2020/CVE-2020-29583.yml) | Zyxel Multiple Products Use of Hard-Coded Credentials Vulnerability | Zyxel Multiple Products | 9.8 | 90.0% |  |  |
-| 519 | P2 | [CVE-2026-34910](../data/cves/2026/CVE-2026-34910.yml) | Ubiquiti UniFi OS Improper Input Validation Vulnerability | Ubiquiti UniFi OS | 10 | 90.0% |  |  |
-| 520 | P2 | [CVE-2017-8464](../data/cves/2017/CVE-2017-8464.yml) | Microsoft Windows Shell (.lnk) Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 90.0% |  | 💥 |
-| 521 | P3 | [CVE-2023-36844](../data/cves/2023/CVE-2023-36844.yml) | Juniper Junos OS EX Series PHP External Variable Modification Vulnerability | Juniper Junos OS | 5.3 | 90.0% |  |  |
-| 522 | P2 | [CVE-2026-82329](../data/cves/2026/CVE-2026-82329.yml) | JFrog Artifactory Improper Authentication Vulnerability | JFrog Artifactory | 9.8 | 89.9% |  |  |
-| 523 | P2 | [CVE-2017-8570](../data/cves/2017/CVE-2017-8570.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 89.9% |  | 💥 |
-| 524 | P2 | [CVE-2017-0146](../data/cves/2017/CVE-2017-0146.yml) | Microsoft Windows SMB Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 89.9% | 🔒 | 💥 |
-| 525 | P2 | [CVE-2017-0145](../data/cves/2017/CVE-2017-0145.yml) | Microsoft SMBv1 Remote Code Execution Vulnerability | Microsoft SMBv1 | 8.8 | 89.8% | 🔒 | 💥 |
-| 526 | P2 | [CVE-2024-13161](../data/cves/2024/CVE-2024-13161.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 89.8% |  |  |
-| 527 | P2 | [CVE-2025-61757](../data/cves/2025/CVE-2025-61757.yml) | Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability | Oracle Fusion Middleware | 9.8 | 89.8% |  |  |
-| 528 | P2 | [CVE-2026-123158](../data/cves/2026/CVE-2026-123158.yml) | OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | OpenBSD OpenSSH | 8.1 | 89.6% |  | 💥 |
-| 529 | P2 | [CVE-2010-2568](../data/cves/2010/CVE-2010-2568.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 89.6% |  | 💥 |
-| 530 | P2 | [CVE-2018-15982](../data/cves/2018/CVE-2018-15982.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 7.8 | 89.6% | 🔒 | 💥 |
-| 531 | P2 | [CVE-2026-42208](../data/cves/2026/CVE-2026-42208.yml) | BerriAI LiteLLM SQL Injection Vulnerability | BerriAI LiteLLM | 9.3 | 89.4% |  | 💥 |
-| 532 | P2 | [CVE-2010-3333](../data/cves/2010/CVE-2010-3333.yml) | Microsoft Office Stack-based Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 89.4% |  | 💥 |
-| 533 | P2 | [CVE-2017-5521](../data/cves/2017/CVE-2017-5521.yml) | NETGEAR Multiple Devices Exposure of Sensitive Information Vulnerability | NETGEAR Multiple Devices | 8.1 | 89.4% |  | 💥 |
-| 534 | P2 | [CVE-2018-14839](../data/cves/2018/CVE-2018-14839.yml) | LG N1A1 NAS Remote Command Execution Vulnerability | LG N1A1 NAS | 9.8 | 89.2% |  |  |
-| 535 | P3 | [CVE-2026-60137](../data/cves/2026/CVE-2026-60137.yml) | WordPress Core SQL Injection Vulnerability | WordPress Core | 5.9 | 89.1% |  | 💥🛡 |
-| 536 | P2 | [CVE-2020-0601](../data/cves/2020/CVE-2020-0601.yml) | Microsoft Windows CryptoAPI Spoofing Vulnerability | Microsoft Windows | 8.1 | 89.1% |  | 💥🛡 |
-| 537 | P2 | [CVE-2026-34908](../data/cves/2026/CVE-2026-34908.yml) | Ubiquiti UniFi OS Improper Access Control Vulnerability | Ubiquiti UniFi OS | 10 | 88.9% |  |  |
-| 538 | P1 | [CVE-2021-22893](../data/cves/2021/CVE-2021-22893.yml) | Ivanti Pulse Connect Secure Use-After-Free Vulnerability | Ivanti Pulse Connect Secure | 10 | 88.8% | 🔒 | 🛡 |
-| 539 | P1 | [CVE-2021-20021](../data/cves/2021/CVE-2021-20021.yml) | SonicWall Email Security Improper Privilege Management Vulnerability | SonicWall SonicWall Email Security | 9.8 | 88.8% | 🔒 |  |
-| 540 | P2 | [CVE-2021-3199](../data/cves/2021/CVE-2021-3199.yml) | ONLYOFFICE Docs Server Path Traversal Vulnerability | ONLYOFFICE Docs | 9.8 | 88.7% |  |  |
-| 541 | P2 | [CVE-2017-8759](../data/cves/2017/CVE-2017-8759.yml) | Microsoft .NET Framework Remote Code Execution Vulnerability | Microsoft .NET Framework | 7.8 | 88.7% |  | 💥🛡 |
-| 542 | P2 | [CVE-2026-86060](../data/cves/2026/CVE-2026-86060.yml) | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | MikroTik RouterOS | 9.2 | 88.7% |  | 💥 |
-| 543 | P2 | [CVE-2026-20079](../data/cves/2026/CVE-2026-20079.yml) | Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability | Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management | 10 | 88.7% |  | 💥 |
-| 544 | P2 | [CVE-2014-3120](../data/cves/2014/CVE-2014-3120.yml) | Elasticsearch Remote Code Execution Vulnerability | Elastic Elasticsearch | 8.1 | 88.6% |  | 💥🧪 |
-| 545 | P2 | [CVE-2021-43798](../data/cves/2021/CVE-2021-43798.yml) | Grafana Path Traversal Vulnerability | Grafana Labs Grafana | 7.5 | 88.5% |  | 💥🧪🛡 |
-| 546 | P2 | [CVE-2024-8190](../data/cves/2024/CVE-2024-8190.yml) | Ivanti Cloud Services Appliance OS Command Injection Vulnerability | Ivanti Cloud Services Appliance | 7.2 | 88.5% |  |  |
-| 547 | P2 | [CVE-2026-20230](../data/cves/2026/CVE-2026-20230.yml) | Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability | Cisco Unified Communications Manager | 8.6 | 88.5% |  |  |
-| 548 | P2 | [CVE-2011-2462](../data/cves/2011/CVE-2011-2462.yml) | Adobe Reader and Acrobat Universal 3D Memory Corruption Vulnerability | Adobe Reader and Acrobat | 9.8 | 88.5% |  | 💥 |
-| 549 | P1 | [CVE-2026-59310](../data/cves/2026/CVE-2026-59310.yml) | Broadcom VMware vCenter Path Traversal Vulnerability | Broadcom VMware vCenter | 9.8 | 88.5% | 🔒 |  |
-| 550 | P2 | [CVE-2023-2868](../data/cves/2023/CVE-2023-2868.yml) | Barracuda Networks ESG Appliance Improper Input Validation Vulnerability | Barracuda Networks Email Security Gateway (ESG) Appliance | 9.8 | 88.4% |  | 💥 |
-| 551 | P2 | [CVE-2026-48908](../data/cves/2026/CVE-2026-48908.yml) | JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability | JoomShaper SP Page Builder | 10 | 88.4% |  |  |
-| 552 | P2 | [CVE-2026-34909](../data/cves/2026/CVE-2026-34909.yml) | Ubiquiti UniFi OS Path Traversal Vulnerability | Ubiquiti UniFi OS | 10 | 88.3% |  |  |
-| 553 | P2 | [CVE-2020-8644](../data/cves/2020/CVE-2020-8644.yml) | PlaySMS Server-Side Template Injection Vulnerability | PlaySMS PlaySMS | 9.8 | 88.3% |  | 💥 |
-| 554 | P2 | [CVE-2018-8174](../data/cves/2018/CVE-2018-8174.yml) | Microsoft Windows VBScript Engine Out-of-Bounds Write Vulnerability | Microsoft Windows | 7.5 | 88.2% | 🔒 | 💥 |
-| 555 | P2 | [CVE-2010-0188](../data/cves/2010/CVE-2010-0188.yml) | Adobe Reader and Acrobat Arbitrary Code Execution Vulnerability | Adobe Reader and Acrobat | 7.8 | 88.1% | 🔒 | 💥 |
-| 556 | P1 | [CVE-2022-27593](../data/cves/2022/CVE-2022-27593.yml) | QNAP Photo Station Externally Controlled Reference Vulnerability | QNAP Photo Station | 9.1 | 88.1% | 🔒 |  |
-| 557 | P2 | [CVE-2025-64328](../data/cves/2025/CVE-2025-64328.yml) | Sangoma FreePBX OS Command Injection Vulnerability | Sangoma FreePBX | 8.6 | 88.0% |  | 💥 |
-| 558 | P3 | [CVE-2021-21973](../data/cves/2021/CVE-2021-21973.yml) | VMware vCenter Server and Cloud Foundation Server Side Request Forgery (SSRF) Vulnerability | VMware vCenter Server and Cloud Foundation | 5.3 | 88.0% |  |  |
-| 559 | P2 | [CVE-2025-4428](../data/cves/2025/CVE-2025-4428.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 8.8 | 88.0% |  | 💥🛡 |
-| 560 | P2 | [CVE-2007-5659](../data/cves/2007/CVE-2007-5659.yml) | Adobe Acrobat and Reader Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 7.8 | 88.0% |  | 💥 |
-| 561 | P2 | [CVE-2025-29635](../data/cves/2025/CVE-2025-29635.yml) | D-Link DIR-823X Command Injection Vulnerability | D-Link DIR-823X | 7.2 | 87.9% |  |  |
-| 562 | P2 | [CVE-2025-20362](../data/cves/2025/CVE-2025-20362.yml) | Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability | Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense | 8.6 | 87.9% |  | 🛡 |
-| 563 | P2 | [CVE-2016-3976](../data/cves/2016/CVE-2016-3976.yml) | SAP NetWeaver Directory Traversal Vulnerability | SAP NetWeaver | 7.5 | 87.7% |  | 💥 |
-| 564 | P2 | [CVE-2016-6415](../data/cves/2016/CVE-2016-6415.yml) | Cisco IOS, IOS XR, and IOS XE IKEv1 Information Disclosure Vulnerability | Cisco IOS, IOS XR, and IOS XE | 7.5 | 87.7% |  | 💥 |
-| 565 | P2 | [CVE-2013-3893](../data/cves/2013/CVE-2013-3893.yml) | Microsoft Internet Explorer Resource Management Errors Vulnerability | Microsoft Internet Explorer | 8.8 | 87.6% |  | 💥 |
-| 566 | P2 | [CVE-2016-6366](../data/cves/2016/CVE-2016-6366.yml) | Cisco Adaptive Security Appliance (ASA) SNMP Buffer Overflow Vulnerability | Cisco Adaptive Security Appliance (ASA) | 8.8 | 87.6% |  | 💥 |
-| 567 | P2 | [CVE-2012-0151](../data/cves/2012/CVE-2012-0151.yml) | Microsoft Windows Authenticode Signature Verification Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 87.5% |  |  |
-| 568 | P2 | [CVE-2020-17496](../data/cves/2020/CVE-2020-17496.yml) | vBulletin PHP Module Remote Code Execution Vulnerability | vBulletin vBulletin | 9.8 | 87.5% |  | 💥 |
-| 569 | P2 | [CVE-2014-6324](../data/cves/2014/CVE-2014-6324.yml) | Microsoft Kerberos Key Distribution Center (KDC) Privilege Escalation Vulnerability | Microsoft Kerberos Key Distribution Center (KDC) | 8.8 | 87.4% |  | 💥 |
-| 570 | P2 | [CVE-2026-105134](../data/cves/2026/CVE-2026-105134.yml) | Ahsay AhsayCBS Command Injection Vulnerability | Ahsay AhsayCBS | 10 | 87.4% |  |  |
-| 571 | P2 | [CVE-2024-12356](../data/cves/2024/CVE-2024-12356.yml) | BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability | BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) | 9.8 | 87.4% |  | 💥 |
-| 572 | P2 | [CVE-2022-26143](../data/cves/2022/CVE-2022-26143.yml) | MiCollab, MiVoice Business Express Access Control Vulnerability | Mitel MiCollab, MiVoice Business Express | 9.8 | 87.3% |  |  |
-| 573 | P2 | [CVE-2026-1603](../data/cves/2026/CVE-2026-1603.yml) | Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 87.3% |  |  |
-| 574 | P1 | [CVE-2023-43208](../data/cves/2023/CVE-2023-43208.yml) | NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability | NextGen Healthcare Mirth Connect | 9.8 | 87.3% | 🔒 | 💥🧪 |
-| 575 | P2 | [CVE-2026-28318](../data/cves/2026/CVE-2026-28318.yml) | SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability | SolarWinds Serv-U | 7.5 | 87.3% |  |  |
-| 576 | P2 | [CVE-2016-9079](../data/cves/2016/CVE-2016-9079.yml) | Mozilla Firefox, Firefox ESR, and Thunderbird Use-After-Free Vulnerability | Mozilla Firefox, Firefox ESR, and Thunderbird | 7.5 | 87.3% |  | 💥 |
-| 577 | P1 | [CVE-2023-41265](../data/cves/2023/CVE-2023-41265.yml) | Qlik Sense HTTP Tunneling Vulnerability | Qlik Sense | 9.9 | 87.2% | 🔒 |  |
-| 578 | P2 | [CVE-2015-5122](../data/cves/2015/CVE-2015-5122.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 87.0% |  | 💥 |
-| 579 | P2 | [CVE-2026-3055](../data/cves/2026/CVE-2026-3055.yml) | Citrix NetScaler Out-of-Bounds Read Vulnerability | Citrix NetScaler | 9.3 | 87.0% |  | 💥 |
-| 580 | P2 | [CVE-2013-0640](../data/cves/2013/CVE-2013-0640.yml) | Adobe Reader and Acrobat Memory Corruption Vulnerability | Adobe Reader and Acrobat | 7.8 | 86.9% |  | 💥 |
-| 581 | P2 | [CVE-2018-9276](../data/cves/2018/CVE-2018-9276.yml) | Paessler PRTG Network Monitor OS Command Injection Vulnerability | Paessler PRTG Network Monitor | 7.2 | 86.9% |  | 💥 |
-| 582 | P2 | [CVE-2020-0674](../data/cves/2020/CVE-2020-0674.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 86.9% |  | 💥🔬 |
-| 583 | P1 | [CVE-2017-18362](../data/cves/2017/CVE-2017-18362.yml) | Kaseya VSA SQL Injection Vulnerability | Kaseya Virtual System/Server Administrator (VSA) | 9.8 | 86.8% | 🔒 |  |
-| 584 | P1 | [CVE-2023-27997](../data/cves/2023/CVE-2023-27997.yml) | Fortinet FortiOS and FortiProxy SSL-VPN Heap-Based Buffer Overflow Vulnerability | Fortinet FortiOS and FortiProxy SSL-VPN | 9.8 | 86.8% | 🔒 | 🛡 |
-| 585 | P2 | [CVE-2014-4113](../data/cves/2014/CVE-2014-4113.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 86.6% |  | 💥 |
-| 586 | P1 | [CVE-2019-16057](../data/cves/2019/CVE-2019-16057.yml) | D-Link DNS-320 Remote Code Execution Vulnerability | D-Link DNS-320 Storage Device | 9.8 | 86.6% | 🔒 |  |
-| 587 | P1 | [CVE-2025-52691](../data/cves/2025/CVE-2025-52691.yml) | SmarterTools SmarterMail Unrestricted Upload of File with Dangerous Type Vulnerability | SmarterTools SmarterMail | 10 | 86.6% | 🔒 | 💥 |
-| 588 | P2 | [CVE-2019-4716](../data/cves/2019/CVE-2019-4716.yml) | IBM Planning Analytics Remote Code Execution Vulnerability | IBM Planning Analytics | 9.8 | 86.6% |  | 💥 |
-| 589 | P2 | [CVE-2026-24858](../data/cves/2026/CVE-2026-24858.yml) | Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability | Fortinet Multiple Products | 9.8 | 86.6% |  | 🛡 |
-| 590 | P2 | [CVE-2015-2426](../data/cves/2015/CVE-2015-2426.yml) | Microsoft Windows Adobe Type Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 86.6% |  | 💥 |
-| 591 | P2 | [CVE-2009-3459](../data/cves/2009/CVE-2009-3459.yml) | Adobe Acrobat and Reader Heap-Based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 8.8 | 86.5% |  | 💥 |
-| 592 | P2 | [CVE-2021-31755](../data/cves/2021/CVE-2021-31755.yml) | Tenda AC11 Router Stack Buffer Overflow Vulnerability | Tenda AC11 Router | 9.8 | 86.5% |  |  |
-| 593 | P2 | [CVE-2018-5430](../data/cves/2018/CVE-2018-5430.yml) | TIBCO JasperReports Server Information Disclosure Vulnerability | TIBCO JasperReports | 8.8 | 86.5% |  | 💥 |
-| 594 | P2 | [CVE-2022-21445](../data/cves/2022/CVE-2022-21445.yml) | Oracle ADF Faces Deserialization of Untrusted Data Vulnerability | Oracle ADF Faces | 9.8 | 86.5% |  |  |
-| 595 | P3 | [CVE-2016-2388](../data/cves/2016/CVE-2016-2388.yml) | SAP NetWeaver Information Disclosure Vulnerability | SAP NetWeaver | 5.3 | 86.3% |  | 💥 |
-| 596 | P2 | [CVE-2021-21017](../data/cves/2021/CVE-2021-21017.yml) | Adobe Acrobat and Reader Heap-based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 8.8 | 86.3% |  |  |
-| 597 | P2 | [CVE-2021-40655](../data/cves/2021/CVE-2021-40655.yml) | D-Link DIR-605 Router Information Disclosure Vulnerability | D-Link DIR-605 Router | 7.5 | 86.1% |  |  |
-| 598 | P1 | [CVE-2024-51567](../data/cves/2024/CVE-2024-51567.yml) | CyberPanel Incorrect Default Permissions Vulnerability | CyberPersons CyberPanel | 9.8 | 86.0% | 🔒 | 💥 |
-| 599 | P3 | [CVE-2016-3715](../data/cves/2016/CVE-2016-3715.yml) | ImageMagick Arbitrary File Deletion Vulnerability | ImageMagick ImageMagick | 5.5 | 86.0% |  | 💥 |
-| 600 | P2 | [CVE-2015-2545](../data/cves/2015/CVE-2015-2545.yml) | Microsoft Office Malformed EPS File Vulnerability | Microsoft Office | 7.8 | 85.9% |  |  |
-| 601 | P1 | [CVE-2021-30116](../data/cves/2021/CVE-2021-30116.yml) | Kaseya Virtual System/Server Administrator (VSA) Information Disclosure Vulnerability | Kaseya Virtual System/Server Administrator (VSA) | 9.8 | 85.7% | 🔒 |  |
-| 602 | P1 | [CVE-2024-21762](../data/cves/2024/CVE-2024-21762.yml) | Fortinet FortiOS Out-of-Bound Write Vulnerability | Fortinet FortiOS | 9.8 | 85.7% | 🔒 |  |
-| 603 | P2 | [CVE-2020-3580](../data/cves/2020/CVE-2020-3580.yml) | Cisco ASA and FTD Cross-Site Scripting (XSS) Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 6.1 | 85.6% | 🔒 |  |
-| 604 | P2 | [CVE-2018-6961](../data/cves/2018/CVE-2018-6961.yml) | VMware SD-WAN Edge by VeloCloud Command Injection Vulnerability | VMware SD-WAN Edge | 8.1 | 85.5% |  | 💥 |
-| 605 | P2 | [CVE-2026-48907](../data/cves/2026/CVE-2026-48907.yml) | Widget Factory Joomla Content Editor Improper Access Control Vulnerability | Widget Factory Joomla Content Editor | 10 | 85.4% |  | 💥 |
-| 606 | P1 | [CVE-2026-50751](../data/cves/2026/CVE-2026-50751.yml) | Check Point Security Gateway Improper Authentication Vulnerability | Check Point Security Gateway | 9.3 | 85.3% | 🔒 |  |
-| 607 | P2 | [CVE-2015-0311](../data/cves/2015/CVE-2015-0311.yml) | Adobe Flash Player Remote Code Execution Vulnerability | Adobe Flash Player | 9.8 | 85.3% |  | 💥 |
-| 608 | P2 | [CVE-2021-1675](../data/cves/2021/CVE-2021-1675.yml) | Microsoft Windows Print Spooler Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 85.3% | 🔒 | 💥🧪🛡 |
-| 609 | P2 | [CVE-2026-81578](../data/cves/2026/CVE-2026-81578.yml) | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | PaperCut NG/MF | 8.8 | 85.3% |  | 💥🛡 |
-| 610 | P2 | [CVE-2025-34026](../data/cves/2025/CVE-2025-34026.yml) | Versa Concerto Improper Authentication Vulnerability | Versa Concerto | 9.2 | 85.2% |  |  |
-| 611 | P3 | [CVE-2013-2423](../data/cves/2013/CVE-2013-2423.yml) | Oracle JRE Unspecified Vulnerability | Oracle Java Runtime Environment (JRE) | 3.7 | 85.2% |  | 💥 |
-| 612 | P2 | [CVE-2026-56290](../data/cves/2026/CVE-2026-56290.yml) | Joomlack Page Builder Improper Access Control Vulnerability | Joomlack Page Builder | 10 | 85.2% |  | 💥 |
-| 613 | P2 | [CVE-2014-0322](../data/cves/2014/CVE-2014-0322.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 85.1% |  | 💥 |
-| 614 | P2 | [CVE-2023-24955](../data/cves/2023/CVE-2023-24955.yml) | Microsoft SharePoint Server Code Injection Vulnerability | Microsoft SharePoint Server | 7.2 | 85.0% | 🔒 | 💥 |
-| 615 | P3 | [CVE-2020-11023](../data/cves/2020/CVE-2020-11023.yml) | JQuery Cross-Site Scripting (XSS) Vulnerability | JQuery JQuery | 6.1 | 84.9% |  | 💥 |
-| 616 | P2 | [CVE-2013-3906](../data/cves/2013/CVE-2013-3906.yml) | Microsoft Graphics Component Memory Corruption Vulnerability | Microsoft Graphics Component | 7.8 | 84.9% |  | 💥 |
-| 617 | P2 | [CVE-2019-10758](../data/cves/2019/CVE-2019-10758.yml) | MongoDB mongo-express Remote Code Execution Vulnerability | MongoDB mongo-express | 9.9 | 84.8% |  | 🧪 |
-| 618 | P2 | [CVE-2026-45247](../data/cves/2026/CVE-2026-45247.yml) | Mirasvit Full Page Cache Warmer Deserialization of Untrusted Data Vulnerability | Mirasvit Mirasvit Full Page Cache Warmer | 9.3 | 84.7% |  |  |
-| 619 | P2 | [CVE-2019-11581](../data/cves/2019/CVE-2019-11581.yml) | Atlassian Jira Server and Data Center Server-Side Template Injection Vulnerability | Atlassian Jira Server and Data Center | 9.8 | 84.6% |  | 🧪 |
-| 620 | P2 | [CVE-2018-17463](../data/cves/2018/CVE-2018-17463.yml) | Google Chromium V8 Remote Code Execution Vulnerability | Google Chromium V8 | 8.8 | 84.6% |  | 💥 |
-| 621 | P2 | [CVE-2020-28949](../data/cves/2020/CVE-2020-28949.yml) | PEAR Archive_Tar Deserialization of Untrusted Data Vulnerability | PEAR Archive_Tar | 7.8 | 84.6% |  | 💥 |
-| 622 | P2 | [CVE-2025-33053](../data/cves/2025/CVE-2025-33053.yml) | Microsoft Windows External Control of File Name or Path Vulnerability | Microsoft Windows | 8.8 | 84.5% |  | 💥🛡 |
-| 623 | P2 | [CVE-2023-41266](../data/cves/2023/CVE-2023-41266.yml) | Qlik Sense Path Traversal Vulnerability | Qlik Sense | 6.5 | 84.5% | 🔒 |  |
-| 624 | P2 | [CVE-2020-15415](../data/cves/2020/CVE-2020-15415.yml) | DrayTek Multiple Vigor Routers OS Command Injection Vulnerability | DrayTek Multiple Vigor Routers | 9.8 | 84.5% |  |  |
-| 625 | P3 | [CVE-2026-105133](../data/cves/2026/CVE-2026-105133.yml) | Ahsay AhsayCBS Improper Authentication Vulnerability | Ahsay AhsayCBS | 6.9 | 84.5% |  |  |
-| 626 | P2 | [CVE-2025-54253](../data/cves/2025/CVE-2025-54253.yml) | Adobe Experience Manager Forms Code Execution Vulnerability | Adobe Experience Manager (AEM) Forms | 10 | 84.5% |  | 💥 |
-| 627 | P2 | [CVE-2024-38112](../data/cves/2024/CVE-2024-38112.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 7.5 | 84.3% |  |  |
-| 628 | P2 | [CVE-2020-5722](../data/cves/2020/CVE-2020-5722.yml) | Grandstream Networks UCM6200 Series SQL Injection Vulnerability | Grandstream UCM6200 | 9.8 | 84.3% |  | 💥 |
-| 629 | P3 | [CVE-2024-43451](../data/cves/2024/CVE-2024-43451.yml) | Microsoft Windows NTLMv2 Hash Disclosure Spoofing Vulnerability | Microsoft Windows | 6.5 | 84.3% |  |  |
-| 630 | P2 | [CVE-2017-0213](../data/cves/2017/CVE-2017-0213.yml) | Microsoft Windows Privilege Escalation Vulnerability | Microsoft Windows | 7.3 | 84.3% | 🔒 | 💥🧪 |
-| 631 | P2 | [CVE-2025-40551](../data/cves/2025/CVE-2025-40551.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 84.2% |  | 💥🛡 |
-| 632 | P2 | [CVE-2017-11317](../data/cves/2017/CVE-2017-11317.yml) | Telerik UI for ASP.NET AJAX Unrestricted File Upload Vulnerability | Telerik User Interface (UI) for ASP.NET AJAX | 9.8 | 84.2% |  | 💥 |
-| 633 | P2 | [CVE-2021-21224](../data/cves/2021/CVE-2021-21224.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 84.2% |  |  |
-| 634 | P2 | [CVE-2020-3161](../data/cves/2020/CVE-2020-3161.yml) | Cisco IP Phones Web Server Remote Code Execution and Denial-of-Service Vulnerability | Cisco Cisco IP Phones | 9.8 | 84.1% |  | 💥 |
-| 635 | P2 | [CVE-2023-24880](../data/cves/2023/CVE-2023-24880.yml) | Microsoft Windows SmartScreen Security Feature Bypass Vulnerability | Microsoft Windows | 4.4 | 84.1% | 🔒 |  |
-| 636 | P2 | [CVE-2009-3129](../data/cves/2009/CVE-2009-3129.yml) | Microsoft Excel Featheader Record Memory Corruption Vulnerability | Microsoft Excel | 7.8 | 84.0% |  | 💥 |
-| 637 | P2 | [CVE-2026-40217](../data/cves/2026/CVE-2026-40217.yml) | BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | BerriAI LiteLLM | 8.8 | 84.0% |  |  |
-| 638 | P2 | [CVE-2023-28432](../data/cves/2023/CVE-2023-28432.yml) | MinIO Information Disclosure Vulnerability | MinIO MinIO | 7.5 | 84.0% |  | 💥🧪 |
-| 639 | P2 | [CVE-2025-33073](../data/cves/2025/CVE-2025-33073.yml) | Microsoft Windows SMB Client Improper Access Control Vulnerability | Microsoft Windows | 8.8 | 83.9% |  | 💥🧪🛡 |
-| 640 | P2 | [CVE-2019-9874](../data/cves/2019/CVE-2019-9874.yml) | Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability | Sitecore CMS and Experience Platform (XP) | 9.8 | 83.7% |  |  |
-| 641 | P2 | [CVE-2016-20017](../data/cves/2016/CVE-2016-20017.yml) | D-Link DSL-2750B Devices Command Injection Vulnerability | D-Link DSL-2750B Devices | 9.8 | 83.7% |  | 💥 |
-| 642 | P2 | [CVE-2016-5195](../data/cves/2016/CVE-2016-5195.yml) | Dirty COW | Linux Linux kernel | 7 | 83.5% |  | 💥 |
-| 643 | P2 | [CVE-2012-1889](../data/cves/2012/CVE-2012-1889.yml) | Microsoft XML Core Services Memory Corruption Vulnerability | Microsoft XML Core Services | 8.8 | 83.5% |  | 💥 |
-| 644 | P2 | [CVE-2022-26923](../data/cves/2022/CVE-2022-26923.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 8.8 | 83.5% |  | 💥🧪🛡 |
-| 645 | P3 | [CVE-2023-36847](../data/cves/2023/CVE-2023-36847.yml) | Juniper Junos OS EX Series Missing Authentication for Critical Function Vulnerability | Juniper Junos OS | 5.3 | 83.5% |  |  |
-| 646 | P2 | [CVE-2016-10174](../data/cves/2016/CVE-2016-10174.yml) | NETGEAR WNR2000v5 Router Buffer Overflow Vulnerability | NETGEAR WNR2000v5 Router | 9.8 | 83.5% |  | 💥 |
-| 647 | P2 | [CVE-2026-15410](../data/cves/2026/CVE-2026-15410.yml) | SonicWall SMA1000 Appliances Code Injection Vulnerability | SonicWall SMA1000 Appliances | 7.2 | 83.3% | 🔒 |  |
-| 648 | P2 | [CVE-2019-0193](../data/cves/2019/CVE-2019-0193.yml) | Apache Solr DataImportHandler Code Injection Vulnerability | Apache Solr | 7.2 | 83.3% |  | 🧪 |
-| 649 | P2 | [CVE-2009-3953](../data/cves/2009/CVE-2009-3953.yml) | Adobe Acrobat and Reader Universal 3D Remote Code Execution Vulnerability | Adobe Acrobat and Reader | 8.8 | 83.2% |  | 💥 |
-| 650 | P2 | [CVE-2022-24990](../data/cves/2022/CVE-2022-24990.yml) | TerraMaster OS Remote Command Execution Vulnerability | TerraMaster TerraMaster OS | 7.5 | 83.2% | 🔒 | 💥 |
-| 651 | P2 | [CVE-2010-3765](../data/cves/2010/CVE-2010-3765.yml) | Mozilla Multiple Products Remote Code Execution Vulnerability | Mozilla Multiple Products | 9.8 | 83.2% |  | 💥 |
-| 652 | P2 | [CVE-2015-1187](../data/cves/2015/CVE-2015-1187.yml) | D-Link and TRENDnet Multiple Devices Remote Code Execution Vulnerability | D-Link and TRENDnet Multiple Devices | 9.8 | 83.1% |  | 💥 |
-| 653 | P2 | [CVE-2026-88771](../data/cves/2026/CVE-2026-88771.yml) | Citrix NetScaler Improper Input Validation Vulnerability | Citrix NetScaler | 9.5 | 83.0% |  | 💥🛡 |
-| 654 | P1 | [CVE-2020-3992](../data/cves/2020/CVE-2020-3992.yml) | VMware ESXi OpenSLP Use-After-Free Vulnerability | VMware ESXi | 9.8 | 83.0% | 🔒 |  |
-| 655 | P2 | [CVE-2016-7200](../data/cves/2016/CVE-2016-7200.yml) | Microsoft Edge Memory Corruption Vulnerability | Microsoft Edge | 8.8 | 82.8% |  | 💥 |
-| 656 | P2 | [CVE-2024-0769](../data/cves/2024/CVE-2024-0769.yml) | D-Link DIR-859 Router Path Traversal Vulnerability | D-Link DIR-859 Router | 9.8 | 82.7% |  |  |
-| 657 | P2 | [CVE-2014-1776](../data/cves/2014/CVE-2014-1776.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 9.8 | 82.7% |  |  |
-| 658 | P2 | [CVE-2021-23758](../data/cves/2021/CVE-2021-23758.yml) | Ajax.NET Professional Deserialization of Untrusted Data Vulnerability | Ajax.NET Professional Ajax.NET Professional | 9.8 | 82.6% |  | 💥 |
-| 659 | P2 | [CVE-2010-1297](../data/cves/2010/CVE-2010-1297.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 7.8 | 82.5% |  | 💥 |
-| 660 | P2 | [CVE-2010-2883](../data/cves/2010/CVE-2010-2883.yml) | Adobe Acrobat and Reader Stack-Based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 7.3 | 82.3% |  | 💥 |
-| 661 | P2 | [CVE-2023-27992](../data/cves/2023/CVE-2023-27992.yml) | Zyxel Multiple NAS Devices Command Injection Vulnerability | Zyxel Multiple Network-Attached Storage (NAS) Devices | 9.8 | 82.3% |  |  |
-| 662 | P2 | [CVE-2010-0806](../data/cves/2010/CVE-2010-0806.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 82.2% |  | 💥 |
-| 663 | P1 | [CVE-2018-6789](../data/cves/2018/CVE-2018-6789.yml) | Exim Buffer Overflow Vulnerability | Exim Exim | 9.8 | 82.1% | 🔒 | 💥 |
-| 664 | P2 | [CVE-2021-40449](../data/cves/2021/CVE-2021-40449.yml) | Microsoft Windows Win32k Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 81.9% | 🔒 | 💥 |
-| 665 | P2 | [CVE-2009-4324](../data/cves/2009/CVE-2009-4324.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 7.8 | 81.9% |  | 💥 |
-| 666 | P2 | [CVE-2018-13382](../data/cves/2018/CVE-2018-13382.yml) | Fortinet FortiOS and FortiProxy Improper Authorization | Fortinet FortiOS and FortiProxy | 7.5 | 81.7% | 🔒 | 💥 |
-| 667 | P2 | [CVE-2019-0752](../data/cves/2019/CVE-2019-0752.yml) | Microsoft Internet Explorer Type Confusion Vulnerability | Microsoft Internet Explorer | 7.5 | 81.7% | 🔒 | 💥 |
-| 668 | P2 | [CVE-2021-26411](../data/cves/2021/CVE-2021-26411.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 81.7% | 🔒 | 🔬 |
-| 669 | P2 | [CVE-2014-4114](../data/cves/2014/CVE-2014-4114.yml) | Microsoft Windows Object Linking & Embedding (OLE) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 81.6% |  | 💥 |
-| 670 | P2 | [CVE-2024-42009](../data/cves/2024/CVE-2024-42009.yml) | RoundCube Webmail Cross-Site Scripting Vulnerability | Roundcube Webmail | 9.3 | 81.5% |  | 🧪 |
-| 671 | P2 | [CVE-2026-56291](../data/cves/2026/CVE-2026-56291.yml) | Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability | Balbooa Forms | 10 | 81.4% |  |  |
-| 672 | P2 | [CVE-2017-11826](../data/cves/2017/CVE-2017-11826.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 81.3% |  |  |
-| 673 | P3 | [CVE-2026-32201](../data/cves/2026/CVE-2026-32201.yml) | Microsoft SharePoint Server Improper Input Validation Vulnerability | Microsoft SharePoint Server | 6.5 | 81.2% |  |  |
-| 674 | P3 | [CVE-2021-31955](../data/cves/2021/CVE-2021-31955.yml) | Microsoft Windows Kernel Information Disclosure Vulnerability | Microsoft Windows | 5.5 | 81.2% |  |  |
-| 675 | P2 | [CVE-2017-0262](../data/cves/2017/CVE-2017-0262.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 81.2% |  | 🛡 |
-| 676 | P2 | [CVE-2019-9621](../data/cves/2019/CVE-2019-9621.yml) | Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery (SSRF) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.5 | 81.0% |  | 💥 |
-| 677 | P2 | [CVE-2016-7255](../data/cves/2016/CVE-2016-7255.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 81.0% | 🔒 | 💥 |
-| 678 | P2 | [CVE-2023-27532](../data/cves/2023/CVE-2023-27532.yml) | Veeam Backup & Replication Cloud Connect Missing Authentication for Critical Function Vulnerability | Veeam Backup & Replication | 7.5 | 80.6% | 🔒 | 🧪 |
-| 679 | P2 | [CVE-2024-43468](../data/cves/2024/CVE-2024-43468.yml) | Microsoft Configuration Manager SQL Injection Vulnerability | Microsoft Configuration Manager | 9.8 | 80.5% |  |  |
-| 680 | P2 | [CVE-2017-0037](../data/cves/2017/CVE-2017-0037.yml) | Microsoft Edge and Internet Explorer Type Confusion Vulnerability | Microsoft Edge and Internet Explorer | 8.1 | 80.4% |  | 💥 |
-| 681 | P2 | [CVE-2026-48558](../data/cves/2026/CVE-2026-48558.yml) | SimpleHelp Authentication Bypass Vulnerability | SimpleHelp SimpleHelp | 9.5 | 80.3% |  | 💥 |
-| 682 | P2 | [CVE-2012-4969](../data/cves/2012/CVE-2012-4969.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.1 | 80.3% |  | 💥 |
-| 683 | P2 | [CVE-2020-14871](../data/cves/2020/CVE-2020-14871.yml) | Oracle Solaris and Zettabyte File System (ZFS) Unspecified Vulnerability | Oracle Solaris and Zettabyte File System (ZFS) | 10 | 80.2% |  | 💥 |
-| 684 | P2 | [CVE-2023-22952](../data/cves/2023/CVE-2023-22952.yml) | Multiple SugarCRM Products Remote Code Execution Vulnerability | SugarCRM Multiple Products | 8.8 | 80.1% |  | 💥 |
-| 685 | P2 | [CVE-2026-5430](../data/cves/2026/CVE-2026-5430.yml) | WSO2 Multiple Products Path Traversal Vulnerability | WSO2 Multiple Products | 10 | 80.1% |  |  |
-| 686 | P2 | [CVE-2016-7201](../data/cves/2016/CVE-2016-7201.yml) | Microsoft Edge Memory Corruption Vulnerability | Microsoft Edge | 8.8 | 80.0% |  | 💥 |
-| 687 | P2 | [CVE-2024-8957](../data/cves/2024/CVE-2024-8957.yml) | PTZOptics PT30X-SDI/NDI Cameras OS Command Injection Vulnerability | PTZOptics PT30X-SDI/NDI Cameras | 7.2 | 79.8% |  |  |
-| 688 | P2 | [CVE-2013-1331](../data/cves/2013/CVE-2013-1331.yml) | Microsoft Office Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 79.8% |  |  |
-| 689 | P2 | [CVE-2020-10987](../data/cves/2020/CVE-2020-10987.yml) | Tenda AC1900 Router AC15 Model Remote Code Execution Vulnerability | Tenda AC1900 Router AC15 Model | 9.8 | 79.8% |  |  |
-| 690 | P2 | [CVE-2021-21551](../data/cves/2021/CVE-2021-21551.yml) | Dell dbutil Driver Insufficient Access Control Vulnerability | Dell dbutil Driver | 7.8 | 79.6% |  | 💥🛡 |
-| 691 | P2 | [CVE-2026-16232](../data/cves/2026/CVE-2026-16232.yml) | Check Point SmartConsole Improper Authentication Vulnerability | Check Point SmartConsole | 9.3 | 79.6% |  | 💥 |
-| 692 | P2 | [CVE-2011-3402](../data/cves/2011/CVE-2011-3402.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 79.3% |  | 💥 |
-| 693 | P3 | [CVE-2025-68461](../data/cves/2025/CVE-2025-68461.yml) | RoundCube Webmail Cross-site Scripting Vulnerability | Roundcube Webmail | 6.1 | 79.1% |  |  |
-| 694 | P2 | [CVE-2013-0074](../data/cves/2013/CVE-2013-0074.yml) | Microsoft Silverlight Double Dereference Vulnerability | Microsoft Silverlight | 7.8 | 79.0% | 🔒 | 💥 |
-| 695 | P2 | [CVE-2013-3346](../data/cves/2013/CVE-2013-3346.yml) | Adobe Reader and Acrobat Memory Corruption Vulnerability | Adobe Reader and Acrobat | 9.8 | 78.9% |  | 💥 |
-| 696 | P3 | [CVE-2018-18809](../data/cves/2018/CVE-2018-18809.yml) | TIBCO JasperReports Library Directory Traversal Vulnerability | TIBCO JasperReports | 6.5 | 78.9% |  |  |
-| 697 | P2 | [CVE-2012-4792](../data/cves/2012/CVE-2012-4792.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 78.8% |  | 💥 |
-| 698 | P2 | [CVE-2020-6418](../data/cves/2020/CVE-2020-6418.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 78.8% |  | 💥🔬 |
-| 699 | P2 | [CVE-2021-22555](../data/cves/2021/CVE-2021-22555.yml) | Linux Kernel Heap Out-of-Bounds Write Vulnerability | Linux Kernel | 7.8 | 78.7% |  | 💥🧪 |
-| 700 | P2 | [CVE-2026-45659](../data/cves/2026/CVE-2026-45659.yml) | Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint Server | 8.8 | 78.6% | 🔒 |  |
-| 701 | P2 | [CVE-2025-14847](../data/cves/2025/CVE-2025-14847.yml) | MongoDB and MongoDB Server Improper Handling of Length Parameter Inconsistency Vulnerability | MongoDB MongoDB and MongoDB Server | 8.7 | 78.5% |  | 💥 |
-| 702 | P2 | [CVE-2026-20963](../data/cves/2026/CVE-2026-20963.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 78.4% |  |  |
-| 703 | P2 | [CVE-2021-1732](../data/cves/2021/CVE-2021-1732.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 78.4% | 🔒 | 💥🧪🔬 |
-| 704 | P2 | [CVE-2016-11021](../data/cves/2016/CVE-2016-11021.yml) | D-Link DCS-930L Devices OS Command Injection Vulnerability | D-Link DCS-930L Devices | 7.2 | 78.3% |  | 💥 |
-| 705 | P2 | [CVE-2020-8816](../data/cves/2020/CVE-2020-8816.yml) | Pi-Hole AdminLTE Remote Code Execution Vulnerability | Pi-hole AdminLTE | 7.2 | 78.3% |  | 💥 |
-| 706 | P2 | [CVE-2022-26318](../data/cves/2022/CVE-2022-26318.yml) | WatchGuard Firebox and XTM Appliances Arbitrary Code Execution | WatchGuard Firebox and XTM Appliances | 9.8 | 78.2% |  | 💥 |
-| 707 | P2 | [CVE-2022-34713](../data/cves/2022/CVE-2022-34713.yml) | Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 78.1% |  |  |
-| 708 | P2 | [CVE-2017-0261](../data/cves/2017/CVE-2017-0261.yml) | Microsoft Office Use-After-Free Vulnerability | Microsoft Office | 7.8 | 78.1% |  | 🛡 |
-| 709 | P2 | [CVE-2023-27351](../data/cves/2023/CVE-2023-27351.yml) | PaperCut NG/MF Improper Authentication Vulnerability | PaperCut NG/MF | 7.5 | 78.1% | 🔒 |  |
-| 710 | P1 | [CVE-2021-28799](../data/cves/2021/CVE-2021-28799.yml) | QNAP NAS Improper Authorization Vulnerability | QNAP Network Attached Storage (NAS) | 9.8 | 78.0% | 🔒 |  |
-| 711 | P2 | [CVE-2021-21975](../data/cves/2021/CVE-2021-21975.yml) | VMware Server Side Request Forgery in vRealize Operations Manager API | VMware vRealize Operations Manager API | 7.5 | 78.0% | 🔒 | 💥 |
-| 712 | P2 | [CVE-2023-49103](../data/cves/2023/CVE-2023-49103.yml) | ownCloud graphapi Information Disclosure Vulnerability | ownCloud ownCloud graphapi | 7.5 | 78.0% |  | 💥🧪 |
-| 713 | P2 | [CVE-2013-1347](../data/cves/2013/CVE-2013-1347.yml) | Microsoft Internet Explorer Remote Code Execution Vulnerability | Microsoft Internet Explorer | 8.8 | 77.7% |  | 💥 |
-| 714 | P1 | [CVE-2017-11357](../data/cves/2017/CVE-2017-11357.yml) | Telerik UI for ASP.NET AJAX Insecure Direct Object Reference Vulnerability | Telerik User Interface (UI) for ASP.NET AJAX | 9.8 | 77.7% | 🔒 | 💥 |
-| 715 | P2 | [CVE-2014-1761](../data/cves/2014/CVE-2014-1761.yml) | Microsoft Word Memory Corruption Vulnerability | Microsoft Word | 7.8 | 77.6% |  | 💥 |
-| 716 | P2 | [CVE-2014-6352](../data/cves/2014/CVE-2014-6352.yml) | Microsoft Windows Code Injection Vulnerability | Microsoft Windows | 7.8 | 77.5% |  | 💥 |
-| 717 | P2 | [CVE-2013-3897](../data/cves/2013/CVE-2013-3897.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 77.5% |  | 💥 |
-| 718 | P2 | [CVE-2026-33824](../data/cves/2026/CVE-2026-33824.yml) | Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability | Microsoft Internet Key Exchange (IKE) Service Extensions | 9.8 | 77.4% |  |  |
-| 719 | P2 | [CVE-2020-10221](../data/cves/2020/CVE-2020-10221.yml) | rConfig OS Command Injection Vulnerability | rConfig rConfig | 8.8 | 77.3% |  | 💥 |
-| 720 | P2 | [CVE-2023-34192](../data/cves/2023/CVE-2023-34192.yml) | Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9 | 77.3% |  |  |
-| 721 | P2 | [CVE-2021-42287](../data/cves/2021/CVE-2021-42287.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 7.5 | 77.2% | 🔒 | 🛡 |
-| 722 | P2 | [CVE-2019-1429](../data/cves/2019/CVE-2019-1429.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 77.1% |  | 💥 |
-| 723 | P2 | [CVE-2026-116606](../data/cves/2026/CVE-2026-116606.yml) | Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Barracuda Networks Barracuda Email Security Gateway (ESG) | 9.3 | 77.1% |  |  |
-| 724 | P2 | [CVE-2019-15949](../data/cves/2019/CVE-2019-15949.yml) | Nagios XI Remote Code Execution Vulnerability | Nagios Nagios XI | 8.8 | 77.0% |  | 💥 |
-| 725 | P2 | [CVE-2026-56164](../data/cves/2026/CVE-2026-56164.yml) | Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability | Microsoft SharePoint Server | 9.8 | 77.0% |  |  |
-| 726 | P2 | [CVE-2022-41080](../data/cves/2022/CVE-2022-41080.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 8.8 | 76.9% | 🔒 | 🛡 |
-| 727 | P2 | [CVE-2026-110447](../data/cves/2026/CVE-2026-110447.yml) | Collabora Online – Built-in CODE Server OS Command Injection Vulnerability | Collabora Collabora Online – Built-in CODE Server | 9.2 | 76.8% |  |  |
-| 728 | P2 | [CVE-2025-6204](../data/cves/2025/CVE-2025-6204.yml) | Dassault Systèmes DELMIA Apriso Code Injection Vulnerability | Dassault Systèmes DELMIA Apriso | 8 | 76.8% |  |  |
-| 729 | P2 | [CVE-2018-15811](../data/cves/2018/CVE-2018-15811.yml) | DotNetNuke (DNN) Inadequate Encryption Strength Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 7.5 | 76.8% |  | 💥 |
-| 730 | P2 | [CVE-2008-0015](../data/cves/2008/CVE-2008-0015.yml) | Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 76.7% |  | 💥 |
-| 731 | P2 | [CVE-2026-25089](../data/cves/2026/CVE-2026-25089.yml) | Fortinet FortiSandbox OS Command Injection Vulnerability | Fortinet FortiSandbox | 9.8 | 76.7% |  |  |
-| 732 | P2 | [CVE-2019-7238](../data/cves/2019/CVE-2019-7238.yml) | Sonatype Nexus Repository Manager Incorrect Access Control Vulnerability | Sonatype Nexus Repository Manager | 9.8 | 76.6% |  | 🧪 |
-| 733 | P2 | [CVE-2026-73570](../data/cves/2026/CVE-2026-73570.yml) | Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 8.9 | 76.6% |  | 🛡 |
-| 734 | P3 | [CVE-2020-13965](../data/cves/2020/CVE-2020-13965.yml) | Roundcube Webmail Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 76.6% |  |  |
-| 735 | P2 | [CVE-2018-15133](../data/cves/2018/CVE-2018-15133.yml) | Laravel Deserialization of Untrusted Data Vulnerability | Laravel Laravel Framework | 8.1 | 76.6% |  | 💥🧪 |
-| 736 | P2 | [CVE-2026-88772](../data/cves/2026/CVE-2026-88772.yml) | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | Citrix NetScaler | 9.5 | 76.6% |  | 💥🛡 |
-| 737 | P2 | [CVE-2012-0391](../data/cves/2012/CVE-2012-0391.yml) | Apache Struts 2 Improper Input Validation Vulnerability | Apache Struts 2 | 9.8 | 76.5% |  | 💥 |
-| 738 | P2 | [CVE-2026-83548](../data/cves/2026/CVE-2026-83548.yml) | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | SonicWall SMA1000 Appliances | 10 | 76.5% |  | 💥 |
-| 739 | P2 | [CVE-2026-97229](../data/cves/2026/CVE-2026-97229.yml) | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | GitLab Community Edition and Enterprise Edition | 10 | 76.4% |  | 💥🧪 |
-| 740 | P1 | [CVE-2021-42258](../data/cves/2021/CVE-2021-42258.yml) | BQE BillQuick Web Suite SQL Injection Vulnerability | BQE BillQuick Web Suite | 9.8 | 76.4% | 🔒 | 💥 |
-| 741 | P3 | [CVE-2023-5631](../data/cves/2023/CVE-2023-5631.yml) | Roundcube Webmail Persistent Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 5.4 | 76.3% |  |  |
-| 742 | P2 | [CVE-2026-48356](../data/cves/2026/CVE-2026-48356.yml) | Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability | Adobe Commerce and Magento | 9.3 | 76.2% |  |  |
-| 743 | P2 | [CVE-2021-30860](../data/cves/2021/CVE-2021-30860.yml) | Apple Multiple Products Integer Overflow Vulnerability | Apple Multiple Products | 7.8 | 76.0% |  |  |
-| 744 | P2 | [CVE-2026-76460](../data/cves/2026/CVE-2026-76460.yml) | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | Cisco Identity Services Engine | 10 | 76.0% |  |  |
-| 745 | P2 | [CVE-2015-0016](../data/cves/2015/CVE-2015-0016.yml) | Microsoft Windows TS WebProxy Directory Traversal Vulnerability | Microsoft Windows | 7.8 | 75.8% |  | 💥 |
-| 746 | P2 | [CVE-2021-25298](../data/cves/2021/CVE-2021-25298.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 75.7% |  | 💥 |
-| 747 | P3 | [CVE-2016-3718](../data/cves/2016/CVE-2016-3718.yml) | ImageMagick Server-Side Request Forgery (SSRF) Vulnerability | ImageMagick ImageMagick | 5.5 | 75.6% |  | 💥 |
-| 748 | P2 | [CVE-2017-6316](../data/cves/2017/CVE-2017-6316.yml) | Citrix Multiple Products Remote Code Execution Vulnerability | Citrix NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server | 9.8 | 75.5% |  | 💥 |
-| 749 | P2 | [CVE-2018-7841](../data/cves/2018/CVE-2018-7841.yml) | Schneider Electric U.motion Builder SQL Injection Vulnerability | Schneider Electric U.motion Builder | 9.8 | 75.2% |  | 💥 |
-| 750 | P2 | [CVE-2017-9248](../data/cves/2017/CVE-2017-9248.yml) | Progress Telerik UI for ASP.NET AJAX and Sitefinity Cryptographic Weakness Vulnerability | Progress ASP.NET AJAX and Sitefinity | 9.8 | 75.1% |  | 💥 |
-| 751 | P2 | [CVE-2021-38406](../data/cves/2021/CVE-2021-38406.yml) | Delta Electronics DOPSoft 2 Improper Input Validation Vulnerability | Delta Electronics DOPSoft 2 | 7.8 | 75.0% |  |  |
-| 752 | P2 | [CVE-2022-44698](../data/cves/2022/CVE-2022-44698.yml) | Microsoft Defender SmartScreen Security Feature Bypass Vulnerability | Microsoft Defender | 5.4 | 75.0% | 🔒 |  |
-| 753 | P2 | [CVE-2025-31125](../data/cves/2025/CVE-2025-31125.yml) | Vite Vitejs Improper Access Control Vulnerability | Vite Vitejs | 7.5 | 74.9% |  |  |
-| 754 | P2 | [CVE-2023-44221](../data/cves/2023/CVE-2023-44221.yml) | SonicWall SMA100 Appliances OS Command Injection Vulnerability | SonicWall SMA100 Appliances | 7.2 | 74.6% |  |  |
-| 755 | P2 | [CVE-2018-18325](../data/cves/2018/CVE-2018-18325.yml) | DotNetNuke (DNN) Inadequate Encryption Strength Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 7.5 | 74.6% |  | 💥 |
-| 756 | P2 | [CVE-2023-47565](../data/cves/2023/CVE-2023-47565.yml) | QNAP VioStor NVR OS Command Injection Vulnerability | QNAP VioStor NVR | 8.8 | 74.5% |  |  |
-| 757 | P2 | [CVE-2025-20337](../data/cves/2025/CVE-2025-20337.yml) | Cisco Identity Services Engine Injection Vulnerability | Cisco Identity Services Engine | 10 | 74.5% |  |  |
-| 758 | P2 | [CVE-2018-8298](../data/cves/2018/CVE-2018-8298.yml) | ChakraCore Scripting Engine Type Confusion Vulnerability | ChakraCore ChakraCore scripting engine | 7.5 | 74.5% |  | 💥 |
-| 759 | P2 | [CVE-2025-1316](../data/cves/2025/CVE-2025-1316.yml) | Edimax IC-7100 IP Camera OS Command Injection Vulnerability | Edimax IC-7100 IP Camera | 9.3 | 74.5% |  |  |
-| 760 | P2 | [CVE-2019-1003029](../data/cves/2019/CVE-2019-1003029.yml) | Jenkins Script Security Plugin Sandbox Bypass Vulnerability | Jenkins Script Security Plugin | 9.9 | 74.4% |  | 💥 |
-| 761 | P2 | [CVE-2019-1458](../data/cves/2019/CVE-2019-1458.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 74.4% | 🔒 | 💥🔬 |
-| 762 | P2 | [CVE-2025-30066](../data/cves/2025/CVE-2025-30066.yml) | tj-actions/changed-files GitHub Action Embedded Malicious Code Vulnerability | tj-actions changed-files GitHub Action | 8.6 | 74.4% |  |  |
-| 763 | P2 | [CVE-2005-2773](../data/cves/2005/CVE-2005-2773.yml) | HP OpenView Network Node Manager Remote Code Execution Vulnerability | Hewlett Packard (HP) OpenView Network Node Manager | 9.8 | 74.4% |  | 💥 |
-| 764 | P2 | [CVE-2026-21962](../data/cves/2026/CVE-2026-21962.yml) | Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability | Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in | 10 | 74.3% |  | 🛡 |
-| 765 | P2 | [CVE-2026-19490](../data/cves/2026/CVE-2026-19490.yml) | Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability | Citrix NetScaler | 9.3 | 74.2% |  |  |
-| 766 | P2 | [CVE-2017-8543](../data/cves/2017/CVE-2017-8543.yml) | Microsoft Windows Search Remote Code Execution Vulnerability | Microsoft Windows | 9.8 | 74.2% |  |  |
-| 767 | P2 | [CVE-2024-21182](../data/cves/2024/CVE-2024-21182.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.5 | 74.2% |  |  |
-| 768 | P2 | [CVE-2013-2551](../data/cves/2013/CVE-2013-2551.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 74.1% | 🔒 | 💥 |
-| 769 | P2 | [CVE-2019-12991](../data/cves/2019/CVE-2019-12991.yml) | Citrix SD-WAN and NetScaler Command Injection Vulnerability | Citrix SD-WAN and NetScaler | 8.8 | 74.1% |  | 💥 |
-| 770 | P2 | [CVE-2025-2746](../data/cves/2025/CVE-2025-2746.yml) | Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability | Kentico Xperience CMS | 9.8 | 74.1% |  |  |
-| 771 | P3 | [CVE-2026-48710](../data/cves/2026/CVE-2026-48710.yml) | Kludex Starlette HTTP Request/Response Smuggling Vulnerability | Kludex Starlette | 6.5 | 74.0% |  |  |
-| 772 | P3 | [CVE-2024-37383](../data/cves/2024/CVE-2024-37383.yml) | RoundCube Webmail Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 74.0% |  | 💥 |
-| 773 | P2 | [CVE-2013-3918](../data/cves/2013/CVE-2013-3918.yml) | Microsoft Windows Out-of-Bounds Write Vulnerability | Microsoft Windows | 8.8 | 73.9% |  | 💥 |
-| 774 | P2 | [CVE-2015-3043](../data/cves/2015/CVE-2015-3043.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 9.8 | 73.9% |  | 💥 |
-| 775 | P2 | [CVE-2025-20333](../data/cves/2025/CVE-2025-20333.yml) | Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability | Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense | 9.9 | 73.8% |  | 🛡 |
-| 776 | P2 | [CVE-2010-0738](../data/cves/2010/CVE-2010-0738.yml) | Red Hat JBoss Authentication Bypass Vulnerability | Red Hat JBoss | 5.3 | 73.8% | 🔒 | 💥 |
-| 777 | P2 | [CVE-2025-40536](../data/cves/2025/CVE-2025-40536.yml) | SolarWinds Web Help Desk Security Control Bypass Vulnerability | SolarWinds Web Help Desk | 9.8 | 73.6% |  | 💥🛡 |
-| 778 | P2 | [CVE-2021-42278](../data/cves/2021/CVE-2021-42278.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 7.5 | 73.3% | 🔒 | 🛡 |
-| 779 | P2 | [CVE-2018-8120](../data/cves/2018/CVE-2018-8120.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7 | 73.3% | 🔒 | 💥 |
-| 780 | P2 | [CVE-2018-0824](../data/cves/2018/CVE-2018-0824.yml) | Microsoft COM for Windows Deserialization of Untrusted Data Vulnerability | Microsoft Windows | 8.8 | 73.0% |  | 💥 |
-| 781 | P3 | [CVE-2019-9978](../data/cves/2019/CVE-2019-9978.yml) | WordPress Social Warfare Plugin Cross-Site Scripting (XSS) Vulnerability | WordPress Social Warfare Plugin | 6.1 | 72.9% |  | 💥 |
-| 782 | P2 | [CVE-2018-8581](../data/cves/2018/CVE-2018-8581.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 7.4 | 72.7% | 🔒 |  |
-| 783 | P2 | [CVE-2022-20699](../data/cves/2022/CVE-2022-20699.yml) | Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability | Cisco Small Business RV160, RV260, RV340, and RV345 Series Routers | 9.8 | 72.6% |  | 💥 |
-| 784 | P2 | [CVE-2017-6334](../data/cves/2017/CVE-2017-6334.yml) | NETGEAR DGN2200 Devices OS Command Injection Vulnerability | NETGEAR DGN2200 Devices | 8.8 | 72.6% |  | 💥 |
-| 785 | P2 | [CVE-2018-8414](../data/cves/2018/CVE-2018-8414.yml) | Microsoft Windows Shell Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 72.6% |  |  |
-| 786 | P2 | [CVE-2019-2215](../data/cves/2019/CVE-2019-2215.yml) | Android Kernel Use-After-Free Vulnerability | Android Android Kernel | 7.8 | 72.1% |  | 💥🔬 |
-| 787 | P2 | [CVE-2012-1856](../data/cves/2012/CVE-2012-1856.yml) | Microsoft Office MSCOMCTL.OCX Remote Code Execution Vulnerability | Microsoft Office | 8.8 | 72.0% |  |  |
-| 788 | P2 | [CVE-2017-8540](../data/cves/2017/CVE-2017-8540.yml) | Microsoft Malware Protection Engine Improper Restriction of Operations Vulnerability | Microsoft Malware Protection Engine | 7.8 | 71.9% |  | 💥 |
-| 789 | P2 | [CVE-2021-25296](../data/cves/2021/CVE-2021-25296.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 71.7% |  | 💥 |
-| 790 | P2 | [CVE-2010-4344](../data/cves/2010/CVE-2010-4344.yml) | Exim Heap-Based Buffer Overflow Vulnerability | Exim Exim | 9.8 | 71.7% |  | 💥 |
-| 791 | P2 | [CVE-2020-5741](../data/cves/2020/CVE-2020-5741.yml) | Plex Media Server Remote Code Execution Vulnerability | Plex Media Server | 7.2 | 71.5% |  | 💥 |
-| 792 | P2 | [CVE-2016-2386](../data/cves/2016/CVE-2016-2386.yml) | SAP NetWeaver SQL Injection Vulnerability | SAP NetWeaver | 9.8 | 71.5% |  | 💥 |
-| 793 | P2 | [CVE-2020-3259](../data/cves/2020/CVE-2020-3259.yml) | Cisco ASA and FTD Information Disclosure Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7.5 | 71.5% | 🔒 |  |
-| 794 | P3 | [CVE-2022-28810](../data/cves/2022/CVE-2022-28810.yml) | Zoho ManageEngine ADSelfService Plus Remote Code Execution Vulnerability | Zoho ManageEngine | 6.8 | 71.0% |  | 💥 |
-| 795 | P2 | [CVE-2026-9198](../data/cves/2026/CVE-2026-9198.yml) | IBM Langflow Code Injection Vulnerability | IBM Langflow | 9.8 | 70.9% |  | 💥 |
-| 796 | P2 | [CVE-2022-2294](../data/cves/2022/CVE-2022-2294.yml) | WebRTC Heap Buffer Overflow Vulnerability | WebRTC WebRTC | 8.8 | 70.8% | 🔒 | 🔬 |
-| 797 | P2 | [CVE-2026-21509](../data/cves/2026/CVE-2026-21509.yml) | Microsoft Office Security Feature Bypass Vulnerability | Microsoft Office | 7.8 | 70.8% |  |  |
-| 798 | P2 | [CVE-2026-90436](../data/cves/2026/CVE-2026-90436.yml) | Apache Axis Unsafe Reflection Vulnerability | Apache Axis | 9.8 | 70.7% |  | 💥 |
-| 799 | P2 | [CVE-2013-3163](../data/cves/2013/CVE-2013-3163.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 70.7% |  | 💥 |
-| 800 | P2 | [CVE-2020-36193](../data/cves/2020/CVE-2020-36193.yml) | PEAR Archive_Tar Improper Link Resolution Vulnerability | PEAR Archive_Tar | 7.5 | 70.6% |  |  |
-| 801 | P2 | [CVE-2021-21220](../data/cves/2021/CVE-2021-21220.yml) | Google Chromium V8 Improper Input Validation Vulnerability | Google Chromium V8 | 8.8 | 70.4% |  | 💥 |
-| 802 | P2 | [CVE-2012-1535](../data/cves/2012/CVE-2012-1535.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 7.8 | 70.4% |  | 💥 |
-| 803 | P2 | [CVE-2017-6736](../data/cves/2017/CVE-2017-6736.yml) | Cisco IOS and IOS XE Software SNMP Remote Code Execution Vulnerability | Cisco IOS and IOS XE Software | 8.8 | 70.4% |  | 💥 |
-| 804 | P2 | [CVE-2025-59718](../data/cves/2025/CVE-2025-59718.yml) | Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability | Fortinet Multiple Products | 9.8 | 70.1% |  |  |
-| 805 | P2 | [CVE-2018-8453](../data/cves/2018/CVE-2018-8453.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 70.0% | 🔒 | 💥 |
-| 806 | P2 | [CVE-2021-44026](../data/cves/2021/CVE-2021-44026.yml) | Roundcube Webmail SQL Injection Vulnerability | Roundcube Roundcube Webmail | 9.8 | 69.9% |  |  |
-| 807 | P2 | [CVE-2016-0185](../data/cves/2016/CVE-2016-0185.yml) | Microsoft Windows Media Center Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 69.7% |  | 💥 |
-| 808 | P2 | [CVE-2026-55040](../data/cves/2026/CVE-2026-55040.yml) | Microsoft SharePoint Weak Authentication Vulnerability | Microsoft SharePoint | 9.1 | 69.5% |  |  |
-| 809 | P2 | [CVE-2016-0034](../data/cves/2016/CVE-2016-0034.yml) | Microsoft Silverlight Runtime Remote Code Execution Vulnerability | Microsoft Silverlight | 8.8 | 69.4% | 🔒 |  |
-| 810 | P2 | [CVE-2020-4427](../data/cves/2020/CVE-2020-4427.yml) | IBM Data Risk Manager Security Bypass Vulnerability | IBM Data Risk Manager | 9.8 | 69.3% |  | 💥 |
-| 811 | P3 | [CVE-2013-3896](../data/cves/2013/CVE-2013-3896.yml) | Microsoft Silverlight Information Disclosure Vulnerability | Microsoft Silverlight | 5.5 | 69.3% |  | 💥 |
-| 812 | P2 | [CVE-2026-55255](../data/cves/2026/CVE-2026-55255.yml) | Langflow Authorization Bypass Through User-Controlled Key Vulnerability | Langflow Langflow | 8.4 | 69.2% |  |  |
-| 813 | P2 | [CVE-2016-4657](../data/cves/2016/CVE-2016-4657.yml) | Apple iOS Webkit Memory Corruption Vulnerability | Apple iOS | 8.8 | 69.0% |  | 💥 |
-| 814 | P2 | [CVE-2020-0938](../data/cves/2020/CVE-2020-0938.yml) | Microsoft Windows Adobe Font Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 69.0% |  | 🔬 |
-| 815 | P2 | [CVE-2013-1690](../data/cves/2013/CVE-2013-1690.yml) | Mozilla Firefox and Thunderbird Denial-of-Service Vulnerability | Mozilla Firefox and Thunderbird | 8.8 | 68.7% |  | 💥 |
-| 816 | P2 | [CVE-2017-6077](../data/cves/2017/CVE-2017-6077.yml) | NETGEAR DGN2200 Remote Code Execution Vulnerability | NETGEAR Wireless Router DGN2200 | 9.8 | 68.7% |  | 💥 |
-| 817 | P2 | [CVE-2013-2729](../data/cves/2013/CVE-2013-2729.yml) | Adobe Reader and Acrobat Arbitrary Integer Overflow Vulnerability | Adobe Reader and Acrobat | 9.8 | 68.7% |  | 💥 |
-| 818 | P3 | [CVE-2026-32202](../data/cves/2026/CVE-2026-32202.yml) | Microsoft Windows Protection Mechanism Failure Vulnerability | Microsoft Windows | 4.3 | 68.6% |  | 💥 |
-| 819 | P2 | [CVE-2024-30088](../data/cves/2024/CVE-2024-30088.yml) | Microsoft Windows Kernel TOCTOU Race Condition Vulnerability | Microsoft Windows | 7 | 68.6% | 🔒 | 🧪 |
-| 820 | P2 | [CVE-2015-4495](../data/cves/2015/CVE-2015-4495.yml) | Mozilla Firefox Security Feature Bypass Vulnerability | Mozilla Firefox | 8.8 | 68.6% |  | 💥 |
-| 821 | P3 | [CVE-2021-30657](../data/cves/2021/CVE-2021-30657.yml) | Apple macOS Unspecified Vulnerability | Apple macOS | 5.5 | 68.5% |  | 💥 |
-| 822 | P2 | [CVE-2016-3393](../data/cves/2016/CVE-2016-3393.yml) | Microsoft Windows Graphics Device Interface (GDI) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 68.5% |  |  |
-| 823 | P2 | [CVE-2019-18426](../data/cves/2019/CVE-2019-18426.yml) | WhatsApp Cross-Site Scripting Vulnerability | Meta Platforms WhatsApp | 8.2 | 68.1% |  | 💥 |
-| 824 | P1 | [CVE-2023-28461](../data/cves/2023/CVE-2023-28461.yml) | Array Networks AG and vxAG ArrayOS Missing Authentication for Critical Function Vulnerability | Array Networks AG/vxAG ArrayOS | 9.8 | 68.1% | 🔒 |  |
-| 825 | P2 | [CVE-2015-8651](../data/cves/2015/CVE-2015-8651.yml) | Adobe Flash Player Integer Overflow Vulnerability | Adobe Flash Player | 8.8 | 67.9% |  |  |
-| 826 | P3 | [CVE-2020-4430](../data/cves/2020/CVE-2020-4430.yml) | IBM Data Risk Manager Directory Traversal Vulnerability | IBM Data Risk Manager | 4.3 | 67.8% |  |  |
-| 827 | P2 | [CVE-2009-0556](../data/cves/2009/CVE-2009-0556.yml) | Microsoft Office PowerPoint Code Injection Vulnerability | Microsoft Office | 8.8 | 67.5% |  |  |
-| 828 | P2 | [CVE-2021-36934](../data/cves/2021/CVE-2021-36934.yml) | Microsoft Windows SAM Local Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 67.3% |  | 💥🛡 |
-| 829 | P2 | [CVE-2025-6205](../data/cves/2025/CVE-2025-6205.yml) | Dassault Systèmes DELMIA Apriso Missing Authorization Vulnerability | Dassault Systèmes DELMIA Apriso | 9.1 | 67.2% |  |  |
-| 830 | P2 | [CVE-2024-43572](../data/cves/2024/CVE-2024-43572.yml) | Microsoft Windows Management Console Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 66.9% |  |  |
-| 831 | P2 | [CVE-2026-111560](../data/cves/2026/CVE-2026-111560.yml) | Barracuda Networks Multiple Products OS Command Injection Vulnerability | Barracuda Networks Multiple Products | 8.6 | 66.5% |  |  |
-| 832 | P1 | [CVE-2024-57726](../data/cves/2024/CVE-2024-57726.yml) | SimpleHelp Missing Authorization Vulnerability | SimpleHelp SimpleHelp | 9.9 | 66.4% | 🔒 |  |
-| 833 | P2 | [CVE-2013-0631](../data/cves/2013/CVE-2013-0631.yml) | Adobe ColdFusion Information Disclosure Vulnerability | Adobe ColdFusion | 7.5 | 66.4% |  |  |
-| 834 | P2 | [CVE-2021-36942](../data/cves/2021/CVE-2021-36942.yml) | Microsoft Windows Local Security Authority (LSA) Spoofing Vulnerability | Microsoft Windows | 7.5 | 66.0% | 🔒 | 💥🛡 |
-| 835 | P2 | [CVE-2018-7445](../data/cves/2018/CVE-2018-7445.yml) | MikroTik RouterOS Stack-Based Buffer Overflow Vulnerability | MikroTik RouterOS | 9.8 | 65.8% |  | 💥 |
-| 836 | P2 | [CVE-2013-0629](../data/cves/2013/CVE-2013-0629.yml) | Adobe ColdFusion Directory Traversal Vulnerability | Adobe ColdFusion | 7.5 | 65.8% |  | 💥 |
-| 837 | P2 | [CVE-2025-2776](../data/cves/2025/CVE-2025-2776.yml) | SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability | SysAid SysAid On-Prem | 9.8 | 65.8% |  |  |
-| 838 | P2 | [CVE-2025-43300](../data/cves/2025/CVE-2025-43300.yml) | Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability | Apple iOS, iPadOS, and macOS | 10 | 65.6% |  |  |
-| 839 | P2 | [CVE-2015-7645](../data/cves/2015/CVE-2015-7645.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 7.8 | 65.3% | 🔒 | 💥 |
+| 121 | P2 | [CVE-2020-0688](../data/cves/2020/CVE-2020-0688.yml) | Microsoft Exchange Server Validation Key Remote Code Execution Vulnerability | Microsoft Exchange Server | 8.8 | 99.9% | 🔒 | 💥🛡 |
+| 122 | P1 | [CVE-2014-0497](../data/cves/2014/CVE-2014-0497.yml) | Adobe Flash Player Integer Underflow Vulnerablity | Adobe Flash Player | 9.8 | 99.9% |  | 💥 |
+| 123 | P1 | [CVE-2022-35405](../data/cves/2022/CVE-2022-35405.yml) | Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability | Zoho ManageEngine | 9.8 | 99.9% |  | 💥 |
+| 124 | P1 | [CVE-2025-24893](../data/cves/2025/CVE-2025-24893.yml) | XWiki Platform Eval Injection Vulnerability | XWiki Platform | 9.8 | 99.9% |  | 💥🧪 |
+| 125 | P2 | [CVE-2024-45519](../data/cves/2024/CVE-2024-45519.yml) | Synacor Zimbra Collaboration Suite (ZCS) Command Execution Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 99.9% |  |  |
+| 126 | P2 | [CVE-2026-48282](../data/cves/2026/CVE-2026-48282.yml) | Adobe ColdFusion Path Traversal Vulnerability | Adobe ColdFusion | 10 | 99.9% |  |  |
+| 127 | P2 | [CVE-2019-7481](../data/cves/2019/CVE-2019-7481.yml) | SonicWall SMA100 SQL Injection Vulnerability | SonicWall SMA100 | 7.5 | 99.9% | 🔒 |  |
+| 128 | P2 | [CVE-2021-35394](../data/cves/2021/CVE-2021-35394.yml) | Realtek Jungle SDK Remote Code Execution Vulnerability | Realtek Jungle Software Development Kit (SDK) | 9.8 | 99.9% |  |  |
+| 129 | P2 | [CVE-2021-44515](../data/cves/2021/CVE-2021-44515.yml) | Zoho Desktop Central Authentication Bypass Vulnerability | Zoho Desktop Central | 9.8 | 99.9% |  |  |
+| 130 | P1 | [CVE-2021-3129](../data/cves/2021/CVE-2021-3129.yml) | Laravel Ignition File Upload Vulnerability | Laravel Ignition | 9.8 | 99.9% | 🔒 | 💥🧪 |
+| 131 | P1 | [CVE-2018-2628](../data/cves/2018/CVE-2018-2628.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 9.8 | 99.9% |  | 💥🧪 |
+| 132 | P1 | [CVE-2022-35914](../data/cves/2022/CVE-2022-35914.yml) | Teclib GLPI Remote Code Execution Vulnerability | Teclib GLPI | 9.8 | 99.9% |  | 💥 |
+| 133 | P2 | [CVE-2022-24816](../data/cves/2022/CVE-2022-24816.yml) | OSGeo GeoServer JAI-EXT Code Injection Vulnerability | OSGeo JAI-EXT | 10 | 99.9% |  | 🧪 |
+| 134 | P1 | [CVE-2022-22963](../data/cves/2022/CVE-2022-22963.yml) | VMware Tanzu Spring Cloud Function Remote Code Execution Vulnerability | VMware Tanzu Spring Cloud | 9.8 | 99.9% |  | 💥🧪 |
+| 135 | P2 | [CVE-2016-6277](../data/cves/2016/CVE-2016-6277.yml) | NETGEAR Multiple Routers Remote Code Execution Vulnerability | NETGEAR Multiple Routers | 8.8 | 99.8% |  | 💥 |
+| 136 | P2 | [CVE-2021-27065](../data/cves/2021/CVE-2021-27065.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 99.8% | 🔒 | 💥 |
+| 137 | P1 | [CVE-2015-1427](../data/cves/2015/CVE-2015-1427.yml) | Elasticsearch Groovy Scripting Engine Remote Code Execution Vulnerability | Elastic Elasticsearch | 9.8 | 99.8% |  | 💥🧪 |
+| 138 | P1 | [CVE-2025-5777](../data/cves/2025/CVE-2025-5777.yml) | Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability | Citrix NetScaler ADC and Gateway | 9.3 | 99.8% | 🔒 | 💥 |
+| 139 | P1 | [CVE-2025-10035](../data/cves/2025/CVE-2025-10035.yml) | Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability | Fortra GoAnywhere MFT | 9.8 | 99.8% | 🔒 | 🛡 |
+| 140 | P1 | [CVE-2020-7961](../data/cves/2020/CVE-2020-7961.yml) | Liferay Portal Deserialization of Untrusted Data Vulnerability | Liferay Liferay Portal | 9.8 | 99.8% |  | 💥🧪 |
+| 141 | P2 | [CVE-2021-37415](../data/cves/2021/CVE-2021-37415.yml) | Zoho ManageEngine ServiceDesk Authentication Bypass Vulnerability | Zoho ManageEngine ServiceDesk Plus (SDP) | 9.8 | 99.8% |  |  |
+| 142 | P1 | [CVE-2021-36260](../data/cves/2021/CVE-2021-36260.yml) | Hikvision Improper Input Validation | Hikvision Security cameras web server | 9.8 | 99.8% |  | 💥 |
+| 143 | P1 | [CVE-2019-0604](../data/cves/2019/CVE-2019-0604.yml) | Microsoft SharePoint Remote Code Execution Vulnerability | Microsoft SharePoint | 9.8 | 99.8% | 🔒 | 💥 |
+| 144 | P1 | [CVE-2015-3113](../data/cves/2015/CVE-2015-3113.yml) | Adobe Flash Player Heap-Based Buffer Overflow Vulnerability | Adobe Flash Player | 9.8 | 99.8% |  | 💥 |
+| 145 | P2 | [CVE-2025-49706](../data/cves/2025/CVE-2025-49706.yml) | Microsoft SharePoint Improper Authentication Vulnerability | Microsoft SharePoint | 6.5 | 99.8% | 🔒 | 💥🛡 |
+| 146 | P1 | [CVE-2022-46169](../data/cves/2022/CVE-2022-46169.yml) | Cacti Command Injection Vulnerability | Cacti Cacti | 9.8 | 99.8% |  | 💥🧪🛡 |
+| 147 | P2 | [CVE-2021-22204](../data/cves/2021/CVE-2021-22204.yml) | ExifTool Remote Code Execution Vulnerability | Perl Exiftool | 7.8 | 99.8% |  | 💥🧪 |
+| 148 | P1 | [CVE-2021-22986](../data/cves/2021/CVE-2021-22986.yml) | F5 BIG-IP and BIG-IQ Centralized Management iControl REST Remote Code Execution Vulnerability | F5 BIG-IP and BIG-IQ Centralized Management | 9.8 | 99.8% | 🔒 | 💥 |
+| 149 | P1 | [CVE-2021-31166](../data/cves/2021/CVE-2021-31166.yml) | Microsoft HTTP Protocol Stack Remote Code Execution Vulnerability | Microsoft HTTP Protocol Stack | 9.8 | 99.8% |  | 💥 |
+| 150 | P2 | [CVE-2019-1653](../data/cves/2019/CVE-2019-1653.yml) | Cisco Small Business RV320 and RV325 Routers Information Disclosure Vulnerability | Cisco Small Business RV320 and RV325 Routers | 7.5 | 99.8% |  | 💥 |
+| 151 | P2 | [CVE-2026-8037](../data/cves/2026/CVE-2026-8037.yml) | Progress LoadMaster Command Injection Vulnerability | Progress LoadMaster | 9.8 | 99.8% |  |  |
+| 152 | P2 | [CVE-2008-2992](../data/cves/2008/CVE-2008-2992.yml) | Adobe Reader and Acrobat Input Validation Vulnerability | Adobe Acrobat and Reader | 7.8 | 99.8% | 🔒 | 💥 |
+| 153 | P1 | [CVE-2021-21972](../data/cves/2021/CVE-2021-21972.yml) | VMware vCenter Server Remote Code Execution Vulnerability | VMware vCenter Server | 9.8 | 99.8% | 🔒 | 💥🛡 |
+| 154 | P3 | [CVE-2023-23752](../data/cves/2023/CVE-2023-23752.yml) | Joomla! Improper Access Control Vulnerability | Joomla! Joomla! | 5.3 | 99.8% |  | 💥🧪🛡 |
+| 155 | P2 | [CVE-2021-39226](../data/cves/2021/CVE-2021-39226.yml) | Grafana Authentication Bypass Vulnerability | Grafana Labs Grafana | 7.3 | 99.8% |  |  |
+| 156 | P1 | [CVE-2022-47966](../data/cves/2022/CVE-2022-47966.yml) | Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability | Zoho ManageEngine | 9.8 | 99.8% | 🔒 | 💥🧪🛡 |
+| 157 | P1 | [CVE-2024-0012](../data/cves/2024/CVE-2024-0012.yml) | Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 9.3 | 99.7% | 🔒 | 💥 |
+| 158 | P1 | [CVE-2019-15107](../data/cves/2019/CVE-2019-15107.yml) | Webmin Command Injection Vulnerability | Webmin Webmin | 9.8 | 99.7% | 🔒 | 💥🧪 |
+| 159 | P1 | [CVE-2023-20198](../data/cves/2023/CVE-2023-20198.yml) | Cisco IOS XE Web UI Privilege Escalation Vulnerability | Cisco IOS XE Web UI | 10 | 99.7% |  | 💥🛡 |
+| 160 | P1 | [CVE-2021-20038](../data/cves/2021/CVE-2021-20038.yml) | SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability | SonicWall SMA 100 Appliances | 9.8 | 99.7% | 🔒 |  |
+| 161 | P1 | [CVE-2014-7169](../data/cves/2014/CVE-2014-7169.yml) | GNU Bourne-Again Shell (Bash) Arbitrary Code Execution Vulnerability | GNU Bourne-Again Shell (Bash) | 9.8 | 99.7% |  | 💥 |
+| 162 | P2 | [CVE-2024-24919](../data/cves/2024/CVE-2024-24919.yml) | Check Point Quantum Security Gateways Information Disclosure Vulnerability | Check Point Quantum Security Gateways | 8.6 | 99.7% | 🔒 | 💥 |
+| 163 | P2 | [CVE-2021-34527](../data/cves/2021/CVE-2021-34527.yml) | PrintNightmare | Microsoft Windows Print Spooler | 8.8 | 99.7% | 🔒 | 💥🧪🛡 |
+| 164 | P2 | [CVE-2020-3452](../data/cves/2020/CVE-2020-3452.yml) | Cisco ASA and FTD Read-Only Path Traversal Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7.5 | 99.7% |  | 💥🛡 |
+| 165 | P2 | [CVE-2017-0147](../data/cves/2017/CVE-2017-0147.yml) | Microsoft Windows SMBv1 Information Disclosure Vulnerability | Microsoft SMBv1 server | 7.5 | 99.7% | 🔒 | 💥 |
+| 166 | P1 | [CVE-2020-11651](../data/cves/2020/CVE-2020-11651.yml) | SaltStack Salt Authentication Bypass Vulnerability | SaltStack Salt | 9.8 | 99.7% |  | 💥🧪 |
+| 167 | P2 | [CVE-2025-48703](../data/cves/2025/CVE-2025-48703.yml) | CWP Control Web Panel OS Command Injection Vulnerability | CWP Control Web Panel | 9 | 99.7% |  |  |
+| 168 | P2 | [CVE-2021-31207](../data/cves/2021/CVE-2021-31207.yml) | Microsoft Exchange Server Security Feature Bypass Vulnerability | Microsoft Exchange Server | 6.6 | 99.7% | 🔒 | 💥 |
+| 169 | P2 | [CVE-2018-0296](../data/cves/2018/CVE-2018-0296.yml) | Cisco Adaptive Security Appliance (ASA) Denial-of-Service Vulnerability | Cisco Adaptive Security Appliance (ASA) | 7.5 | 99.7% |  | 💥 |
+| 170 | P1 | [CVE-2024-36401](../data/cves/2024/CVE-2024-36401.yml) | OSGeo GeoServer GeoTools Eval Injection Vulnerability | OSGeo GeoServer | 9.8 | 99.7% |  | 💥🧪 |
+| 171 | P1 | [CVE-2025-61882](../data/cves/2025/CVE-2025-61882.yml) | Oracle E-Business Suite Unspecified Vulnerability | Oracle E-Business Suite | 9.8 | 99.7% | 🔒 | 💥 |
+| 172 | P1 | [CVE-2025-32432](../data/cves/2025/CVE-2025-32432.yml) | Craft CMS Code Injection Vulnerability | Craft CMS Craft CMS | 10 | 99.6% |  | 💥🧪 |
+| 173 | P1 | [CVE-2022-1040](../data/cves/2022/CVE-2022-1040.yml) | Sophos Firewall Authentication Bypass Vulnerability | Sophos Firewall | 9.8 | 99.6% |  | 💥 |
+| 174 | P1 | [CVE-2026-39987](../data/cves/2026/CVE-2026-39987.yml) | Marimo Remote Code Execution Vulnerability | Marimo Marimo | 9.3 | 99.6% |  | 💥 |
+| 175 | P1 | [CVE-2021-22205](../data/cves/2021/CVE-2021-22205.yml) | GitLab Community and Enterprise Editions Remote Code Execution Vulnerability | GitLab Community and Enterprise Editions | 10 | 99.6% | 🔒 | 💥🧪 |
+| 176 | P1 | [CVE-2020-0796](../data/cves/2020/CVE-2020-0796.yml) | Microsoft SMBv3 Remote Code Execution Vulnerability | Microsoft SMBv3 | 10 | 99.6% | 🔒 | 💥 |
+| 177 | P2 | [CVE-2021-33045](../data/cves/2021/CVE-2021-33045.yml) | Dahua IP Camera Authentication Bypass Vulnerability | Dahua IP Camera Firmware | 9.8 | 99.6% |  |  |
+| 178 | P2 | [CVE-2021-22054](../data/cves/2021/CVE-2021-22054.yml) | Omnissa Workspace ONE Server-Side Request Forgery | Omnissa Workspace One UEM | 7.5 | 99.6% |  |  |
+| 179 | P2 | [CVE-2026-75650](../data/cves/2026/CVE-2026-75650.yml) | Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | Adobe Commerce and Magento | 10 | 99.6% |  |  |
+| 180 | P2 | [CVE-2015-5477](../data/cves/2015/CVE-2015-5477.yml) | ISC BIND Data Processing Errors Vulnerability | ISC BIND | 7.5 | 99.6% |  | 💥 |
+| 181 | P1 | [CVE-2020-16846](../data/cves/2020/CVE-2020-16846.yml) | SaltStack Salt Shell Injection Vulnerability | SaltStack Salt | 9.8 | 99.6% |  | 💥🧪 |
+| 182 | P1 | [CVE-2023-3519](../data/cves/2023/CVE-2023-3519.yml) | Citrix NetScaler ADC and NetScaler Gateway Code Injection Vulnerability | Citrix NetScaler ADC and NetScaler Gateway | 9.8 | 99.6% | 🔒 | 💥 |
+| 183 | P1 | [CVE-2019-16759](../data/cves/2019/CVE-2019-16759.yml) | vBulletin PHP Module Remote Code Execution Vulnerability | vBulletin vBulletin | 9.8 | 99.6% |  | 💥 |
+| 184 | P2 | [CVE-2020-12641](../data/cves/2020/CVE-2020-12641.yml) | Roundcube Webmail Remote Code Execution Vulnerability | Roundcube Roundcube Webmail | 9.8 | 99.5% |  |  |
+| 185 | P1 | [CVE-2025-55182](../data/cves/2025/CVE-2025-55182.yml) | Meta React Server Components Remote Code Execution Vulnerability | Meta React Server Components | 10 | 99.5% | 🔒 | 💥🧪🛡 |
+| 186 | P1 | [CVE-2020-15505](../data/cves/2020/CVE-2020-15505.yml) | Ivanti MobileIron Multiple Products Remote Code Execution Vulnerability | Ivanti MobileIron Multiple Products | 9.8 | 99.5% |  | 💥 |
+| 187 | P1 | [CVE-2019-11043](../data/cves/2019/CVE-2019-11043.yml) | PHP FastCGI Process Manager (FPM) Buffer Overflow Vulnerability | PHP FastCGI Process Manager (FPM) | 9.8 | 99.5% | 🔒 | 💥🧪 |
+| 188 | P2 | [CVE-2017-12615](../data/cves/2017/CVE-2017-12615.yml) | Apache Tomcat on Windows Remote Code Execution Vulnerability | Apache Tomcat | 8.1 | 99.5% | 🔒 | 💥🧪 |
+| 189 | P2 | [CVE-2017-0199](../data/cves/2017/CVE-2017-0199.yml) | Microsoft Office and WordPad Remote Code Execution Vulnerability | Microsoft Office and WordPad | 7.8 | 99.5% | 🔒 | 💥🧪 |
+| 190 | P1 | [CVE-2024-23692](../data/cves/2024/CVE-2024-23692.yml) | Rejetto HTTP File Server Improper Neutralization of Special Elements Used in a Template Engine Vulnerability | Rejetto HTTP File Server | 9.8 | 99.5% | 🔒 | 💥 |
+| 191 | P1 | [CVE-2024-38856](../data/cves/2024/CVE-2024-38856.yml) | Apache OFBiz Incorrect Authorization Vulnerability | Apache OFBiz | 9.8 | 99.5% |  | 💥🧪 |
+| 192 | P2 | [CVE-2014-6278](../data/cves/2014/CVE-2014-6278.yml) | GNU Bash OS Command Injection Vulnerability | GNU GNU Bash | 8.8 | 99.5% |  | 💥 |
+| 193 | P2 | [CVE-2024-9465](../data/cves/2024/CVE-2024-9465.yml) | Palo Alto Networks Expedition SQL Injection Vulnerability | Palo Alto Networks Expedition | 9.2 | 99.4% |  |  |
+| 194 | P2 | [CVE-2023-36884](../data/cves/2023/CVE-2023-36884.yml) | Microsoft Windows Search Remote Code Execution Vulnerability | Microsoft Windows | 7.5 | 99.4% | 🔒 | 🛡 |
+| 195 | P2 | [CVE-2024-21412](../data/cves/2024/CVE-2024-21412.yml) | Microsoft Windows Internet Shortcut Files Security Feature Bypass Vulnerability | Microsoft Windows | 8.1 | 99.4% | 🔒 | 🛡 |
+| 196 | P2 | [CVE-2011-0611](../data/cves/2011/CVE-2011-0611.yml) | Adobe Flash Player Remote Code Execution Vulnerability | Adobe Flash Player | 8.8 | 99.4% |  | 💥 |
+| 197 | P2 | [CVE-2021-32030](../data/cves/2021/CVE-2021-32030.yml) | ASUS Routers Improper Authentication Vulnerability | ASUS Routers | 9.8 | 99.4% |  |  |
+| 198 | P1 | [CVE-2010-2861](../data/cves/2010/CVE-2010-2861.yml) | Adobe ColdFusion Directory Traversal Vulnerability | Adobe ColdFusion | 9.8 | 99.4% | 🔒 | 💥🧪 |
+| 199 | P2 | [CVE-2017-0148](../data/cves/2017/CVE-2017-0148.yml) | Microsoft SMBv1 Server Remote Code Execution Vulnerability | Microsoft SMBv1 server | 8.1 | 99.4% | 🔒 | 💥 |
+| 200 | P2 | [CVE-2024-5217](../data/cves/2024/CVE-2024-5217.yml) | ServiceNow Incomplete List of Disallowed Inputs Vulnerability | ServiceNow Utah, Vancouver, and Washington DC Now Platform | 9.2 | 99.4% |  |  |
+| 201 | P1 | [CVE-2016-10033](../data/cves/2016/CVE-2016-10033.yml) | PHPMailer Command Injection Vulnerability | PHP PHPMailer | 9.8 | 99.3% |  | 💥 |
+| 202 | P2 | [CVE-2021-26085](../data/cves/2021/CVE-2021-26085.yml) | Atlassian Confluence Server Pre-Authorization Arbitrary File Read Vulnerability | Atlassian Confluence Server | 5.3 | 99.3% | 🔒 | 💥 |
+| 203 | P1 | [CVE-2020-25213](../data/cves/2020/CVE-2020-25213.yml) | WordPress File Manager Plugin Remote Code Execution Vulnerability | WordPress File Manager Plugin | 9.8 | 99.3% |  | 💥 |
+| 204 | P2 | [CVE-2024-4885](../data/cves/2024/CVE-2024-4885.yml) | Progress WhatsUp Gold Path Traversal Vulnerability | Progress WhatsUp Gold | 9.8 | 99.3% |  |  |
+| 205 | P1 | [CVE-2023-28771](../data/cves/2023/CVE-2023-28771.yml) | Zyxel Multiple Firewalls OS Command Injection Vulnerability | Zyxel Multiple Firewalls | 9.8 | 99.3% |  | 💥 |
+| 206 | P1 | [CVE-2020-13927](../data/cves/2020/CVE-2020-13927.yml) | Apache Airflow's Experimental API Authentication Bypass | Apache Airflow's Experimental API | 9.8 | 99.3% |  | 💥 |
+| 207 | P1 | [CVE-2022-22965](../data/cves/2022/CVE-2022-22965.yml) | Spring4Shell | VMware Spring Framework | 9.8 | 99.3% |  | 💥🧪🛡 |
+| 208 | P1 | [CVE-2026-24061](../data/cves/2026/CVE-2026-24061.yml) | GNU InetUtils Argument Injection Vulnerability | GNU InetUtils | 9.8 | 99.3% |  | 💥🧪🛡 |
+| 209 | P2 | [CVE-2024-28995](../data/cves/2024/CVE-2024-28995.yml) | SolarWinds Serv-U Path Traversal Vulnerability | SolarWinds Serv-U | 7.5 | 99.2% |  | 💥 |
+| 210 | P2 | [CVE-2020-1472](../data/cves/2020/CVE-2020-1472.yml) | Zerologon | Microsoft Netlogon (Windows Server) | 5.5 | 99.2% | 🔒 | 💥🧪🛡 |
+| 211 | P1 | [CVE-2025-31324](../data/cves/2025/CVE-2025-31324.yml) | SAP NetWeaver Unrestricted File Upload Vulnerability | SAP NetWeaver | 9.8 | 99.2% | 🔒 | 🛡 |
+| 212 | P2 | [CVE-2022-30333](../data/cves/2022/CVE-2022-30333.yml) | RARLAB UnRAR Directory Traversal Vulnerability | RARLAB UnRAR | 7.5 | 99.2% | 🔒 | 💥 |
+| 213 | P2 | [CVE-2025-49113](../data/cves/2025/CVE-2025-49113.yml) | RoundCube Webmail Deserialization of Untrusted Data Vulnerability | Roundcube Webmail | 8.8 | 99.2% |  | 💥🧪 |
+| 214 | P1 | [CVE-2024-4040](../data/cves/2024/CVE-2024-4040.yml) | CrushFTP VFS Sandbox Escape Vulnerability | CrushFTP CrushFTP | 10 | 99.2% |  | 💥 |
+| 215 | P1 | [CVE-2024-27348](../data/cves/2024/CVE-2024-27348.yml) | Apache HugeGraph-Server Improper Access Control Vulnerability | Apache HugeGraph-Server | 9.8 | 99.2% |  | 💥🧪 |
+| 216 | P2 | [CVE-2026-50522](../data/cves/2026/CVE-2026-50522.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 99.2% |  |  |
+| 217 | P1 | [CVE-2017-1000353](../data/cves/2017/CVE-2017-1000353.yml) | Jenkins Remote Code Execution Vulnerability | Jenkins Jenkins | 9.8 | 99.2% |  | 💥🧪 |
+| 218 | P1 | [CVE-2018-20062](../data/cves/2018/CVE-2018-20062.yml) | ThinkPHP "noneCms" Remote Code Execution Vulnerability | ThinkPHP noneCms | 9.8 | 99.1% |  | 💥 |
+| 219 | P1 | [CVE-2026-1340](../data/cves/2026/CVE-2026-1340.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 99.1% |  | 💥 |
+| 220 | P1 | [CVE-2017-7269](../data/cves/2017/CVE-2017-7269.yml) | Microsoft Windows Server Buffer Overflow Vulnerability | Microsoft Internet Information Services (IIS) | 9.8 | 99.1% |  | 💥🧪 |
+| 221 | P2 | [CVE-2020-0618](../data/cves/2020/CVE-2020-0618.yml) | Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability | Microsoft SQL Server | 8.8 | 99.0% | 🔒 | 💥 |
+| 222 | P2 | [CVE-2024-8963](../data/cves/2024/CVE-2024-8963.yml) | Ivanti Cloud Services Appliance (CSA) Path Traversal Vulnerability | Ivanti Cloud Services Appliance (CSA) | 9.1 | 99.0% |  |  |
+| 223 | P1 | [CVE-2019-16278](../data/cves/2019/CVE-2019-16278.yml) | Nostromo nhttpd Directory Traversal Vulnerability | Nostromo nhttpd | 9.8 | 99.0% |  | 💥 |
+| 224 | P1 | [CVE-2023-47246](../data/cves/2023/CVE-2023-47246.yml) | SysAid Server Path Traversal Vulnerability | SysAid SysAid Server | 9.8 | 99.0% | 🔒 | 🛡 |
+| 225 | P1 | [CVE-2017-3881](../data/cves/2017/CVE-2017-3881.yml) | Cisco IOS and IOS XE Remote Code Execution Vulnerability | Cisco IOS and IOS XE | 9.8 | 99.0% |  | 💥 |
+| 226 | P1 | [CVE-2020-7247](../data/cves/2020/CVE-2020-7247.yml) | OpenSMTPD Remote Code Execution Vulnerability | OpenBSD OpenSMTPD | 9.8 | 99.0% |  | 💥🧪 |
+| 227 | P1 | [CVE-2019-3929](../data/cves/2019/CVE-2019-3929.yml) | Crestron Multiple Products Command Injection Vulnerability | Crestron Multiple Products | 9.8 | 99.0% |  | 💥 |
+| 228 | P1 | [CVE-2015-3306](../data/cves/2015/CVE-2015-3306.yml) | ProFTPD Improper Access Control Vulnerability | ProFTPD ProFTPD | 10 | 99.0% |  | 💥 |
+| 229 | P1 | [CVE-2025-32433](../data/cves/2025/CVE-2025-32433.yml) | Erlang Erlang/OTP SSH Server Missing Authentication for Critical Function Vulnerability | Erlang Erlang/OTP | 10 | 98.9% |  | 💥🧪 |
+| 230 | P1 | [CVE-2017-9791](../data/cves/2017/CVE-2017-9791.yml) | Apache Struts 1 Improper Input Validation Vulnerability | Apache Struts 1 | 9.8 | 98.9% |  | 💥 |
+| 231 | P1 | [CVE-2026-72898](../data/cves/2026/CVE-2026-72898.yml) | Metabase SQL Injection Vulnerability | Metabase Metabase | 10 | 98.9% | 🔒 |  |
+| 232 | P1 | [CVE-2014-6287](../data/cves/2014/CVE-2014-6287.yml) | Rejetto HTTP File Server (HFS) Remote Code Execution Vulnerability | Rejetto HTTP File Server (HFS) | 9.8 | 98.9% |  | 💥🧪🛡 |
+| 233 | P2 | [CVE-2020-10199](../data/cves/2020/CVE-2020-10199.yml) | Sonatype Nexus Repository Remote Code Execution Vulnerability | Sonatype Nexus Repository | 8.8 | 98.8% |  | 💥🧪 |
+| 234 | P2 | [CVE-2020-11978](../data/cves/2020/CVE-2020-11978.yml) | Apache Airflow Command Injection | Apache Airflow | 8.8 | 98.8% |  | 💥🧪 |
+| 235 | P2 | [CVE-2025-6218](../data/cves/2025/CVE-2025-6218.yml) | RARLAB WinRAR Path Traversal Vulnerability | RARLAB WinRAR | 7.8 | 98.8% |  | 🛡 |
+| 236 | P2 | [CVE-2025-0108](../data/cves/2025/CVE-2025-0108.yml) | Palo Alto Networks PAN-OS Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 8.8 | 98.8% |  |  |
+| 237 | P1 | [CVE-2013-2465](../data/cves/2013/CVE-2013-2465.yml) | Oracle Java SE Unspecified Vulnerability | Oracle Java SE | 9.8 | 98.8% | 🔒 | 💥 |
+| 238 | P1 | [CVE-2017-7494](../data/cves/2017/CVE-2017-7494.yml) | Samba Remote Code Execution Vulnerability | Samba Samba | 9.8 | 98.8% | 🔒 | 💥🧪 |
+| 239 | P2 | [CVE-2022-3236](../data/cves/2022/CVE-2022-3236.yml) | Sophos Firewall Code Injection Vulnerability | Sophos Firewall | 9.8 | 98.8% |  |  |
+| 240 | P1 | [CVE-2008-4250](../data/cves/2008/CVE-2008-4250.yml) | Microsoft Windows Buffer Overflow Vulnerability | Microsoft Windows | 9.8 | 98.8% |  | 💥 |
+| 241 | P2 | [CVE-2021-21311](../data/cves/2021/CVE-2021-21311.yml) | Adminer Server-Side Request Forgery Vulnerability | Adminer Adminer | 7.2 | 98.7% |  | 🧪 |
+| 242 | P1 | [CVE-2026-1281](../data/cves/2026/CVE-2026-1281.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 9.8 | 98.7% |  | 💥 |
+| 243 | P2 | [CVE-2019-11539](../data/cves/2019/CVE-2019-11539.yml) | Ivanti Pulse Connect Secure and Policy Secure Command Injection Vulnerability | Ivanti Pulse Connect Secure and Pulse Policy Secure | 7.2 | 98.7% | 🔒 | 💥 |
+| 244 | P1 | [CVE-2021-44529](../data/cves/2021/CVE-2021-44529.yml) | Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability | Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) | 9.8 | 98.6% | 🔒 | 💥 |
+| 245 | P2 | [CVE-2017-9805](../data/cves/2017/CVE-2017-9805.yml) | Apache Struts Deserialization of Untrusted Data Vulnerability | Apache Struts | 8.1 | 98.6% |  | 💥🧪 |
+| 246 | P1 | [CVE-2020-1938](../data/cves/2020/CVE-2020-1938.yml) | Apache Tomcat Improper Privilege Management Vulnerability | Apache Tomcat | 9.8 | 98.6% |  | 💥🧪 |
+| 247 | P1 | [CVE-2015-5119](../data/cves/2015/CVE-2015-5119.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 98.6% |  | 💥 |
+| 248 | P1 | [CVE-2024-50623](../data/cves/2024/CVE-2024-50623.yml) | Cleo Multiple Products Unrestricted File Upload Vulnerability | Cleo Multiple Products | 9.8 | 98.6% | 🔒 | 🛡 |
+| 249 | P2 | [CVE-2024-9463](../data/cves/2024/CVE-2024-9463.yml) | Palo Alto Networks Expedition OS Command Injection Vulnerability | Palo Alto Networks Expedition | 9.9 | 98.5% |  |  |
+| 250 | P2 | [CVE-2026-60004](../data/cves/2026/CVE-2026-60004.yml) | Gitea Code Injection Vulnerability | Gitea Gitea | 9.8 | 98.5% |  |  |
+| 251 | P1 | [CVE-2012-4681](../data/cves/2012/CVE-2012-4681.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 98.5% | 🔒 | 💥 |
+| 252 | P2 | [CVE-2017-0144](../data/cves/2017/CVE-2017-0144.yml) | EternalBlue | Microsoft Windows SMBv1 | 8.8 | 98.5% | 🔒 | 💥🛡 |
+| 253 | P1 | [CVE-2021-40539](../data/cves/2021/CVE-2021-40539.yml) | Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability | Zoho ManageEngine | 9.8 | 98.5% | 🔒 | 💥🛡 |
+| 254 | P2 | [CVE-2023-34048](../data/cves/2023/CVE-2023-34048.yml) | VMware vCenter Server Out-of-Bounds Write Vulnerability | VMware vCenter Server | 9.8 | 98.4% |  |  |
+| 255 | P1 | [CVE-2015-4852](../data/cves/2015/CVE-2015-4852.yml) | Oracle WebLogic Server Deserialization of Untrusted Data Vulnerability | Oracle WebLogic Server | 9.8 | 98.4% |  | 💥 |
+| 256 | P2 | [CVE-2026-34486](../data/cves/2026/CVE-2026-34486.yml) | Apache Tomcat Missing Encryption of Sensitive Data Vulnerability | Apache Tomcat | 7.5 | 98.4% |  | 🧪 |
+| 257 | P1 | [CVE-2017-15944](../data/cves/2017/CVE-2017-15944.yml) | Palo Alto Networks PAN-OS Remote Code Execution Vulnerability | Palo Alto Networks PAN-OS | 9.8 | 98.3% |  | 💥 |
+| 258 | P1 | [CVE-2016-1555](../data/cves/2016/CVE-2016-1555.yml) | NETGEAR Multiple WAP Devices Command Injection Vulnerability | NETGEAR Wireless Access Point (WAP) Devices | 9.8 | 98.3% |  | 💥 |
+| 259 | P1 | [CVE-2012-3152](../data/cves/2012/CVE-2012-3152.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.1 | 98.2% |  | 💥 |
+| 260 | P2 | [CVE-2022-36804](../data/cves/2022/CVE-2022-36804.yml) | Atlassian Bitbucket Server and Data Center Command Injection Vulnerability | Atlassian Bitbucket Server and Data Center | 8.8 | 98.2% |  | 💥🛡 |
+| 261 | P3 | [CVE-2024-12987](../data/cves/2024/CVE-2024-12987.yml) | DrayTek Vigor Routers OS Command Injection Vulnerability | DrayTek Vigor Routers | 6.9 | 98.2% |  |  |
+| 262 | P1 | [CVE-2012-0507](../data/cves/2012/CVE-2012-0507.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 98.2% | 🔒 | 💥 |
+| 263 | P2 | [CVE-2021-33766](../data/cves/2021/CVE-2021-33766.yml) | Microsoft Exchange Server Information Disclosure | Microsoft Exchange Server | 7.3 | 98.2% |  | 🛡 |
+| 264 | P1 | [CVE-2020-6207](../data/cves/2020/CVE-2020-6207.yml) | SAP Solution Manager Missing Authentication for Critical Function Vulnerability | SAP Solution Manager | 9.8 | 98.2% |  | 💥 |
+| 265 | P2 | [CVE-2021-39144](../data/cves/2021/CVE-2021-39144.yml) | XStream Remote Code Execution Vulnerability | XStream XStream | 8.5 | 98.2% |  | 💥 |
+| 266 | P2 | [CVE-2022-30190](../data/cves/2022/CVE-2022-30190.yml) | Follina | Microsoft Windows MSDT | 7.8 | 98.1% | 🔒 | 💥🧪🛡 |
+| 267 | P2 | [CVE-2023-38205](../data/cves/2023/CVE-2023-38205.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.5 | 98.1% |  |  |
+| 268 | P2 | [CVE-2024-29059](../data/cves/2024/CVE-2024-29059.yml) | Microsoft .NET Framework Information Disclosure Vulnerability | Microsoft .NET Framework | 7.5 | 98.1% |  |  |
+| 269 | P1 | [CVE-2023-38203](../data/cves/2023/CVE-2023-38203.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 98.1% | 🔒 |  |
+| 270 | P2 | [CVE-2024-3272](../data/cves/2024/CVE-2024-3272.yml) | D-Link Multiple NAS Devices Use of Hard-Coded Credentials Vulnerability | D-Link Multiple NAS Devices | 9.8 | 98.1% |  |  |
+| 271 | P3 | [CVE-2020-11652](../data/cves/2020/CVE-2020-11652.yml) | SaltStack Salt Path Traversal Vulnerability | SaltStack Salt | 6.5 | 98.1% |  | 💥🧪 |
+| 272 | P1 | [CVE-2026-41940](../data/cves/2026/CVE-2026-41940.yml) | WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability | WebPros cPanel & WHM and WP2 (WordPress Squared) | 9.3 | 98.1% | 🔒 | 💥🛡 |
+| 273 | P1 | [CVE-2015-7450](../data/cves/2015/CVE-2015-7450.yml) | IBM WebSphere Application Server and Server Hypervisor Edition Code Injection. | IBM WebSphere Application Server and Server Hypervisor Edition | 9.8 | 98.1% |  | 💥 |
+| 274 | P2 | [CVE-2021-35395](../data/cves/2021/CVE-2021-35395.yml) | Realtek AP-Router SDK Buffer Overflow Vulnerability | Realtek AP-Router SDK | 9.8 | 98.1% |  |  |
+| 275 | P1 | [CVE-2022-29303](../data/cves/2022/CVE-2022-29303.yml) | SolarView Compact Command Injection Vulnerability | SolarView Compact | 9.8 | 98.0% |  | 💥 |
+| 276 | P2 | [CVE-2024-20767](../data/cves/2024/CVE-2024-20767.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.4 | 98.0% |  | 💥 |
+| 277 | P2 | [CVE-2020-14864](../data/cves/2020/CVE-2020-14864.yml) | Oracle Business Intelligence Enterprise Edition Path Transversal | Oracle Intelligence Enterprise Edition | 7.5 | 98.0% |  | 💥 |
+| 278 | P1 | [CVE-2020-0646](../data/cves/2020/CVE-2020-0646.yml) | Microsoft .NET Framework Remote Code Execution Vulnerability | Microsoft .NET Framework | 9.8 | 98.0% |  | 💥 |
+| 279 | P2 | [CVE-2018-19410](../data/cves/2018/CVE-2018-19410.yml) | Paessler PRTG Network Monitor Local File Inclusion Vulnerability | Paessler PRTG Network Monitor | 9.8 | 97.9% |  |  |
+| 280 | P2 | [CVE-2022-24086](../data/cves/2022/CVE-2022-24086.yml) | Adobe Commerce and Magento Open Source Improper Input Validation Vulnerability | Adobe Commerce and Magento Open Source | 9.8 | 97.9% |  |  |
+| 281 | P1 | [CVE-2018-7602](../data/cves/2018/CVE-2018-7602.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Core | 9.8 | 97.9% | 🔒 | 💥🧪 |
+| 282 | P1 | [CVE-2023-36845](../data/cves/2023/CVE-2023-36845.yml) | Juniper Junos OS EX Series and SRX Series PHP External Variable Modification Vulnerability | Juniper Junos OS | 9.8 | 97.9% |  | 💥 |
+| 283 | P2 | [CVE-2020-11738](../data/cves/2020/CVE-2020-11738.yml) | WordPress Snap Creek Duplicator Plugin File Download Vulnerability | WordPress Snap Creek Duplicator Plugin | 7.5 | 97.9% |  | 💥 |
+| 284 | P1 | [CVE-2016-3088](../data/cves/2016/CVE-2016-3088.yml) | Apache ActiveMQ Improper Input Validation Vulnerability | Apache ActiveMQ | 9.8 | 97.9% |  | 💥🧪 |
+| 285 | P2 | [CVE-2023-25280](../data/cves/2023/CVE-2023-25280.yml) | D-Link DIR-820 Router OS Command Injection Vulnerability | D-Link DIR-820 Router | 9.8 | 97.9% |  |  |
+| 286 | P2 | [CVE-2024-50603](../data/cves/2024/CVE-2024-50603.yml) | Aviatrix Controllers OS Command Injection Vulnerability | Aviatrix Controllers | 9.8 | 97.9% |  |  |
+| 287 | P2 | [CVE-2022-27925](../data/cves/2022/CVE-2022-27925.yml) | Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.2 | 97.8% | 🔒 | 💥🛡 |
+| 288 | P2 | [CVE-2023-29298](../data/cves/2023/CVE-2023-29298.yml) | Adobe ColdFusion Improper Access Control Vulnerability | Adobe ColdFusion | 7.5 | 97.8% |  |  |
+| 289 | P1 | [CVE-2023-27524](../data/cves/2023/CVE-2023-27524.yml) | Apache Superset Insecure Default Initialization of Resource Vulnerability | Apache Superset | 9.8 | 97.8% |  | 💥🧪 |
+| 290 | P2 | [CVE-2021-45382](../data/cves/2021/CVE-2021-45382.yml) | D-Link Multiple Routers Remote Code Execution Vulnerability | D-Link Multiple Routers | 9.8 | 97.8% |  |  |
+| 291 | P1 | [CVE-2023-20887](../data/cves/2023/CVE-2023-20887.yml) | Vmware Aria Operations for Networks Command Injection Vulnerability | VMware Aria Operations for Networks | 9.8 | 97.8% |  | 💥 |
+| 292 | P2 | [CVE-2021-36380](../data/cves/2021/CVE-2021-36380.yml) | Sunhillo SureLine OS Command Injection Vulnerablity | Sunhillo SureLine | 9.8 | 97.8% |  |  |
+| 293 | P2 | [CVE-2025-20281](../data/cves/2025/CVE-2025-20281.yml) | Cisco Identity Services Engine Injection Vulnerability | Cisco Identity Services Engine | 10 | 97.8% |  |  |
+| 294 | P2 | [CVE-2019-17558](../data/cves/2019/CVE-2019-17558.yml) | Apache Solr VelocityResponseWriter Plug-In Remote Code Execution Vulnerability | Apache Solr | 7.5 | 97.7% |  | 💥🧪 |
+| 295 | P2 | [CVE-2026-21643](../data/cves/2026/CVE-2026-21643.yml) | Fortinet FortiClient EMS SQL Injection Vulnerability | Fortinet FortiClient EMS | 9.8 | 97.7% |  |  |
+| 296 | P1 | [CVE-2013-4810](../data/cves/2013/CVE-2013-4810.yml) | HP Multiple Products Remote Code Execution Vulnerability | Hewlett Packard (HP) ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management | 9.8 | 97.7% |  | 💥 |
+| 297 | P1 | [CVE-2022-21587](../data/cves/2022/CVE-2022-21587.yml) | Oracle E-Business Suite Unspecified Vulnerability | Oracle E-Business Suite | 9.8 | 97.7% | 🔒 | 💥🛡 |
+| 298 | P2 | [CVE-2026-34197](../data/cves/2026/CVE-2026-34197.yml) | Apache ActiveMQ Improper Input Validation Vulnerability | Apache ActiveMQ | 8.8 | 97.7% |  | 💥🧪 |
+| 299 | P2 | [CVE-2020-17519](../data/cves/2020/CVE-2020-17519.yml) | Apache Flink Improper Access Control Vulnerability | Apache Flink | 7.5 | 97.6% |  | 💥🧪 |
+| 300 | P2 | [CVE-2025-34028](../data/cves/2025/CVE-2025-34028.yml) | Commvault Command Center Path Traversal Vulnerability | Commvault Command Center | 9.3 | 97.6% |  |  |
+| 301 | P1 | [CVE-2018-1000861](../data/cves/2018/CVE-2018-1000861.yml) | Jenkins Stapler Web Framework Deserialization of Untrusted Data Vulnerability | Jenkins Jenkins Stapler Web Framework | 9.8 | 97.6% |  | 💥🧪 |
+| 302 | P1 | [CVE-2022-42475](../data/cves/2022/CVE-2022-42475.yml) | Fortinet FortiOS Heap-Based Buffer Overflow Vulnerability | Fortinet FortiOS | 9.8 | 97.5% | 🔒 | 🛡 |
+| 303 | P2 | [CVE-2020-14883](../data/cves/2020/CVE-2020-14883.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.2 | 97.5% |  | 💥 |
+| 304 | P2 | [CVE-2020-25078](../data/cves/2020/CVE-2020-25078.yml) | D-Link DCS-2530L and DCS-2670L Devices Unspecified Vulnerability | D-Link DCS-2530L and DCS-2670L Devices | 7.5 | 97.5% |  |  |
+| 305 | P1 | [CVE-2026-35273](../data/cves/2026/CVE-2026-35273.yml) | Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability | Oracle PeopleSoft Enterprise PeopleTools | 9.8 | 97.5% | 🔒 |  |
+| 306 | P2 | [CVE-2019-9082](../data/cves/2019/CVE-2019-9082.yml) | ThinkPHP Remote Code Execution Vulnerability | ThinkPHP ThinkPHP | 8.8 | 97.5% |  | 💥 |
+| 307 | P2 | [CVE-2021-40444](../data/cves/2021/CVE-2021-40444.yml) | Microsoft MSHTML Remote Code Execution Vulnerability | Microsoft MSHTML | 8.8 | 97.5% | 🔒 | 💥🛡 |
+| 308 | P2 | [CVE-2020-1956](../data/cves/2020/CVE-2020-1956.yml) | Apache Kylin OS Command Injection Vulnerability | Apache Kylin | 8.8 | 97.4% |  |  |
+| 309 | P1 | [CVE-2007-3010](../data/cves/2007/CVE-2007-3010.yml) | Alcatel OmniPCX Enterprise Remote Code Execution Vulnerability | Alcatel OmniPCX Enterprise | 9.8 | 97.4% |  | 💥 |
+| 310 | P1 | [CVE-2019-1003030](../data/cves/2019/CVE-2019-1003030.yml) | Jenkins Matrix Project Plugin Remote Code Execution Vulnerability | Jenkins Matrix Project Plugin | 9.9 | 97.3% |  | 💥 |
+| 311 | P2 | [CVE-2015-1641](../data/cves/2015/CVE-2015-1641.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 97.3% |  | 🛡 |
+| 312 | P3 | [CVE-2020-8193](../data/cves/2020/CVE-2020-8193.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Authorization Bypass Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 6.5 | 97.2% |  | 💥🛡 |
+| 313 | P2 | [CVE-2023-24489](../data/cves/2023/CVE-2023-24489.yml) | Citrix Content Collaboration ShareFile Improper Access Control Vulnerability | Citrix Content Collaboration | 9.8 | 97.2% |  |  |
+| 314 | P2 | [CVE-2025-5086](../data/cves/2025/CVE-2025-5086.yml) | Dassault Systèmes DELMIA Apriso Deserialization of Untrusted Data Vulnerability | Dassault Systèmes DELMIA Apriso | 9 | 97.2% |  |  |
+| 315 | P2 | [CVE-2024-20439](../data/cves/2024/CVE-2024-20439.yml) | Cisco Smart Licensing Utility Static Credential Vulnerability | Cisco Smart Licensing Utility | 9.8 | 97.1% |  |  |
+| 316 | P1 | [CVE-2022-22536](../data/cves/2022/CVE-2022-22536.yml) | SAP Multiple Products HTTP Request Smuggling Vulnerability | SAP Multiple Products | 10 | 97.1% |  | 💥 |
+| 317 | P1 | [CVE-2020-17463](../data/cves/2020/CVE-2020-17463.yml) | Fuel CMS SQL Injection Vulnerability | Fuel CMS Fuel CMS | 9.8 | 97.1% |  | 💥 |
+| 318 | P2 | [CVE-2017-17562](../data/cves/2017/CVE-2017-17562.yml) | Embedthis GoAhead Remote Code Execution Vulnerability | Embedthis GoAhead | 8.1 | 97.1% |  | 💥🧪 |
+| 319 | P2 | [CVE-2023-52163](../data/cves/2023/CVE-2023-52163.yml) | Digiever DS-2105 Pro Missing Authorization Vulnerability | Digiever DS-2105 Pro | 8.8 | 97.1% |  |  |
+| 320 | P2 | [CVE-2015-2051](../data/cves/2015/CVE-2015-2051.yml) | D-Link DIR-645 Router Remote Code Execution Vulnerability | D-Link DIR-645 Router | 8.8 | 97.1% |  | 💥 |
+| 321 | P1 | [CVE-2013-0422](../data/cves/2013/CVE-2013-0422.yml) | Oracle JRE Remote Code Execution Vulnerability | Oracle Java Runtime Environment (JRE) | 9.8 | 97.1% | 🔒 | 💥 |
+| 322 | P1 | [CVE-2022-0543](../data/cves/2022/CVE-2022-0543.yml) | Debian-specific Redis Server Lua Sandbox Escape Vulnerability | Redis Debian-specific Redis Servers | 10 | 97.0% |  | 💥🧪 |
+| 323 | P1 | [CVE-2018-0171](../data/cves/2018/CVE-2018-0171.yml) | Cisco IOS and IOS XE Software Smart Install Remote Code Execution Vulnerability | Cisco IOS and IOS XE | 9.8 | 97.0% |  | 💥 |
+| 324 | P1 | [CVE-2014-0780](../data/cves/2014/CVE-2014-0780.yml) | InduSoft Web Studio NTWebServer Directory Traversal Vulnerability | InduSoft Web Studio | 9.8 | 97.0% |  | 💥 |
+| 325 | P2 | [CVE-2022-22947](../data/cves/2022/CVE-2022-22947.yml) | VMware Spring Cloud Gateway Code Injection Vulnerability | VMware Spring Cloud Gateway | 10 | 97.0% |  | 💥🧪 |
+| 326 | P2 | [CVE-2026-20253](../data/cves/2026/CVE-2026-20253.yml) | Splunk Enterprise Missing Authentication for Critical Function Vulnerability | Splunk Enterprise | 9.8 | 96.9% |  | 🛡 |
+| 327 | P2 | [CVE-2024-57727](../data/cves/2024/CVE-2024-57727.yml) | SimpleHelp Path Traversal Vulnerability | SimpleHelp SimpleHelp | 7.5 | 96.9% | 🔒 | 💥 |
+| 328 | P2 | [CVE-2016-3081](../data/cves/2016/CVE-2016-3081.yml) | Apache Struts Command Injection Vulnerability | Apache Struts | 8.1 | 96.9% |  | 💥 |
+| 329 | P2 | [CVE-2022-26138](../data/cves/2022/CVE-2022-26138.yml) | Atlassian Questions For Confluence App Hard-coded Credentials Vulnerability | Atlassian Confluence | 9.8 | 96.9% |  |  |
+| 330 | P2 | [CVE-2010-3962](../data/cves/2010/CVE-2010-3962.yml) | Microsoft Internet Explorer Uninitialized Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.1 | 96.9% |  | 💥 |
+| 331 | P1 | [CVE-2024-40711](../data/cves/2024/CVE-2024-40711.yml) | Veeam Backup and Replication Deserialization Vulnerability | Veeam Backup & Replication | 9.8 | 96.9% | 🔒 |  |
+| 332 | P2 | [CVE-2024-4358](../data/cves/2024/CVE-2024-4358.yml) | Progress Telerik Report Server Authentication Bypass by Spoofing Vulnerability | Progress Telerik Report Server | 9.8 | 96.9% |  | 💥 |
+| 333 | P1 | [CVE-2023-48788](../data/cves/2023/CVE-2023-48788.yml) | Fortinet FortiClient EMS SQL Injection Vulnerability | Fortinet FortiClient EMS | 9.8 | 96.8% | 🔒 | 💥 |
+| 334 | P1 | [CVE-2019-5544](../data/cves/2019/CVE-2019-5544.yml) | VMware ESXi and Horizon DaaS OpenSLP Heap-Based Buffer Overflow Vulnerability | VMware VMware ESXi and Horizon DaaS | 9.8 | 96.8% | 🔒 |  |
+| 335 | P2 | [CVE-2020-25223](../data/cves/2020/CVE-2020-25223.yml) | Sophos SG UTM Remote Code Execution Vulnerability | Sophos SG UTM | 9.8 | 96.8% |  | 💥 |
+| 336 | P2 | [CVE-2021-22502](../data/cves/2021/CVE-2021-22502.yml) | Micro Focus Operation Bridge Report (OBR) Remote Code Execution Vulnerability | Micro Focus Operation Bridge Reporter (OBR) | 9.8 | 96.7% |  | 💥 |
+| 337 | P2 | [CVE-2023-23397](../data/cves/2023/CVE-2023-23397.yml) | Microsoft Office Outlook Privilege Escalation Vulnerability | Microsoft Office | 9.8 | 96.7% |  | 🛡 |
+| 338 | P2 | [CVE-2019-20500](../data/cves/2019/CVE-2019-20500.yml) | D-Link DWL-2600AP Access Point Command Injection Vulnerability | D-Link DWL-2600AP Access Point | 7.8 | 96.7% |  | 💥 |
+| 339 | P1 | [CVE-2019-7192](../data/cves/2019/CVE-2019-7192.yml) | QNAP Photo Station Improper Access Control Vulnerability | QNAP Photo Station | 9.8 | 96.7% | 🔒 | 💥 |
+| 340 | P2 | [CVE-2019-20085](../data/cves/2019/CVE-2019-20085.yml) | TVT NVMS-1000 Directory Traversal Vulnerability | TVT NVMS-1000 | 7.5 | 96.7% |  | 💥 |
+| 341 | P2 | [CVE-2020-8260](../data/cves/2020/CVE-2020-8260.yml) | Ivanti Pulse Connect Secure Code Execution Vulnerability | Ivanti Pulse Connect Secure | 7.2 | 96.7% |  | 💥 |
+| 342 | P2 | [CVE-2018-14847](../data/cves/2018/CVE-2018-14847.yml) | MikroTik Router OS Directory Traversal Vulnerability | MikroTik RouterOS | 9.1 | 96.7% |  | 💥 |
+| 343 | P1 | [CVE-2021-42237](../data/cves/2021/CVE-2021-42237.yml) | Sitecore XP Remote Command Execution Vulnerability | Sitecore XP | 9.8 | 96.7% | 🔒 | 💥🛡 |
+| 344 | P2 | [CVE-2011-3544](../data/cves/2011/CVE-2011-3544.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE JDK and JRE | 9.8 | 96.7% |  | 💥 |
+| 345 | P2 | [CVE-2009-0927](../data/cves/2009/CVE-2009-0927.yml) | Adobe Reader and Adobe Acrobat Stack-Based Buffer Overflow Vulnerability | Adobe Reader and Acrobat | 8.8 | 96.6% |  | 💥 |
+| 346 | P2 | [CVE-2025-68613](../data/cves/2025/CVE-2025-68613.yml) | n8n Improper Control of Dynamically-Managed Code Resources Vulnerability | n8n n8n | 8.8 | 96.5% |  | 💥🧪 |
+| 347 | P1 | [CVE-2018-6530](../data/cves/2018/CVE-2018-6530.yml) | D-Link Multiple Routers OS Command Injection Vulnerability | D-Link Multiple Routers | 9.8 | 96.5% | 🔒 |  |
+| 348 | P1 | [CVE-2026-23760](../data/cves/2026/CVE-2026-23760.yml) | SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability | SmarterTools SmarterMail | 9.3 | 96.4% | 🔒 |  |
+| 349 | P2 | [CVE-2020-2555](../data/cves/2020/CVE-2020-2555.yml) | Oracle Multiple Products Remote Code Execution Vulnerability | Oracle Multiple Products | 9.8 | 96.4% |  | 💥 |
+| 350 | P2 | [CVE-2024-56145](../data/cves/2024/CVE-2024-56145.yml) | Craft CMS Code Injection Vulnerability | Craft CMS Craft CMS | 9.3 | 96.3% |  | 💥🧪 |
+| 351 | P2 | [CVE-2025-11371](../data/cves/2025/CVE-2025-11371.yml) | Gladinet CentreStack and Triofox Files or Directories Accessible to External Parties Vulnerability | Gladinet CentreStack and Triofox | 7.5 | 96.3% |  | 💥 |
+| 352 | P2 | [CVE-2010-0840](../data/cves/2010/CVE-2010-0840.yml) | Oracle JRE Unspecified Vulnerability | Oracle Java Runtime Environment (JRE) | 9.8 | 96.3% |  | 💥 |
+| 353 | P1 | [CVE-2019-7195](../data/cves/2019/CVE-2019-7195.yml) | QNAP Photo Station Path Traversal Vulnerability | QNAP Photo Station | 9.8 | 96.3% | 🔒 | 💥 |
+| 354 | P2 | [CVE-2026-33017](../data/cves/2026/CVE-2026-33017.yml) | Langflow Code Injection Vulnerability | Langflow Langflow | 9.3 | 96.1% |  | 💥🧪 |
+| 355 | P2 | [CVE-2022-43769](../data/cves/2022/CVE-2022-43769.yml) | Hitachi Vantara Pentaho BA Server Special Element Injection Vulnerability | Hitachi Vantara Pentaho Business Analytics (BA) Server | 7.2 | 96.1% |  | 💥 |
+| 356 | P2 | [CVE-2022-24112](../data/cves/2022/CVE-2022-24112.yml) | Apache APISIX Authentication Bypass Vulnerability | Apache APISIX | 9.8 | 96.1% |  | 💥🧪 |
+| 357 | P1 | [CVE-2024-41713](../data/cves/2024/CVE-2024-41713.yml) | Mitel MiCollab Path Traversal Vulnerability | Mitel MiCollab | 9.1 | 96.0% | 🔒 |  |
+| 358 | P2 | [CVE-2018-20250](../data/cves/2018/CVE-2018-20250.yml) | WinRAR Absolute Path Traversal Vulnerability | RARLAB WinRAR | 7.8 | 96.0% | 🔒 | 💥 |
+| 359 | P2 | [CVE-2021-20124](../data/cves/2021/CVE-2021-20124.yml) | Draytek VigorConnect Path Traversal Vulnerability | DrayTek VigorConnect | 7.5 | 95.9% |  |  |
+| 360 | P2 | [CVE-2019-7256](../data/cves/2019/CVE-2019-7256.yml) | Nice Linear eMerge E3-Series OS Command Injection Vulnerability | Nice Linear eMerge E3-Series | 9.8 | 95.9% |  | 💥 |
+| 361 | P2 | [CVE-2020-5847](../data/cves/2020/CVE-2020-5847.yml) | Unraid Remote Code Execution Vulnerability | Unraid Unraid | 9.8 | 95.8% |  | 💥 |
+| 362 | P2 | [CVE-2024-48248](../data/cves/2024/CVE-2024-48248.yml) | NAKIVO Backup and Replication Absolute Path Traversal Vulnerability | NAKIVO Backup and Replication | 8.6 | 95.8% |  |  |
+| 363 | P2 | [CVE-2025-2747](../data/cves/2025/CVE-2025-2747.yml) | Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability | Kentico Xperience CMS | 9.8 | 95.8% |  |  |
+| 364 | P2 | [CVE-2024-47575](../data/cves/2024/CVE-2024-47575.yml) | Fortinet FortiManager Missing Authentication Vulnerability | Fortinet FortiManager | 9.8 | 95.8% |  | 💥 |
+| 365 | P2 | [CVE-2025-12480](../data/cves/2025/CVE-2025-12480.yml) | Gladinet Triofox Improper Access Control Vulnerability | Gladinet Triofox | 9.1 | 95.7% |  |  |
+| 366 | P2 | [CVE-2022-23131](../data/cves/2022/CVE-2022-23131.yml) | Zabbix Frontend Authentication Bypass Vulnerability | Zabbix Frontend | 9.8 | 95.7% |  |  |
+| 367 | P2 | [CVE-2021-41277](../data/cves/2021/CVE-2021-41277.yml) | Metabase GeoJSON API Local File Inclusion Vulnerability | Metabase Metabase | 7.5 | 95.7% |  | 🧪 |
+| 368 | P1 | [CVE-2018-1273](../data/cves/2018/CVE-2018-1273.yml) | VMware Tanzu Spring Data Commons Property Binder Vulnerability | VMware Tanzu Spring Data Commons | 9.8 | 95.7% | 🔒 | 🧪 |
+| 369 | P2 | [CVE-2023-33246](../data/cves/2023/CVE-2023-33246.yml) | Apache RocketMQ Command Execution Vulnerability | Apache RocketMQ | 9.8 | 95.6% |  | 💥🧪 |
+| 370 | P1 | [CVE-2025-26399](../data/cves/2025/CVE-2025-26399.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 95.6% | 🔒 | 🛡 |
+| 371 | P2 | [CVE-2020-1350](../data/cves/2020/CVE-2020-1350.yml) | Microsoft Windows DNS Server Remote Code Execution Vulnerability | Microsoft Windows | 10 | 95.6% |  | 🛡 |
+| 372 | P2 | [CVE-2019-3398](../data/cves/2019/CVE-2019-3398.yml) | Atlassian Confluence Server and Data Center Path Traversal Vulnerability | Atlassian Confluence Server and Data Center | 8.8 | 95.6% |  | 💥🛡 |
+| 373 | P2 | [CVE-2016-3714](../data/cves/2016/CVE-2016-3714.yml) | ImageMagick Improper Input Validation Vulnerability | ImageMagick ImageMagick | 8.4 | 95.5% |  | 💥🧪 |
+| 374 | P2 | [CVE-2017-8291](../data/cves/2017/CVE-2017-8291.yml) | Artifex Ghostscript Type Confusion Vulnerability | Artifex Ghostscript | 7.8 | 95.5% |  | 💥 |
+| 375 | P1 | [CVE-2023-46747](../data/cves/2023/CVE-2023-46747.yml) | F5 BIG-IP Configuration Utility Authentication Bypass Vulnerability | F5 BIG-IP Configuration Utility | 9.8 | 95.5% | 🔒 | 💥🛡 |
+| 376 | P2 | [CVE-2026-85706](../data/cves/2026/CVE-2026-85706.yml) | GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability | GitLab Community Edition and Enterprise Edition | 10 | 95.5% |  | 💥🧪 |
+| 377 | P2 | [CVE-2025-24016](../data/cves/2025/CVE-2025-24016.yml) | Wazuh Server Deserialization of Untrusted Data Vulnerability | Wazuh Wazuh Server | 9.9 | 95.5% |  | 💥 |
+| 378 | P2 | [CVE-2024-1708](../data/cves/2024/CVE-2024-1708.yml) | ConnectWise ScreenConnect Path Traversal Vulnerability | ConnectWise ScreenConnect | 8.4 | 95.4% | 🔒 | 💥🛡 |
+| 379 | P2 | [CVE-2025-61884](../data/cves/2025/CVE-2025-61884.yml) | Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability | Oracle E-Business Suite | 7.5 | 95.4% | 🔒 |  |
+| 380 | P2 | [CVE-2019-12989](../data/cves/2019/CVE-2019-12989.yml) | Citrix SD-WAN and NetScaler SQL Injection Vulnerability | Citrix SD-WAN and NetScaler | 9.8 | 95.4% |  | 💥 |
+| 381 | P2 | [CVE-2023-25717](../data/cves/2023/CVE-2023-25717.yml) | Multiple Ruckus Wireless Products CSRF and RCE Vulnerability | Ruckus Wireless Multiple Products | 9.8 | 95.4% |  | 🛡 |
+| 382 | P2 | [CVE-2015-0313](../data/cves/2015/CVE-2015-0313.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 95.3% |  | 💥 |
+| 383 | P1 | [CVE-2024-53704](../data/cves/2024/CVE-2024-53704.yml) | SonicWall SonicOS SSLVPN Improper Authentication Vulnerability | SonicWall SonicOS | 9.8 | 95.3% | 🔒 |  |
+| 384 | P1 | [CVE-2018-11138](../data/cves/2018/CVE-2018-11138.yml) | Quest KACE System Management Appliance Remote Command Execution Vulnerability | Quest KACE System Management Appliance | 9.8 | 95.3% | 🔒 | 💥 |
+| 385 | P2 | [CVE-2025-54068](../data/cves/2025/CVE-2025-54068.yml) | Laravel Livewire Code Injection Vulnerability | Laravel Livewire | 9.2 | 95.2% |  | 🧪 |
+| 386 | P2 | [CVE-2018-14933](../data/cves/2018/CVE-2018-14933.yml) | NUUO NVRmini Devices OS Command Injection Vulnerability | NUUO NVRmini Devices | 9.8 | 95.2% |  | 💥 |
+| 387 | P2 | [CVE-2019-1652](../data/cves/2019/CVE-2019-1652.yml) | Cisco Small Business Routers Improper Input Validation Vulnerability | Cisco Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers | 7.2 | 95.2% |  | 💥 |
+| 388 | P2 | [CVE-2018-0798](../data/cves/2018/CVE-2018-0798.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 8.8 | 95.1% |  |  |
+| 389 | P2 | [CVE-2020-17530](../data/cves/2020/CVE-2020-17530.yml) | Apache Struts Remote Code Execution Vulnerability | Apache Struts | 9.8 | 95.1% |  | 💥 |
+| 390 | P1 | [CVE-2021-45046](../data/cves/2021/CVE-2021-45046.yml) | Apache Log4j2 Deserialization of Untrusted Data Vulnerability | Apache Log4j2 | 9 | 95.1% | 🔒 | 💥🛡 |
+| 391 | P1 | [CVE-2024-55591](../data/cves/2024/CVE-2024-55591.yml) | Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability | Fortinet FortiOS and FortiProxy | 9.8 | 95.1% | 🔒 |  |
+| 392 | P2 | [CVE-2026-0257](../data/cves/2026/CVE-2026-0257.yml) | Palo Alto Networks PAN-OS Authentication Bypass Vulnerability | Palo Alto Networks PAN-OS | 7.8 | 95.0% | 🔒 |  |
+| 393 | P2 | [CVE-2017-3506](../data/cves/2017/CVE-2017-3506.yml) | Oracle WebLogic Server OS Command Injection Vulnerability | Oracle WebLogic Server | 7.4 | 94.9% |  |  |
+| 394 | P2 | [CVE-2014-6332](../data/cves/2014/CVE-2014-6332.yml) | Microsoft Windows Object Linking & Embedding (OLE) Automation Array Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 94.9% |  | 💥 |
+| 395 | P2 | [CVE-2022-36537](../data/cves/2022/CVE-2022-36537.yml) | ZK Framework AuUploader Unspecified Vulnerability | ZK Framework AuUploader | 7.5 | 94.7% | 🔒 |  |
+| 396 | P2 | [CVE-2024-1212](../data/cves/2024/CVE-2024-1212.yml) | Progress Kemp LoadMaster OS Command Injection Vulnerability | Progress Kemp LoadMaster | 9.8 | 94.6% |  | 💥🛡 |
+| 397 | P1 | [CVE-2026-20131](../data/cves/2026/CVE-2026-20131.yml) | Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability | Cisco Secure Firewall Management Center (FMC) | 10 | 94.5% | 🔒 |  |
+| 398 | P2 | [CVE-2017-18368](../data/cves/2017/CVE-2017-18368.yml) | Zyxel P660HN-T1A Routers Command Injection Vulnerability | Zyxel P660HN-T1A Routers | 9.8 | 94.5% |  | 💥 |
+| 399 | P2 | [CVE-2009-1151](../data/cves/2009/CVE-2009-1151.yml) | phpMyAdmin Remote Code Execution Vulnerability | phpMyAdmin phpMyAdmin | 9.8 | 94.5% |  | 💥 |
+| 400 | P2 | [CVE-2026-42271](../data/cves/2026/CVE-2026-42271.yml) | BerriAI LiteLLM Command Injection Vulnerability | BerriAI LiteLLM | 8.7 | 94.5% |  | 💥 |
+| 401 | P2 | [CVE-2020-14644](../data/cves/2020/CVE-2020-14644.yml) | Oracle WebLogic Server Remote Code Execution Vulnerability | Oracle WebLogic Server | 9.8 | 94.5% |  |  |
+| 402 | P1 | [CVE-2019-7194](../data/cves/2019/CVE-2019-7194.yml) | QNAP Photo Station Path Traversal Vulnerability | QNAP Photo Station | 9.8 | 94.4% | 🔒 | 💥 |
+| 403 | P2 | [CVE-2020-5410](../data/cves/2020/CVE-2020-5410.yml) | VMware Tanzu Spring Cloud Config Directory Traversal Vulnerability | VMware Tanzu Spring Cloud Configuration (Config) Server | 7.5 | 94.3% |  | 💥 |
+| 404 | P2 | [CVE-2023-7028](../data/cves/2023/CVE-2023-7028.yml) | GitLab Community and Enterprise Editions Improper Access Control Vulnerability | GitLab GitLab CE/EE | 9.8 | 94.3% |  | 💥 |
+| 405 | P1 | [CVE-2016-4117](../data/cves/2016/CVE-2016-4117.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 9.8 | 94.3% | 🔒 | 💥 |
+| 406 | P2 | [CVE-2016-0752](../data/cves/2016/CVE-2016-0752.yml) | Ruby on Rails Directory Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 94.2% |  | 💥 |
+| 407 | P2 | [CVE-2020-6287](../data/cves/2020/CVE-2020-6287.yml) | SAP NetWeaver Missing Authentication for Critical Function Vulnerability | SAP NetWeaver | 10 | 94.1% |  | 💥 |
+| 408 | P2 | [CVE-2026-35616](../data/cves/2026/CVE-2026-35616.yml) | Fortinet FortiClient EMS Improper Access Control Vulnerability | Fortinet FortiClient EMS | 9.8 | 94.1% |  |  |
+| 409 | P2 | [CVE-2026-63030](../data/cves/2026/CVE-2026-63030.yml) | WordPress Core Interpretation Conflict Vulnerability | WordPress Core | 9.8 | 94.0% |  | 💥🧪🛡 |
+| 410 | P1 | [CVE-2024-55956](../data/cves/2024/CVE-2024-55956.yml) | Cleo Multiple Products Unauthenticated File Upload Vulnerability | Cleo Multiple Products | 9.8 | 94.0% | 🔒 | 💥 |
+| 411 | P2 | [CVE-2021-35587](../data/cves/2021/CVE-2021-35587.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.8 | 94.0% |  | 💥 |
+| 412 | P1 | [CVE-2024-51378](../data/cves/2024/CVE-2024-51378.yml) | CyberPanel Incorrect Default Permissions Vulnerability | CyberPersons CyberPanel | 9.8 | 94.0% | 🔒 | 💥 |
+| 413 | P2 | [CVE-2025-47812](../data/cves/2025/CVE-2025-47812.yml) | Wing FTP Server Improper Neutralization of Null Byte or NUL Character Vulnerability | Wing FTP Server Wing FTP Server | 10 | 93.9% |  | 💥🧪 |
+| 414 | P2 | [CVE-2013-0625](../data/cves/2013/CVE-2013-0625.yml) | Adobe ColdFusion Authentication Bypass Vulnerability | Adobe ColdFusion | 9.8 | 93.8% |  | 💥 |
+| 415 | P2 | [CVE-2020-1147](../data/cves/2020/CVE-2020-1147.yml) | Microsoft .NET Framework, SharePoint, and Visual Studio Remote Code Execution Vulnerability | Microsoft .NET Framework, SharePoint, Visual Studio | 7.8 | 93.8% |  | 💥 |
+| 416 | P2 | [CVE-2026-39808](../data/cves/2026/CVE-2026-39808.yml) | Fortinet FortiSandbox OS Command Injection Vulnerability | Fortinet FortiSandbox | 9.8 | 93.7% |  |  |
+| 417 | P2 | [CVE-2025-25181](../data/cves/2025/CVE-2025-25181.yml) | Advantive VeraCore SQL Injection Vulnerability | Advantive VeraCore | 7.5 | 93.7% |  |  |
+| 418 | P2 | [CVE-2017-12637](../data/cves/2017/CVE-2017-12637.yml) | SAP NetWeaver Directory Traversal Vulnerability | SAP NetWeaver | 7.5 | 93.6% |  |  |
+| 419 | P2 | [CVE-2019-7609](../data/cves/2019/CVE-2019-7609.yml) | Kibana Arbitrary Code Execution | Elastic Kibana | 10 | 93.6% |  | 💥🧪 |
+| 420 | P1 | [CVE-2012-1723](../data/cves/2012/CVE-2012-1723.yml) | Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability | Oracle Java SE | 9.8 | 93.6% | 🔒 | 💥 |
+| 421 | P2 | [CVE-2020-2883](../data/cves/2020/CVE-2020-2883.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 9.8 | 93.6% |  | 💥 |
+| 422 | P2 | [CVE-2021-26858](../data/cves/2021/CVE-2021-26858.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 93.5% | 🔒 | 🛡 |
+| 423 | P2 | [CVE-2025-4008](../data/cves/2025/CVE-2025-4008.yml) | Smartbedded Meteobridge Command Injection Vulnerability | Smartbedded Meteobridge | 8.7 | 93.5% |  |  |
+| 424 | P2 | [CVE-2024-28987](../data/cves/2024/CVE-2024-28987.yml) | SolarWinds Web Help Desk Hardcoded Credential Vulnerability | SolarWinds Web Help Desk | 9.1 | 93.5% |  | 💥 |
+| 425 | P3 | [CVE-2023-36846](../data/cves/2023/CVE-2023-36846.yml) | Juniper Junos OS SRX Series Missing Authentication for Critical Function Vulnerability | Juniper Junos OS | 5.3 | 93.5% |  |  |
+| 426 | P2 | [CVE-2021-26857](../data/cves/2021/CVE-2021-26857.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange Server | 7.8 | 93.4% | 🔒 | 🛡 |
+| 427 | P2 | [CVE-2021-27561](../data/cves/2021/CVE-2021-27561.yml) | Yealink Device Management Server-Side Request Forgery (SSRF) Vulnerability | Yealink Device Management | 9.8 | 93.3% |  |  |
+| 428 | P2 | [CVE-2021-44077](../data/cves/2021/CVE-2021-44077.yml) | Zoho ManageEngine ServiceDesk Plus Remote Code Execution Vulnerability | Zoho ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus | 9.8 | 93.3% |  | 💥🛡 |
+| 429 | P2 | [CVE-2018-0802](../data/cves/2018/CVE-2018-0802.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 93.3% | 🔒 |  |
+| 430 | P2 | [CVE-2020-5849](../data/cves/2020/CVE-2020-5849.yml) | Unraid Authentication Bypass Vulnerability | Unraid Unraid | 7.5 | 93.2% |  | 💥 |
+| 431 | P2 | [CVE-2026-87902](../data/cves/2026/CVE-2026-87902.yml) | WordPress Core Remote File Inclusion Vulnerability | WordPress Core | 8.1 | 93.2% |  | 💥 |
+| 432 | P2 | [CVE-2026-104935](../data/cves/2026/CVE-2026-104935.yml) | Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability | Ivanti Connect Secure | 8.6 | 93.1% |  |  |
+| 433 | P2 | [CVE-2013-0632](../data/cves/2013/CVE-2013-0632.yml) | Adobe ColdFusion Authentication Bypass Vulnerability | Adobe ColdFusion | 9.8 | 93.1% |  | 💥 |
+| 434 | P1 | [CVE-2019-11580](../data/cves/2019/CVE-2019-11580.yml) | Atlassian Crowd and Crowd Data Center Remote Code Execution Vulnerability | Atlassian Crowd and Crowd Data Center | 9.8 | 93.1% | 🔒 | 💥 |
+| 435 | P2 | [CVE-2024-21413](../data/cves/2024/CVE-2024-21413.yml) | Microsoft Outlook Improper Input Validation Vulnerability | Microsoft Office Outlook | 9.8 | 93.0% |  | 🧪 |
+| 436 | P2 | [CVE-2023-38950](../data/cves/2023/CVE-2023-38950.yml) | ZKTeco BioTime Path Traversal Vulnerability | ZKTeco BioTime | 7.5 | 93.0% |  |  |
+| 437 | P2 | [CVE-2022-33891](../data/cves/2022/CVE-2022-33891.yml) | Apache Spark Command Injection Vulnerability | Apache Spark | 8.8 | 92.9% |  | 💥🛡 |
+| 438 | P1 | [CVE-2024-6670](../data/cves/2024/CVE-2024-6670.yml) | Progress WhatsUp Gold SQL Injection Vulnerability | Progress WhatsUp Gold | 9.8 | 92.9% | 🔒 | 💥 |
+| 439 | P2 | [CVE-2020-7796](../data/cves/2020/CVE-2020-7796.yml) | Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability | Synacor Zimbra Collaboration Suite | 9.8 | 92.8% |  |  |
+| 440 | P2 | [CVE-2018-10561](../data/cves/2018/CVE-2018-10561.yml) | Dasan GPON Routers Authentication Bypass Vulnerability | Dasan Gigabit Passive Optical Network (GPON) Routers | 9.8 | 92.8% |  | 💥 |
+| 441 | P1 | [CVE-2026-63077](../data/cves/2026/CVE-2026-63077.yml) | JetBrains TeamCity Deserialization of Untrusted Data Vulnerability | JetBrains TeamCity | 9.8 | 92.8% | 🔒 | 💥 |
+| 442 | P2 | [CVE-2025-11953](../data/cves/2025/CVE-2025-11953.yml) | React Native Community CLI OS Command Injection Vulnerability | React Native Community CLI | 9.8 | 92.8% |  |  |
+| 443 | P2 | [CVE-2017-3066](../data/cves/2017/CVE-2017-3066.yml) | Adobe ColdFusion Deserialization Vulnerability | Adobe ColdFusion | 9.8 | 92.7% |  | 💥🧪 |
+| 444 | P2 | [CVE-2022-27924](../data/cves/2022/CVE-2022-27924.yml) | Synacor Zimbra Collaboration Suite (ZCS) Command Injection Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.5 | 92.6% | 🔒 |  |
+| 445 | P2 | [CVE-2025-8088](../data/cves/2025/CVE-2025-8088.yml) | RARLAB WinRAR Path Traversal Vulnerability | RARLAB WinRAR | 8.4 | 92.6% | 🔒 | 🛡 |
+| 446 | P2 | [CVE-2024-28986](../data/cves/2024/CVE-2024-28986.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 92.5% |  |  |
+| 447 | P2 | [CVE-2022-24706](../data/cves/2022/CVE-2022-24706.yml) | Apache CouchDB Insecure Default Initialization of Resource Vulnerability | Apache CouchDB | 9.8 | 92.4% |  | 💥🧪 |
+| 448 | P2 | [CVE-2019-19006](../data/cves/2019/CVE-2019-19006.yml) | Sangoma FreePBX Improper Authentication Vulnerability | Sangoma FreePBX | 9.8 | 92.4% |  |  |
+| 449 | P2 | [CVE-2024-9474](../data/cves/2024/CVE-2024-9474.yml) | Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability | Palo Alto Networks PAN-OS | 6.9 | 92.3% | 🔒 | 💥 |
+| 450 | P2 | [CVE-2025-34291](../data/cves/2025/CVE-2025-34291.yml) | Langflow Origin Validation Error Vulnerability | Langflow Langflow | 9.4 | 92.2% |  |  |
+| 451 | P2 | [CVE-2017-9822](../data/cves/2017/CVE-2017-9822.yml) | DotNetNuke (DNN) Remote Code Execution Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 8.8 | 92.2% | 🔒 | 💥 |
+| 452 | P1 | [CVE-2026-1731](../data/cves/2026/CVE-2026-1731.yml) | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) | 9.9 | 92.2% | 🔒 | 💥 |
+| 453 | P2 | [CVE-2017-5689](../data/cves/2017/CVE-2017-5689.yml) | Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability Privilege Escalation Vulnerability | Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability | 9.8 | 92.2% |  | 💥 |
+| 454 | P2 | [CVE-2025-57819](../data/cves/2025/CVE-2025-57819.yml) | Sangoma FreePBX Authentication Bypass Vulnerability | Sangoma FreePBX | 10 | 92.1% |  | 💥🧪 |
+| 455 | P2 | [CVE-2019-6340](../data/cves/2019/CVE-2019-6340.yml) | Drupal Core Remote Code Execution Vulnerability | Drupal Core | 8.1 | 92.0% |  | 💥🧪 |
+| 456 | P2 | [CVE-2025-30406](../data/cves/2025/CVE-2025-30406.yml) | Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability | Gladinet CentreStack | 9.8 | 92.0% |  | 💥🛡 |
+| 457 | P2 | [CVE-2025-64446](../data/cves/2025/CVE-2025-64446.yml) | Fortinet FortiWeb Path Traversal Vulnerability | Fortinet FortiWeb | 9.8 | 92.0% |  | 💥 |
+| 458 | P2 | [CVE-2022-0847](../data/cves/2022/CVE-2022-0847.yml) | Dirty Pipe | Linux Linux kernel | 7.8 | 92.0% |  | 💥🧪 |
+| 459 | P2 | [CVE-2026-20127](../data/cves/2026/CVE-2026-20127.yml) | Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability | Cisco Catalyst SD-WAN Controller and Manager | 10 | 91.9% |  | 💥 |
+| 460 | P2 | [CVE-2024-11680](../data/cves/2024/CVE-2024-11680.yml) | ProjectSend Improper Authentication Vulnerability | ProjectSend ProjectSend | 9.8 | 91.9% |  | 💥 |
+| 461 | P2 | [CVE-2010-0249](../data/cves/2010/CVE-2010-0249.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 91.9% |  | 💥 |
+| 462 | P2 | [CVE-2024-5910](../data/cves/2024/CVE-2024-5910.yml) | Palo Alto Networks Expedition Missing Authentication Vulnerability | Palo Alto Networks Expedition | 9.3 | 91.8% |  | 💥 |
+| 463 | P2 | [CVE-2018-14667](../data/cves/2018/CVE-2018-14667.yml) | Red Hat JBoss RichFaces Framework Expression Language Injection Vulnerability | Red Hat JBoss RichFaces Framework | 9.8 | 91.7% |  |  |
+| 464 | P2 | [CVE-2023-20273](../data/cves/2023/CVE-2023-20273.yml) | Cisco IOS XE Web UI Command Injection Vulnerability | Cisco Cisco IOS XE Web UI | 7.2 | 91.7% |  | 💥 |
+| 465 | P2 | [CVE-2017-1000486](../data/cves/2017/CVE-2017-1000486.yml) | Primetek Primefaces Remote Code Execution Vulnerability | Primetek Primefaces Application | 9.8 | 91.6% |  | 💥 |
+| 466 | P2 | [CVE-2022-26258](../data/cves/2022/CVE-2022-26258.yml) | D-Link DIR-820L Remote Code Execution Vulnerability | D-Link DIR-820L | 9.8 | 91.6% |  |  |
+| 467 | P2 | [CVE-2026-93616](../data/cves/2026/CVE-2026-93616.yml) | Check Point Multiple Products Path Traversal Vulnerability | Check Point Multiple Products | 9.8 | 91.6% |  |  |
+| 468 | P2 | [CVE-2020-8243](../data/cves/2020/CVE-2020-8243.yml) | Ivanti Pulse Connect Secure Code Execution Vulnerability | Ivanti Pulse Connect Secure | 7.2 | 91.6% |  |  |
+| 469 | P2 | [CVE-2020-8657](../data/cves/2020/CVE-2020-8657.yml) | EyesOfNetwork Use of Hard-Coded Credentials Vulnerability | EyesOfNetwork EyesOfNetwork | 9.8 | 91.5% |  | 💥 |
+| 470 | P2 | [CVE-2020-2551](../data/cves/2020/CVE-2020-2551.yml) | Oracle Fusion Middleware Unspecified Vulnerability | Oracle Fusion Middleware | 9.8 | 91.5% |  |  |
+| 471 | P1 | [CVE-2026-15409](../data/cves/2026/CVE-2026-15409.yml) | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | SonicWall SMA1000 Appliances | 10 | 91.5% | 🔒 | 💥 |
+| 472 | P2 | [CVE-2021-42321](../data/cves/2021/CVE-2021-42321.yml) | Microsoft Exchange Server Remote Code Execution Vulnerability | Microsoft Exchange | 8.8 | 91.4% | 🔒 | 💥🛡 |
+| 473 | P2 | [CVE-2012-5076](../data/cves/2012/CVE-2012-5076.yml) | Oracle Java SE Sandbox Bypass Vulnerability | Oracle Java SE | 9.8 | 91.3% |  | 💥 |
+| 474 | P1 | [CVE-2022-41352](../data/cves/2022/CVE-2022-41352.yml) | Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 91.2% | 🔒 | 💥 |
+| 475 | P2 | [CVE-2021-32648](../data/cves/2021/CVE-2021-32648.yml) | October CMS Improper Authentication | October CMS October CMS | 9.1 | 91.2% |  |  |
+| 476 | P2 | [CVE-2024-20353](../data/cves/2024/CVE-2024-20353.yml) | Cisco ASA and FTD Denial of Service Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 8.6 | 91.2% |  |  |
+| 477 | P2 | [CVE-2026-48939](../data/cves/2026/CVE-2026-48939.yml) | iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability | iCagenda iCagenda | 10 | 91.2% |  |  |
+| 478 | P2 | [CVE-2012-0754](../data/cves/2012/CVE-2012-0754.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 8.1 | 91.2% |  | 💥 |
+| 479 | P2 | [CVE-2026-20182](../data/cves/2026/CVE-2026-20182.yml) | Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability | Cisco Catalyst SD-WAN | 10 | 91.1% |  | 💥 |
+| 480 | P2 | [CVE-2019-2616](../data/cves/2019/CVE-2019-2616.yml) | Oracle BI Publisher Unauthorized Access Vulnerability | Oracle BI Publisher (Formerly XML Publisher) | 7.2 | 91.1% |  | 💥 |
+| 481 | P2 | [CVE-2024-13160](../data/cves/2024/CVE-2024-13160.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 91.0% |  |  |
+| 482 | P2 | [CVE-2019-5418](../data/cves/2019/CVE-2019-5418.yml) | Rails Ruby on Rails Path Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 90.8% |  | 💥🧪 |
+| 483 | P2 | [CVE-2017-0143](../data/cves/2017/CVE-2017-0143.yml) | Microsoft Windows Server Message Block (SMBv1) Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 90.7% | 🔒 | 💥 |
+| 484 | P2 | [CVE-2015-3035](../data/cves/2015/CVE-2015-3035.yml) | TP-Link Multiple Archer Devices Directory Traversal Vulnerability | TP-Link Multiple Archer Devices | 7.5 | 90.6% |  | 💥 |
+| 485 | P2 | [CVE-2019-17621](../data/cves/2019/CVE-2019-17621.yml) | D-Link DIR-859 Router Command Execution Vulnerability | D-Link DIR-859 Router | 9.8 | 90.6% |  | 💥 |
+| 486 | P2 | [CVE-2016-4437](../data/cves/2016/CVE-2016-4437.yml) | Apache Shiro Code Execution Vulnerability | Apache Shiro | 9.8 | 90.6% |  | 💥🧪 |
+| 487 | P2 | [CVE-2026-71362](../data/cves/2026/CVE-2026-71362.yml) | Adobe Commerce and Magento Incorrect Authorization Vulnerability | Adobe Commerce and Magento | 9.1 | 90.5% |  |  |
+| 488 | P2 | [CVE-2021-21315](../data/cves/2021/CVE-2021-21315.yml) | System Information Library for Node.JS Command Injection | Npm package System Information Library for Node.JS | 7.8 | 90.5% |  |  |
+| 489 | P2 | [CVE-2023-36025](../data/cves/2023/CVE-2023-36025.yml) | Microsoft Windows SmartScreen Security Feature Bypass Vulnerability | Microsoft Windows | 8.8 | 90.4% |  |  |
+| 490 | P2 | [CVE-2021-40870](../data/cves/2021/CVE-2021-40870.yml) | Aviatrix Controller Unrestricted Upload of File | Aviatrix Aviatrix Controller | 9.8 | 90.4% |  |  |
+| 491 | P2 | [CVE-2021-4034](../data/cves/2021/CVE-2021-4034.yml) | PwnKit | polkit pkexec | 7.8 | 90.4% | 🔒 | 💥🧪🛡 |
+| 492 | P2 | [CVE-2021-20123](../data/cves/2021/CVE-2021-20123.yml) | Draytek VigorConnect Path Traversal Vulnerability | DrayTek VigorConnect | 7.5 | 90.3% |  |  |
+| 493 | P2 | [CVE-2018-4878](../data/cves/2018/CVE-2018-4878.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 7.8 | 90.3% | 🔒 | 💥 |
+| 494 | P2 | [CVE-2023-40044](../data/cves/2023/CVE-2023-40044.yml) | Progress WS_FTP Server Deserialization of Untrusted Data Vulnerability | Progress WS_FTP Server | 8.8 | 90.3% | 🔒 | 💥 |
+| 495 | P2 | [CVE-2025-37164](../data/cves/2025/CVE-2025-37164.yml) | Hewlett Packard Enterprise (HPE) OneView Code Injection Vulnerability | Hewlett Packard Enterprise (HPE) OneView | 9.8 | 90.2% |  | 💥 |
+| 496 | P2 | [CVE-2013-0431](../data/cves/2013/CVE-2013-0431.yml) | Oracle JRE Sandbox Bypass Vulnerability | Oracle Java Runtime Environment (JRE) | 3.7 | 90.1% | 🔒 | 💥 |
+| 497 | P2 | [CVE-2009-3960](../data/cves/2009/CVE-2009-3960.yml) | Adobe BlazeDS Information Disclosure Vulnerability | Adobe BlazeDS | 6.5 | 90.1% | 🔒 | 💥 |
+| 498 | P2 | [CVE-2020-29583](../data/cves/2020/CVE-2020-29583.yml) | Zyxel Multiple Products Use of Hard-Coded Credentials Vulnerability | Zyxel Multiple Products | 9.8 | 90.0% |  |  |
+| 499 | P2 | [CVE-2017-8464](../data/cves/2017/CVE-2017-8464.yml) | Microsoft Windows Shell (.lnk) Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 90.0% |  | 💥 |
+| 500 | P2 | [CVE-2017-8570](../data/cves/2017/CVE-2017-8570.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 89.9% |  | 💥 |
+| 501 | P2 | [CVE-2017-0146](../data/cves/2017/CVE-2017-0146.yml) | Microsoft Windows SMB Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 89.9% | 🔒 | 💥 |
+| 502 | P2 | [CVE-2017-0145](../data/cves/2017/CVE-2017-0145.yml) | Microsoft SMBv1 Remote Code Execution Vulnerability | Microsoft SMBv1 | 8.8 | 89.8% | 🔒 | 💥 |
+| 503 | P2 | [CVE-2024-13161](../data/cves/2024/CVE-2024-13161.yml) | Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 89.8% |  |  |
+| 504 | P2 | [CVE-2022-43939](../data/cves/2022/CVE-2022-43939.yml) | Hitachi Vantara Pentaho BA Server Authorization Bypass Vulnerability | Hitachi Vantara Pentaho Business Analytics (BA) Server | 9.8 | 89.8% |  | 💥 |
+| 505 | P2 | [CVE-2025-61757](../data/cves/2025/CVE-2025-61757.yml) | Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability | Oracle Fusion Middleware | 9.8 | 89.8% |  |  |
+| 506 | P2 | [CVE-2026-123158](../data/cves/2026/CVE-2026-123158.yml) | OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability | OpenBSD OpenSSH | 8.1 | 89.6% |  | 💥 |
+| 507 | P2 | [CVE-2010-2568](../data/cves/2010/CVE-2010-2568.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 89.6% |  | 💥 |
+| 508 | P2 | [CVE-2018-15982](../data/cves/2018/CVE-2018-15982.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 7.8 | 89.6% | 🔒 | 💥 |
+| 509 | P2 | [CVE-2025-9242](../data/cves/2025/CVE-2025-9242.yml) | WatchGuard Firebox Out-of-Bounds Write Vulnerability | WatchGuard Firebox | 9.3 | 89.4% |  |  |
+| 510 | P2 | [CVE-2026-9082](../data/cves/2026/CVE-2026-9082.yml) | Drupal Core SQL Injection Vulnerability | Drupal Core | 9.8 | 89.4% |  | 💥 |
+| 511 | P2 | [CVE-2010-3333](../data/cves/2010/CVE-2010-3333.yml) | Microsoft Office Stack-based Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 89.4% |  | 💥 |
+| 512 | P2 | [CVE-2024-7399](../data/cves/2024/CVE-2024-7399.yml) | Samsung MagicINFO 9 Server Path Traversal Vulnerability | Samsung MagicINFO 9 Server | 9.8 | 89.4% |  | 💥 |
+| 513 | P2 | [CVE-2025-54236](../data/cves/2025/CVE-2025-54236.yml) | Adobe Commerce and Magento Improper Input Validation Vulnerability | Adobe Commerce and Magento | 9.1 | 89.4% |  | 💥 |
+| 514 | P2 | [CVE-2017-5521](../data/cves/2017/CVE-2017-5521.yml) | NETGEAR Multiple Devices Exposure of Sensitive Information Vulnerability | NETGEAR Multiple Devices | 8.1 | 89.4% |  | 💥 |
+| 515 | P2 | [CVE-2025-54309](../data/cves/2025/CVE-2025-54309.yml) | CrushFTP Unprotected Alternate Channel Vulnerability | CrushFTP CrushFTP | 9.8 | 89.2% |  | 🧪🛡 |
+| 516 | P2 | [CVE-2018-14839](../data/cves/2018/CVE-2018-14839.yml) | LG N1A1 NAS Remote Command Execution Vulnerability | LG N1A1 NAS | 9.8 | 89.2% |  |  |
+| 517 | P1 | [CVE-2022-37042](../data/cves/2022/CVE-2022-37042.yml) | Synacor Zimbra Collaboration Suite (ZCS) Authentication Bypass Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9.8 | 89.2% | 🔒 | 💥 |
+| 518 | P2 | [CVE-2016-3427](../data/cves/2016/CVE-2016-3427.yml) | Oracle Java SE and JRockit Unspecified Vulnerability | Oracle Java SE and JRockit | 9.8 | 89.2% |  |  |
+| 519 | P3 | [CVE-2023-41763](../data/cves/2023/CVE-2023-41763.yml) | Microsoft Skype for Business Privilege Escalation Vulnerability | Microsoft Skype for Business | 5.3 | 89.2% |  |  |
+| 520 | P2 | [CVE-2024-58136](../data/cves/2024/CVE-2024-58136.yml) | Yiiframework Yii Improper Protection of Alternate Path Vulnerability | Yiiframework Yii | 9.8 | 89.1% |  | 🧪 |
+| 521 | P1 | [CVE-2017-12149](../data/cves/2017/CVE-2017-12149.yml) | Red Hat JBoss Application Server Remote Code Execution Vulnerability | Red Hat JBoss Application Server | 9.8 | 89.1% | 🔒 | 💥🧪 |
+| 522 | P2 | [CVE-2010-1871](../data/cves/2010/CVE-2010-1871.yml) | Red Hat Linux JBoss Seam 2 Remote Code Execution Vulnerability | Red Hat JBoss Seam 2 | 8.8 | 89.0% |  | 💥 |
+| 523 | P3 | [CVE-2023-36844](../data/cves/2023/CVE-2023-36844.yml) | Juniper Junos OS EX Series PHP External Variable Modification Vulnerability | Juniper Junos OS | 5.3 | 89.0% |  |  |
+| 524 | P1 | [CVE-2021-20021](../data/cves/2021/CVE-2021-20021.yml) | SonicWall Email Security Improper Privilege Management Vulnerability | SonicWall SonicWall Email Security | 9.8 | 88.8% | 🔒 |  |
+| 525 | P2 | [CVE-2021-3199](../data/cves/2021/CVE-2021-3199.yml) | ONLYOFFICE Docs Server Path Traversal Vulnerability | ONLYOFFICE Docs | 9.8 | 88.7% |  |  |
+| 526 | P2 | [CVE-2017-8759](../data/cves/2017/CVE-2017-8759.yml) | Microsoft .NET Framework Remote Code Execution Vulnerability | Microsoft .NET Framework | 7.8 | 88.7% |  | 💥🛡 |
+| 527 | P2 | [CVE-2026-86060](../data/cves/2026/CVE-2026-86060.yml) | MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability | MikroTik RouterOS | 9.2 | 88.7% |  | 💥 |
+| 528 | P2 | [CVE-2026-20079](../data/cves/2026/CVE-2026-20079.yml) | Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability | Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management | 10 | 88.7% |  | 💥 |
+| 529 | P2 | [CVE-2026-20230](../data/cves/2026/CVE-2026-20230.yml) | Cisco Unified Communications Manager Server-Side Request Forgery (SSRF) Vulnerability | Cisco Unified Communications Manager | 8.6 | 88.5% |  |  |
+| 530 | P2 | [CVE-2020-10148](../data/cves/2020/CVE-2020-10148.yml) | SolarWinds Orion Authentication Bypass Vulnerability | SolarWinds Orion | 9.8 | 88.5% |  | 🛡 |
+| 531 | P2 | [CVE-2020-3952](../data/cves/2020/CVE-2020-3952.yml) | VMware vCenter Server Information Disclosure Vulnerability | VMware vCenter Server | 9.8 | 88.5% |  | 💥 |
+| 532 | P2 | [CVE-2011-2462](../data/cves/2011/CVE-2011-2462.yml) | Adobe Reader and Acrobat Universal 3D Memory Corruption Vulnerability | Adobe Reader and Acrobat | 9.8 | 88.5% |  | 💥 |
+| 533 | P1 | [CVE-2026-59310](../data/cves/2026/CVE-2026-59310.yml) | Broadcom VMware vCenter Path Traversal Vulnerability | Broadcom VMware vCenter | 9.8 | 88.5% | 🔒 |  |
+| 534 | P2 | [CVE-2023-2868](../data/cves/2023/CVE-2023-2868.yml) | Barracuda Networks ESG Appliance Improper Input Validation Vulnerability | Barracuda Networks Email Security Gateway (ESG) Appliance | 9.8 | 88.4% |  | 💥 |
+| 535 | P2 | [CVE-2026-48908](../data/cves/2026/CVE-2026-48908.yml) | JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability | JoomShaper SP Page Builder | 10 | 88.4% |  |  |
+| 536 | P2 | [CVE-2020-8644](../data/cves/2020/CVE-2020-8644.yml) | PlaySMS Server-Side Template Injection Vulnerability | PlaySMS PlaySMS | 9.8 | 88.3% |  | 💥 |
+| 537 | P2 | [CVE-2020-0601](../data/cves/2020/CVE-2020-0601.yml) | Microsoft Windows CryptoAPI Spoofing Vulnerability | Microsoft Windows | 8.1 | 88.2% |  | 💥🛡 |
+| 538 | P1 | [CVE-2026-24423](../data/cves/2026/CVE-2026-24423.yml) | SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability | SmarterTools SmarterMail | 9.3 | 88.2% | 🔒 |  |
+| 539 | P2 | [CVE-2010-0188](../data/cves/2010/CVE-2010-0188.yml) | Adobe Reader and Acrobat Arbitrary Code Execution Vulnerability | Adobe Reader and Acrobat | 7.8 | 88.1% | 🔒 | 💥 |
+| 540 | P1 | [CVE-2022-27593](../data/cves/2022/CVE-2022-27593.yml) | QNAP Photo Station Externally Controlled Reference Vulnerability | QNAP Photo Station | 9.1 | 88.1% | 🔒 |  |
+| 541 | P3 | [CVE-2021-21973](../data/cves/2021/CVE-2021-21973.yml) | VMware vCenter Server and Cloud Foundation Server Side Request Forgery (SSRF) Vulnerability | VMware vCenter Server and Cloud Foundation | 5.3 | 88.1% |  |  |
+| 542 | P2 | [CVE-2026-34910](../data/cves/2026/CVE-2026-34910.yml) | Ubiquiti UniFi OS Improper Input Validation Vulnerability | Ubiquiti UniFi OS | 10 | 88.1% |  |  |
+| 543 | P2 | [CVE-2025-64328](../data/cves/2025/CVE-2025-64328.yml) | Sangoma FreePBX OS Command Injection Vulnerability | Sangoma FreePBX | 8.6 | 88.0% |  | 💥 |
+| 544 | P2 | [CVE-2007-5659](../data/cves/2007/CVE-2007-5659.yml) | Adobe Acrobat and Reader Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 7.8 | 88.0% |  | 💥 |
+| 545 | P2 | [CVE-2025-29635](../data/cves/2025/CVE-2025-29635.yml) | D-Link DIR-823X Command Injection Vulnerability | D-Link DIR-823X | 7.2 | 87.9% |  |  |
+| 546 | P2 | [CVE-2024-8190](../data/cves/2024/CVE-2024-8190.yml) | Ivanti Cloud Services Appliance OS Command Injection Vulnerability | Ivanti Cloud Services Appliance | 7.2 | 87.9% |  |  |
+| 547 | P3 | [CVE-2026-60137](../data/cves/2026/CVE-2026-60137.yml) | WordPress Core SQL Injection Vulnerability | WordPress Core | 5.9 | 87.8% |  | 💥🛡 |
+| 548 | P2 | [CVE-2026-21589](../data/cves/2026/CVE-2026-21589.yml) | Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability | Atlassian Multiple Products | 9.3 | 87.8% |  | 💥 |
+| 549 | P2 | [CVE-2016-3976](../data/cves/2016/CVE-2016-3976.yml) | SAP NetWeaver Directory Traversal Vulnerability | SAP NetWeaver | 7.5 | 87.7% |  | 💥 |
+| 550 | P2 | [CVE-2013-3893](../data/cves/2013/CVE-2013-3893.yml) | Microsoft Internet Explorer Resource Management Errors Vulnerability | Microsoft Internet Explorer | 8.8 | 87.6% |  | 💥 |
+| 551 | P2 | [CVE-2026-82329](../data/cves/2026/CVE-2026-82329.yml) | JFrog Artifactory Improper Authentication Vulnerability | JFrog Artifactory | 9.8 | 87.5% |  |  |
+| 552 | P2 | [CVE-2012-0151](../data/cves/2012/CVE-2012-0151.yml) | Microsoft Windows Authenticode Signature Verification Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 87.5% |  |  |
+| 553 | P2 | [CVE-2020-17496](../data/cves/2020/CVE-2020-17496.yml) | vBulletin PHP Module Remote Code Execution Vulnerability | vBulletin vBulletin | 9.8 | 87.5% |  | 💥 |
+| 554 | P2 | [CVE-2014-6324](../data/cves/2014/CVE-2014-6324.yml) | Microsoft Kerberos Key Distribution Center (KDC) Privilege Escalation Vulnerability | Microsoft Kerberos Key Distribution Center (KDC) | 8.8 | 87.4% |  | 💥 |
+| 555 | P2 | [CVE-2026-105134](../data/cves/2026/CVE-2026-105134.yml) | Ahsay AhsayCBS Command Injection Vulnerability | Ahsay AhsayCBS | 10 | 87.4% |  |  |
+| 556 | P2 | [CVE-2026-42208](../data/cves/2026/CVE-2026-42208.yml) | BerriAI LiteLLM SQL Injection Vulnerability | BerriAI LiteLLM | 9.3 | 87.4% |  | 💥 |
+| 557 | P2 | [CVE-2022-26143](../data/cves/2022/CVE-2022-26143.yml) | MiCollab, MiVoice Business Express Access Control Vulnerability | Mitel MiCollab, MiVoice Business Express | 9.8 | 87.3% |  |  |
+| 558 | P2 | [CVE-2026-1603](../data/cves/2026/CVE-2026-1603.yml) | Ivanti Endpoint Manager (EPM) Authentication Bypass Vulnerability | Ivanti Endpoint Manager (EPM) | 7.5 | 87.3% |  |  |
+| 559 | P2 | [CVE-2016-9079](../data/cves/2016/CVE-2016-9079.yml) | Mozilla Firefox, Firefox ESR, and Thunderbird Use-After-Free Vulnerability | Mozilla Firefox, Firefox ESR, and Thunderbird | 7.5 | 87.3% |  | 💥 |
+| 560 | P2 | [CVE-2015-5122](../data/cves/2015/CVE-2015-5122.yml) | Adobe Flash Player Use-After-Free Vulnerability | Adobe Flash Player | 9.8 | 87.0% |  | 💥 |
+| 561 | P2 | [CVE-2025-4428](../data/cves/2025/CVE-2025-4428.yml) | Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 8.8 | 87.0% |  | 💥🛡 |
+| 562 | P2 | [CVE-2026-3055](../data/cves/2026/CVE-2026-3055.yml) | Citrix NetScaler Out-of-Bounds Read Vulnerability | Citrix NetScaler | 9.3 | 87.0% |  | 💥 |
+| 563 | P2 | [CVE-2018-9276](../data/cves/2018/CVE-2018-9276.yml) | Paessler PRTG Network Monitor OS Command Injection Vulnerability | Paessler PRTG Network Monitor | 7.2 | 87.0% |  | 💥 |
+| 564 | P1 | [CVE-2021-22893](../data/cves/2021/CVE-2021-22893.yml) | Ivanti Pulse Connect Secure Use-After-Free Vulnerability | Ivanti Pulse Connect Secure | 10 | 87.0% | 🔒 | 🛡 |
+| 565 | P2 | [CVE-2013-0640](../data/cves/2013/CVE-2013-0640.yml) | Adobe Reader and Acrobat Memory Corruption Vulnerability | Adobe Reader and Acrobat | 7.8 | 86.9% |  | 💥 |
+| 566 | P2 | [CVE-2021-31755](../data/cves/2021/CVE-2021-31755.yml) | Tenda AC11 Router Stack Buffer Overflow Vulnerability | Tenda AC11 Router | 9.8 | 86.9% |  |  |
+| 567 | P1 | [CVE-2017-18362](../data/cves/2017/CVE-2017-18362.yml) | Kaseya VSA SQL Injection Vulnerability | Kaseya Virtual System/Server Administrator (VSA) | 9.8 | 86.8% | 🔒 |  |
+| 568 | P2 | [CVE-2014-3120](../data/cves/2014/CVE-2014-3120.yml) | Elasticsearch Remote Code Execution Vulnerability | Elastic Elasticsearch | 8.1 | 86.8% |  | 💥🧪 |
+| 569 | P2 | [CVE-2014-4113](../data/cves/2014/CVE-2014-4113.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 86.6% |  | 💥 |
+| 570 | P1 | [CVE-2019-16057](../data/cves/2019/CVE-2019-16057.yml) | D-Link DNS-320 Remote Code Execution Vulnerability | D-Link DNS-320 Storage Device | 9.8 | 86.6% | 🔒 |  |
+| 571 | P1 | [CVE-2025-52691](../data/cves/2025/CVE-2025-52691.yml) | SmarterTools SmarterMail Unrestricted Upload of File with Dangerous Type Vulnerability | SmarterTools SmarterMail | 10 | 86.6% | 🔒 | 💥 |
+| 572 | P2 | [CVE-2019-4716](../data/cves/2019/CVE-2019-4716.yml) | IBM Planning Analytics Remote Code Execution Vulnerability | IBM Planning Analytics | 9.8 | 86.6% |  | 💥 |
+| 573 | P2 | [CVE-2026-24858](../data/cves/2026/CVE-2026-24858.yml) | Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability | Fortinet Multiple Products | 9.8 | 86.6% |  | 🛡 |
+| 574 | P2 | [CVE-2015-2426](../data/cves/2015/CVE-2015-2426.yml) | Microsoft Windows Adobe Type Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 86.6% |  | 💥 |
+| 575 | P2 | [CVE-2009-3459](../data/cves/2009/CVE-2009-3459.yml) | Adobe Acrobat and Reader Heap-Based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 8.8 | 86.5% |  | 💥 |
+| 576 | P2 | [CVE-2018-5430](../data/cves/2018/CVE-2018-5430.yml) | TIBCO JasperReports Server Information Disclosure Vulnerability | TIBCO JasperReports | 8.8 | 86.5% |  | 💥 |
+| 577 | P2 | [CVE-2016-8735](../data/cves/2016/CVE-2016-8735.yml) | Apache Tomcat Remote Code Execution Vulnerability | Apache Tomcat | 9.8 | 86.5% |  |  |
+| 578 | P3 | [CVE-2016-2388](../data/cves/2016/CVE-2016-2388.yml) | SAP NetWeaver Information Disclosure Vulnerability | SAP NetWeaver | 5.3 | 86.3% |  | 💥 |
+| 579 | P2 | [CVE-2021-21017](../data/cves/2021/CVE-2021-21017.yml) | Adobe Acrobat and Reader Heap-based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 8.8 | 86.3% |  |  |
+| 580 | P2 | [CVE-2021-40655](../data/cves/2021/CVE-2021-40655.yml) | D-Link DIR-605 Router Information Disclosure Vulnerability | D-Link DIR-605 Router | 7.5 | 86.1% |  |  |
+| 581 | P2 | [CVE-2016-0189](../data/cves/2016/CVE-2016-0189.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 86.0% | 🔒 | 💥 |
+| 582 | P1 | [CVE-2024-51567](../data/cves/2024/CVE-2024-51567.yml) | CyberPanel Incorrect Default Permissions Vulnerability | CyberPersons CyberPanel | 9.8 | 86.0% | 🔒 | 💥 |
+| 583 | P3 | [CVE-2016-3715](../data/cves/2016/CVE-2016-3715.yml) | ImageMagick Arbitrary File Deletion Vulnerability | ImageMagick ImageMagick | 5.5 | 86.0% |  | 💥 |
+| 584 | P2 | [CVE-2015-2545](../data/cves/2015/CVE-2015-2545.yml) | Microsoft Office Malformed EPS File Vulnerability | Microsoft Office | 7.8 | 85.9% |  |  |
+| 585 | P1 | [CVE-2021-30116](../data/cves/2021/CVE-2021-30116.yml) | Kaseya Virtual System/Server Administrator (VSA) Information Disclosure Vulnerability | Kaseya Virtual System/Server Administrator (VSA) | 9.8 | 85.7% | 🔒 |  |
+| 586 | P2 | [CVE-2025-20362](../data/cves/2025/CVE-2025-20362.yml) | Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability | Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense | 8.6 | 85.7% |  | 🛡 |
+| 587 | P1 | [CVE-2022-26352](../data/cves/2022/CVE-2022-26352.yml) | dotCMS Unrestricted Upload of File Vulnerability | dotCMS dotCMS | 9.8 | 85.7% | 🔒 | 💥 |
+| 588 | P2 | [CVE-2018-8174](../data/cves/2018/CVE-2018-8174.yml) | Microsoft Windows VBScript Engine Out-of-Bounds Write Vulnerability | Microsoft Windows | 7.5 | 85.7% | 🔒 | 💥 |
+| 589 | P2 | [CVE-2025-34026](../data/cves/2025/CVE-2025-34026.yml) | Versa Concerto Improper Authentication Vulnerability | Versa Concerto | 9.2 | 85.5% |  |  |
+| 590 | P1 | [CVE-2023-41265](../data/cves/2023/CVE-2023-41265.yml) | Qlik Sense HTTP Tunneling Vulnerability | Qlik Sense | 9.9 | 85.5% | 🔒 |  |
+| 591 | P1 | [CVE-2021-35211](../data/cves/2021/CVE-2021-35211.yml) | SolarWinds Serv-U Remote Code Execution Vulnerability | SolarWinds Serv-U | 10 | 85.5% | 🔒 | 🛡 |
+| 592 | P2 | [CVE-2026-28318](../data/cves/2026/CVE-2026-28318.yml) | SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability | SolarWinds Serv-U | 7.5 | 85.5% |  |  |
+| 593 | P2 | [CVE-2018-6961](../data/cves/2018/CVE-2018-6961.yml) | VMware SD-WAN Edge by VeloCloud Command Injection Vulnerability | VMware SD-WAN Edge | 8.1 | 85.5% |  | 💥 |
+| 594 | P2 | [CVE-2026-48907](../data/cves/2026/CVE-2026-48907.yml) | Widget Factory Joomla Content Editor Improper Access Control Vulnerability | Widget Factory Joomla Content Editor | 10 | 85.4% |  | 💥 |
+| 595 | P1 | [CVE-2026-50751](../data/cves/2026/CVE-2026-50751.yml) | Check Point Security Gateway Improper Authentication Vulnerability | Check Point Security Gateway | 9.3 | 85.3% | 🔒 |  |
+| 596 | P2 | [CVE-2021-43798](../data/cves/2021/CVE-2021-43798.yml) | Grafana Path Traversal Vulnerability | Grafana Labs Grafana | 7.5 | 85.3% |  | 💥🧪🛡 |
+| 597 | P2 | [CVE-2015-0311](../data/cves/2015/CVE-2015-0311.yml) | Adobe Flash Player Remote Code Execution Vulnerability | Adobe Flash Player | 9.8 | 85.3% |  | 💥 |
+| 598 | P2 | [CVE-2026-81578](../data/cves/2026/CVE-2026-81578.yml) | PaperCut NG/MF Missing Authentication for Critical Function Vulnerability | PaperCut NG/MF | 8.8 | 85.3% |  | 💥🛡 |
+| 599 | P2 | [CVE-2026-34909](../data/cves/2026/CVE-2026-34909.yml) | Ubiquiti UniFi OS Path Traversal Vulnerability | Ubiquiti UniFi OS | 10 | 85.3% |  |  |
+| 600 | P3 | [CVE-2013-2423](../data/cves/2013/CVE-2013-2423.yml) | Oracle JRE Unspecified Vulnerability | Oracle Java Runtime Environment (JRE) | 3.7 | 85.2% |  | 💥 |
+| 601 | P2 | [CVE-2026-56290](../data/cves/2026/CVE-2026-56290.yml) | Joomlack Page Builder Improper Access Control Vulnerability | Joomlack Page Builder | 10 | 85.2% |  | 💥 |
+| 602 | P2 | [CVE-2014-0322](../data/cves/2014/CVE-2014-0322.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 85.1% |  | 💥 |
+| 603 | P2 | [CVE-2013-3906](../data/cves/2013/CVE-2013-3906.yml) | Microsoft Graphics Component Memory Corruption Vulnerability | Microsoft Graphics Component | 7.8 | 84.9% |  | 💥 |
+| 604 | P2 | [CVE-2019-10758](../data/cves/2019/CVE-2019-10758.yml) | MongoDB mongo-express Remote Code Execution Vulnerability | MongoDB mongo-express | 9.9 | 84.8% |  | 🧪 |
+| 605 | P2 | [CVE-2020-0674](../data/cves/2020/CVE-2020-0674.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 84.8% |  | 💥🔬 |
+| 606 | P2 | [CVE-2026-45247](../data/cves/2026/CVE-2026-45247.yml) | Mirasvit Full Page Cache Warmer Deserialization of Untrusted Data Vulnerability | Mirasvit Mirasvit Full Page Cache Warmer | 9.3 | 84.7% |  |  |
+| 607 | P2 | [CVE-2020-28949](../data/cves/2020/CVE-2020-28949.yml) | PEAR Archive_Tar Deserialization of Untrusted Data Vulnerability | PEAR Archive_Tar | 7.8 | 84.6% |  | 💥 |
+| 608 | P2 | [CVE-2025-33053](../data/cves/2025/CVE-2025-33053.yml) | Microsoft Windows External Control of File Name or Path Vulnerability | Microsoft Windows | 8.8 | 84.5% |  | 💥🛡 |
+| 609 | P2 | [CVE-2020-15415](../data/cves/2020/CVE-2020-15415.yml) | DrayTek Multiple Vigor Routers OS Command Injection Vulnerability | DrayTek Multiple Vigor Routers | 9.8 | 84.5% |  |  |
+| 610 | P3 | [CVE-2026-105133](../data/cves/2026/CVE-2026-105133.yml) | Ahsay AhsayCBS Improper Authentication Vulnerability | Ahsay AhsayCBS | 6.9 | 84.5% |  |  |
+| 611 | P1 | [CVE-2023-43208](../data/cves/2023/CVE-2023-43208.yml) | NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability | NextGen Healthcare Mirth Connect | 9.8 | 84.5% | 🔒 | 💥🧪 |
+| 612 | P2 | [CVE-2024-38112](../data/cves/2024/CVE-2024-38112.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 7.5 | 84.3% |  |  |
+| 613 | P2 | [CVE-2026-34908](../data/cves/2026/CVE-2026-34908.yml) | Ubiquiti UniFi OS Improper Access Control Vulnerability | Ubiquiti UniFi OS | 10 | 84.3% |  |  |
+| 614 | P2 | [CVE-2024-12356](../data/cves/2024/CVE-2024-12356.yml) | BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability | BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) | 9.8 | 84.3% |  | 💥 |
+| 615 | P2 | [CVE-2023-24880](../data/cves/2023/CVE-2023-24880.yml) | Microsoft Windows SmartScreen Security Feature Bypass Vulnerability | Microsoft Windows | 4.4 | 84.3% | 🔒 |  |
+| 616 | P2 | [CVE-2020-5722](../data/cves/2020/CVE-2020-5722.yml) | Grandstream Networks UCM6200 Series SQL Injection Vulnerability | Grandstream UCM6200 | 9.8 | 84.3% |  | 💥 |
+| 617 | P2 | [CVE-2021-1675](../data/cves/2021/CVE-2021-1675.yml) | Microsoft Windows Print Spooler Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 84.3% | 🔒 | 💥🧪🛡 |
+| 618 | P2 | [CVE-2017-0213](../data/cves/2017/CVE-2017-0213.yml) | Microsoft Windows Privilege Escalation Vulnerability | Microsoft Windows | 7.3 | 84.3% | 🔒 | 💥🧪 |
+| 619 | P1 | [CVE-2024-21762](../data/cves/2024/CVE-2024-21762.yml) | Fortinet FortiOS Out-of-Bound Write Vulnerability | Fortinet FortiOS | 9.8 | 84.3% | 🔒 |  |
+| 620 | P2 | [CVE-2025-40551](../data/cves/2025/CVE-2025-40551.yml) | SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability | SolarWinds Web Help Desk | 9.8 | 84.2% |  | 💥🛡 |
+| 621 | P2 | [CVE-2020-3161](../data/cves/2020/CVE-2020-3161.yml) | Cisco IP Phones Web Server Remote Code Execution and Denial-of-Service Vulnerability | Cisco Cisco IP Phones | 9.8 | 84.1% |  | 💥 |
+| 622 | P2 | [CVE-2009-3129](../data/cves/2009/CVE-2009-3129.yml) | Microsoft Excel Featheader Record Memory Corruption Vulnerability | Microsoft Excel | 7.8 | 84.0% |  | 💥 |
+| 623 | P2 | [CVE-2026-40217](../data/cves/2026/CVE-2026-40217.yml) | BerriAI LiteLLM Unprotected Alternate Channel Vulnerability | BerriAI LiteLLM | 8.8 | 84.0% |  |  |
+| 624 | P2 | [CVE-2025-33073](../data/cves/2025/CVE-2025-33073.yml) | Microsoft Windows SMB Client Improper Access Control Vulnerability | Microsoft Windows | 8.8 | 83.9% |  | 💥🧪🛡 |
+| 625 | P2 | [CVE-2019-9874](../data/cves/2019/CVE-2019-9874.yml) | Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability | Sitecore CMS and Experience Platform (XP) | 9.8 | 83.7% |  |  |
+| 626 | P2 | [CVE-2016-20017](../data/cves/2016/CVE-2016-20017.yml) | D-Link DSL-2750B Devices Command Injection Vulnerability | D-Link DSL-2750B Devices | 9.8 | 83.7% |  | 💥 |
+| 627 | P2 | [CVE-2012-1889](../data/cves/2012/CVE-2012-1889.yml) | Microsoft XML Core Services Memory Corruption Vulnerability | Microsoft XML Core Services | 8.8 | 83.5% |  | 💥 |
+| 628 | P2 | [CVE-2022-26923](../data/cves/2022/CVE-2022-26923.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 8.8 | 83.5% |  | 💥🧪🛡 |
+| 629 | P2 | [CVE-2016-10174](../data/cves/2016/CVE-2016-10174.yml) | NETGEAR WNR2000v5 Router Buffer Overflow Vulnerability | NETGEAR WNR2000v5 Router | 9.8 | 83.5% |  | 💥 |
+| 630 | P2 | [CVE-2023-24955](../data/cves/2023/CVE-2023-24955.yml) | Microsoft SharePoint Server Code Injection Vulnerability | Microsoft SharePoint Server | 7.2 | 83.4% | 🔒 | 💥 |
+| 631 | P2 | [CVE-2026-15410](../data/cves/2026/CVE-2026-15410.yml) | SonicWall SMA1000 Appliances Code Injection Vulnerability | SonicWall SMA1000 Appliances | 7.2 | 83.3% | 🔒 |  |
+| 632 | P2 | [CVE-2009-3953](../data/cves/2009/CVE-2009-3953.yml) | Adobe Acrobat and Reader Universal 3D Remote Code Execution Vulnerability | Adobe Acrobat and Reader | 8.8 | 83.2% |  | 💥 |
+| 633 | P2 | [CVE-2022-24990](../data/cves/2022/CVE-2022-24990.yml) | TerraMaster OS Remote Command Execution Vulnerability | TerraMaster TerraMaster OS | 7.5 | 83.2% | 🔒 | 💥 |
+| 634 | P2 | [CVE-2010-3765](../data/cves/2010/CVE-2010-3765.yml) | Mozilla Multiple Products Remote Code Execution Vulnerability | Mozilla Multiple Products | 9.8 | 83.2% |  | 💥 |
+| 635 | P3 | [CVE-2023-36847](../data/cves/2023/CVE-2023-36847.yml) | Juniper Junos OS EX Series Missing Authentication for Critical Function Vulnerability | Juniper Junos OS | 5.3 | 83.1% |  |  |
+| 636 | P1 | [CVE-2023-27997](../data/cves/2023/CVE-2023-27997.yml) | Fortinet FortiOS and FortiProxy SSL-VPN Heap-Based Buffer Overflow Vulnerability | Fortinet FortiOS and FortiProxy SSL-VPN | 9.8 | 83.1% | 🔒 | 🛡 |
+| 637 | P2 | [CVE-2015-1187](../data/cves/2015/CVE-2015-1187.yml) | D-Link and TRENDnet Multiple Devices Remote Code Execution Vulnerability | D-Link and TRENDnet Multiple Devices | 9.8 | 83.1% |  | 💥 |
+| 638 | P2 | [CVE-2019-11581](../data/cves/2019/CVE-2019-11581.yml) | Atlassian Jira Server and Data Center Server-Side Template Injection Vulnerability | Atlassian Jira Server and Data Center | 9.8 | 83.0% |  | 🧪 |
+| 639 | P3 | [CVE-2024-43451](../data/cves/2024/CVE-2024-43451.yml) | Microsoft Windows NTLMv2 Hash Disclosure Spoofing Vulnerability | Microsoft Windows | 6.5 | 82.9% |  |  |
+| 640 | P2 | [CVE-2025-54253](../data/cves/2025/CVE-2025-54253.yml) | Adobe Experience Manager Forms Code Execution Vulnerability | Adobe Experience Manager (AEM) Forms | 10 | 82.8% |  | 💥 |
+| 641 | P2 | [CVE-2016-7200](../data/cves/2016/CVE-2016-7200.yml) | Microsoft Edge Memory Corruption Vulnerability | Microsoft Edge | 8.8 | 82.8% |  | 💥 |
+| 642 | P2 | [CVE-2023-41266](../data/cves/2023/CVE-2023-41266.yml) | Qlik Sense Path Traversal Vulnerability | Qlik Sense | 6.5 | 82.8% | 🔒 |  |
+| 643 | P2 | [CVE-2024-0769](../data/cves/2024/CVE-2024-0769.yml) | D-Link DIR-859 Router Path Traversal Vulnerability | D-Link DIR-859 Router | 9.8 | 82.7% |  |  |
+| 644 | P2 | [CVE-2014-1776](../data/cves/2014/CVE-2014-1776.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 9.8 | 82.7% |  |  |
+| 645 | P2 | [CVE-2010-1297](../data/cves/2010/CVE-2010-1297.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 7.8 | 82.5% |  | 💥 |
+| 646 | P2 | [CVE-2016-6415](../data/cves/2016/CVE-2016-6415.yml) | Cisco IOS, IOS XR, and IOS XE IKEv1 Information Disclosure Vulnerability | Cisco IOS, IOS XR, and IOS XE | 7.5 | 82.4% |  | 💥 |
+| 647 | P2 | [CVE-2018-17463](../data/cves/2018/CVE-2018-17463.yml) | Google Chromium V8 Remote Code Execution Vulnerability | Google Chromium V8 | 8.8 | 82.3% |  | 💥 |
+| 648 | P2 | [CVE-2010-2883](../data/cves/2010/CVE-2010-2883.yml) | Adobe Acrobat and Reader Stack-Based Buffer Overflow Vulnerability | Adobe Acrobat and Reader | 7.3 | 82.3% |  | 💥 |
+| 649 | P2 | [CVE-2023-27992](../data/cves/2023/CVE-2023-27992.yml) | Zyxel Multiple NAS Devices Command Injection Vulnerability | Zyxel Multiple Network-Attached Storage (NAS) Devices | 9.8 | 82.3% |  |  |
+| 650 | P2 | [CVE-2010-0806](../data/cves/2010/CVE-2010-0806.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 82.2% |  | 💥 |
+| 651 | P2 | [CVE-2023-28432](../data/cves/2023/CVE-2023-28432.yml) | MinIO Information Disclosure Vulnerability | MinIO MinIO | 7.5 | 82.2% |  | 💥🧪 |
+| 652 | P2 | [CVE-2021-40449](../data/cves/2021/CVE-2021-40449.yml) | Microsoft Windows Win32k Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 81.9% | 🔒 | 💥 |
+| 653 | P2 | [CVE-2009-4324](../data/cves/2009/CVE-2009-4324.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 7.8 | 81.9% |  | 💥 |
+| 654 | P2 | [CVE-2026-88771](../data/cves/2026/CVE-2026-88771.yml) | Citrix NetScaler Improper Input Validation Vulnerability | Citrix NetScaler | 9.5 | 81.8% |  | 💥🛡 |
+| 655 | P2 | [CVE-2016-6366](../data/cves/2016/CVE-2016-6366.yml) | Cisco Adaptive Security Appliance (ASA) SNMP Buffer Overflow Vulnerability | Cisco Adaptive Security Appliance (ASA) | 8.8 | 81.7% |  | 💥 |
+| 656 | P2 | [CVE-2019-0752](../data/cves/2019/CVE-2019-0752.yml) | Microsoft Internet Explorer Type Confusion Vulnerability | Microsoft Internet Explorer | 7.5 | 81.7% | 🔒 | 💥 |
+| 657 | P2 | [CVE-2021-26411](../data/cves/2021/CVE-2021-26411.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 81.7% | 🔒 | 🔬 |
+| 658 | P2 | [CVE-2014-4114](../data/cves/2014/CVE-2014-4114.yml) | Microsoft Windows Object Linking & Embedding (OLE) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 81.6% |  | 💥 |
+| 659 | P2 | [CVE-2021-21224](../data/cves/2021/CVE-2021-21224.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 81.5% |  |  |
+| 660 | P2 | [CVE-2024-42009](../data/cves/2024/CVE-2024-42009.yml) | RoundCube Webmail Cross-Site Scripting Vulnerability | Roundcube Webmail | 9.3 | 81.5% |  | 🧪 |
+| 661 | P3 | [CVE-2026-32201](../data/cves/2026/CVE-2026-32201.yml) | Microsoft SharePoint Server Improper Input Validation Vulnerability | Microsoft SharePoint Server | 6.5 | 81.5% |  |  |
+| 662 | P2 | [CVE-2026-56291](../data/cves/2026/CVE-2026-56291.yml) | Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability | Balbooa Forms | 10 | 81.4% |  |  |
+| 663 | P2 | [CVE-2017-11826](../data/cves/2017/CVE-2017-11826.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 81.3% |  |  |
+| 664 | P3 | [CVE-2021-31955](../data/cves/2021/CVE-2021-31955.yml) | Microsoft Windows Kernel Information Disclosure Vulnerability | Microsoft Windows | 5.5 | 81.2% |  |  |
+| 665 | P2 | [CVE-2017-0262](../data/cves/2017/CVE-2017-0262.yml) | Microsoft Office Remote Code Execution Vulnerability | Microsoft Office | 7.8 | 81.2% |  | 🛡 |
+| 666 | P2 | [CVE-2016-5195](../data/cves/2016/CVE-2016-5195.yml) | Dirty COW | Linux Linux kernel | 7 | 81.1% |  | 💥 |
+| 667 | P2 | [CVE-2022-21445](../data/cves/2022/CVE-2022-21445.yml) | Oracle ADF Faces Deserialization of Untrusted Data Vulnerability | Oracle ADF Faces | 9.8 | 81.1% |  |  |
+| 668 | P2 | [CVE-2019-9621](../data/cves/2019/CVE-2019-9621.yml) | Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery (SSRF) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 7.5 | 81.0% |  | 💥 |
+| 669 | P2 | [CVE-2016-7255](../data/cves/2016/CVE-2016-7255.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 81.0% | 🔒 | 💥 |
+| 670 | P2 | [CVE-2026-56164](../data/cves/2026/CVE-2026-56164.yml) | Microsoft SharePoint Server Missing Authentication for Critical Function Vulnerability | Microsoft SharePoint Server | 9.8 | 80.8% |  |  |
+| 671 | P2 | [CVE-2026-16232](../data/cves/2026/CVE-2026-16232.yml) | Check Point SmartConsole Improper Authentication Vulnerability | Check Point SmartConsole | 9.3 | 80.7% |  | 💥 |
+| 672 | P1 | [CVE-2020-3992](../data/cves/2020/CVE-2020-3992.yml) | VMware ESXi OpenSLP Use-After-Free Vulnerability | VMware ESXi | 9.8 | 80.6% | 🔒 |  |
+| 673 | P2 | [CVE-2024-43468](../data/cves/2024/CVE-2024-43468.yml) | Microsoft Configuration Manager SQL Injection Vulnerability | Microsoft Configuration Manager | 9.8 | 80.5% |  |  |
+| 674 | P2 | [CVE-2017-0037](../data/cves/2017/CVE-2017-0037.yml) | Microsoft Edge and Internet Explorer Type Confusion Vulnerability | Microsoft Edge and Internet Explorer | 8.1 | 80.4% |  | 💥 |
+| 675 | P2 | [CVE-2026-48558](../data/cves/2026/CVE-2026-48558.yml) | SimpleHelp Authentication Bypass Vulnerability | SimpleHelp SimpleHelp | 9.5 | 80.3% |  | 💥 |
+| 676 | P2 | [CVE-2012-4969](../data/cves/2012/CVE-2012-4969.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.1 | 80.3% |  | 💥 |
+| 677 | P2 | [CVE-2020-14871](../data/cves/2020/CVE-2020-14871.yml) | Oracle Solaris and Zettabyte File System (ZFS) Unspecified Vulnerability | Oracle Solaris and Zettabyte File System (ZFS) | 10 | 80.2% |  | 💥 |
+| 678 | P2 | [CVE-2023-22952](../data/cves/2023/CVE-2023-22952.yml) | Multiple SugarCRM Products Remote Code Execution Vulnerability | SugarCRM Multiple Products | 8.8 | 80.1% |  | 💥 |
+| 679 | P2 | [CVE-2026-5430](../data/cves/2026/CVE-2026-5430.yml) | WSO2 Multiple Products Path Traversal Vulnerability | WSO2 Multiple Products | 10 | 80.1% |  |  |
+| 680 | P2 | [CVE-2016-7201](../data/cves/2016/CVE-2016-7201.yml) | Microsoft Edge Memory Corruption Vulnerability | Microsoft Edge | 8.8 | 80.0% |  | 💥 |
+| 681 | P2 | [CVE-2023-27532](../data/cves/2023/CVE-2023-27532.yml) | Veeam Backup & Replication Cloud Connect Missing Authentication for Critical Function Vulnerability | Veeam Backup & Replication | 7.5 | 79.9% | 🔒 | 🧪 |
+| 682 | P2 | [CVE-2024-8957](../data/cves/2024/CVE-2024-8957.yml) | PTZOptics PT30X-SDI/NDI Cameras OS Command Injection Vulnerability | PTZOptics PT30X-SDI/NDI Cameras | 7.2 | 79.8% |  |  |
+| 683 | P2 | [CVE-2013-1331](../data/cves/2013/CVE-2013-1331.yml) | Microsoft Office Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 79.8% |  |  |
+| 684 | P2 | [CVE-2020-10987](../data/cves/2020/CVE-2020-10987.yml) | Tenda AC1900 Router AC15 Model Remote Code Execution Vulnerability | Tenda AC1900 Router AC15 Model | 9.8 | 79.8% |  |  |
+| 685 | P2 | [CVE-2018-13382](../data/cves/2018/CVE-2018-13382.yml) | Fortinet FortiOS and FortiProxy Improper Authorization | Fortinet FortiOS and FortiProxy | 7.5 | 79.6% | 🔒 | 💥 |
+| 686 | P2 | [CVE-2019-0193](../data/cves/2019/CVE-2019-0193.yml) | Apache Solr DataImportHandler Code Injection Vulnerability | Apache Solr | 7.2 | 79.6% |  | 🧪 |
+| 687 | P2 | [CVE-2021-21551](../data/cves/2021/CVE-2021-21551.yml) | Dell dbutil Driver Insufficient Access Control Vulnerability | Dell dbutil Driver | 7.8 | 79.6% |  | 💥🛡 |
+| 688 | P2 | [CVE-2021-23758](../data/cves/2021/CVE-2021-23758.yml) | Ajax.NET Professional Deserialization of Untrusted Data Vulnerability | Ajax.NET Professional Ajax.NET Professional | 9.8 | 79.3% |  | 💥 |
+| 689 | P2 | [CVE-2011-3402](../data/cves/2011/CVE-2011-3402.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 79.3% |  | 💥 |
+| 690 | P2 | [CVE-2013-0074](../data/cves/2013/CVE-2013-0074.yml) | Microsoft Silverlight Double Dereference Vulnerability | Microsoft Silverlight | 7.8 | 79.0% | 🔒 | 💥 |
+| 691 | P2 | [CVE-2013-3346](../data/cves/2013/CVE-2013-3346.yml) | Adobe Reader and Acrobat Memory Corruption Vulnerability | Adobe Reader and Acrobat | 9.8 | 78.9% |  | 💥 |
+| 692 | P2 | [CVE-2026-83548](../data/cves/2026/CVE-2026-83548.yml) | SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability | SonicWall SMA1000 Appliances | 10 | 78.7% |  | 💥 |
+| 693 | P2 | [CVE-2026-45659](../data/cves/2026/CVE-2026-45659.yml) | Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint Server | 8.8 | 78.6% | 🔒 |  |
+| 694 | P2 | [CVE-2026-20963](../data/cves/2026/CVE-2026-20963.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 78.5% |  |  |
+| 695 | P2 | [CVE-2021-1732](../data/cves/2021/CVE-2021-1732.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 78.4% | 🔒 | 💥🧪🔬 |
+| 696 | P2 | [CVE-2012-4792](../data/cves/2012/CVE-2012-4792.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 78.4% |  | 💥 |
+| 697 | P2 | [CVE-2016-11021](../data/cves/2016/CVE-2016-11021.yml) | D-Link DCS-930L Devices OS Command Injection Vulnerability | D-Link DCS-930L Devices | 7.2 | 78.3% |  | 💥 |
+| 698 | P2 | [CVE-2020-8816](../data/cves/2020/CVE-2020-8816.yml) | Pi-Hole AdminLTE Remote Code Execution Vulnerability | Pi-hole AdminLTE | 7.2 | 78.3% |  | 💥 |
+| 699 | P2 | [CVE-2026-33824](../data/cves/2026/CVE-2026-33824.yml) | Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability | Microsoft Internet Key Exchange (IKE) Service Extensions | 9.8 | 78.3% |  |  |
+| 700 | P2 | [CVE-2026-133968](../data/cves/2026/CVE-2026-133968.yml) | Project MONAI MONAI Label Path Traversal Vulnerability | Project MONAI MONAI Label | 9.8 | 78.2% |  |  |
+| 701 | P2 | [CVE-2022-26318](../data/cves/2022/CVE-2022-26318.yml) | WatchGuard Firebox and XTM Appliances Arbitrary Code Execution | WatchGuard Firebox and XTM Appliances | 9.8 | 78.2% |  | 💥 |
+| 702 | P2 | [CVE-2017-0261](../data/cves/2017/CVE-2017-0261.yml) | Microsoft Office Use-After-Free Vulnerability | Microsoft Office | 7.8 | 78.1% |  | 🛡 |
+| 703 | P2 | [CVE-2025-8110](../data/cves/2025/CVE-2025-8110.yml) | Gogs Path Traversal Vulnerability | Gogs Gogs | 8.7 | 78.1% |  | 💥🧪 |
+| 704 | P2 | [CVE-2023-27351](../data/cves/2023/CVE-2023-27351.yml) | PaperCut NG/MF Improper Authentication Vulnerability | PaperCut NG/MF | 7.5 | 78.1% | 🔒 |  |
+| 705 | P1 | [CVE-2021-28799](../data/cves/2021/CVE-2021-28799.yml) | QNAP NAS Improper Authorization Vulnerability | QNAP Network Attached Storage (NAS) | 9.8 | 78.0% | 🔒 |  |
+| 706 | P2 | [CVE-2021-21975](../data/cves/2021/CVE-2021-21975.yml) | VMware Server Side Request Forgery in vRealize Operations Manager API | VMware vRealize Operations Manager API | 7.5 | 78.0% | 🔒 | 💥 |
+| 707 | P2 | [CVE-2013-1347](../data/cves/2013/CVE-2013-1347.yml) | Microsoft Internet Explorer Remote Code Execution Vulnerability | Microsoft Internet Explorer | 8.8 | 77.7% |  | 💥 |
+| 708 | P2 | [CVE-2014-1761](../data/cves/2014/CVE-2014-1761.yml) | Microsoft Word Memory Corruption Vulnerability | Microsoft Word | 7.8 | 77.7% |  | 💥 |
+| 709 | P2 | [CVE-2022-34713](../data/cves/2022/CVE-2022-34713.yml) | Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 77.6% |  |  |
+| 710 | P2 | [CVE-2014-6352](../data/cves/2014/CVE-2014-6352.yml) | Microsoft Windows Code Injection Vulnerability | Microsoft Windows | 7.8 | 77.5% |  | 💥 |
+| 711 | P2 | [CVE-2013-3897](../data/cves/2013/CVE-2013-3897.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 77.5% |  | 💥 |
+| 712 | P2 | [CVE-2020-10221](../data/cves/2020/CVE-2020-10221.yml) | rConfig OS Command Injection Vulnerability | rConfig rConfig | 8.8 | 77.3% |  | 💥 |
+| 713 | P2 | [CVE-2023-34192](../data/cves/2023/CVE-2023-34192.yml) | Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 9 | 77.3% |  |  |
+| 714 | P2 | [CVE-2017-11317](../data/cves/2017/CVE-2017-11317.yml) | Telerik UI for ASP.NET AJAX Unrestricted File Upload Vulnerability | Telerik User Interface (UI) for ASP.NET AJAX | 9.8 | 77.2% |  | 💥 |
+| 715 | P2 | [CVE-2019-1429](../data/cves/2019/CVE-2019-1429.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 77.1% |  | 💥 |
+| 716 | P2 | [CVE-2026-116606](../data/cves/2026/CVE-2026-116606.yml) | Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability | Barracuda Networks Barracuda Email Security Gateway (ESG) | 9.3 | 77.1% |  |  |
+| 717 | P2 | [CVE-2019-15949](../data/cves/2019/CVE-2019-15949.yml) | Nagios XI Remote Code Execution Vulnerability | Nagios Nagios XI | 8.8 | 77.0% |  | 💥 |
+| 718 | P3 | [CVE-2025-68461](../data/cves/2025/CVE-2025-68461.yml) | RoundCube Webmail Cross-site Scripting Vulnerability | Roundcube Webmail | 6.1 | 77.0% |  |  |
+| 719 | P2 | [CVE-2022-41080](../data/cves/2022/CVE-2022-41080.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 8.8 | 76.9% | 🔒 | 🛡 |
+| 720 | P2 | [CVE-2026-110447](../data/cves/2026/CVE-2026-110447.yml) | Collabora Online – Built-in CODE Server OS Command Injection Vulnerability | Collabora Collabora Online – Built-in CODE Server | 9.2 | 76.8% |  |  |
+| 721 | P2 | [CVE-2025-6204](../data/cves/2025/CVE-2025-6204.yml) | Dassault Systèmes DELMIA Apriso Code Injection Vulnerability | Dassault Systèmes DELMIA Apriso | 8 | 76.8% |  |  |
+| 722 | P2 | [CVE-2018-15811](../data/cves/2018/CVE-2018-15811.yml) | DotNetNuke (DNN) Inadequate Encryption Strength Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 7.5 | 76.8% |  | 💥 |
+| 723 | P2 | [CVE-2008-0015](../data/cves/2008/CVE-2008-0015.yml) | Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 76.7% |  | 💥 |
+| 724 | P2 | [CVE-2023-49103](../data/cves/2023/CVE-2023-49103.yml) | ownCloud graphapi Information Disclosure Vulnerability | ownCloud ownCloud graphapi | 7.5 | 76.7% |  | 💥🧪 |
+| 725 | P2 | [CVE-2026-25089](../data/cves/2026/CVE-2026-25089.yml) | Fortinet FortiSandbox OS Command Injection Vulnerability | Fortinet FortiSandbox | 9.8 | 76.7% |  |  |
+| 726 | P2 | [CVE-2026-73570](../data/cves/2026/CVE-2026-73570.yml) | Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 8.9 | 76.6% |  | 🛡 |
+| 727 | P3 | [CVE-2020-13965](../data/cves/2020/CVE-2020-13965.yml) | Roundcube Webmail Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 76.6% |  |  |
+| 728 | P2 | [CVE-2026-88772](../data/cves/2026/CVE-2026-88772.yml) | Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability | Citrix NetScaler | 9.5 | 76.6% |  | 💥🛡 |
+| 729 | P2 | [CVE-2012-0391](../data/cves/2012/CVE-2012-0391.yml) | Apache Struts 2 Improper Input Validation Vulnerability | Apache Struts 2 | 9.8 | 76.5% |  | 💥 |
+| 730 | P2 | [CVE-2021-22555](../data/cves/2021/CVE-2021-22555.yml) | Linux Kernel Heap Out-of-Bounds Write Vulnerability | Linux Kernel | 7.8 | 76.5% |  | 💥🧪 |
+| 731 | P1 | [CVE-2021-42258](../data/cves/2021/CVE-2021-42258.yml) | BQE BillQuick Web Suite SQL Injection Vulnerability | BQE BillQuick Web Suite | 9.8 | 76.4% | 🔒 | 💥 |
+| 732 | P1 | [CVE-2018-6789](../data/cves/2018/CVE-2018-6789.yml) | Exim Buffer Overflow Vulnerability | Exim Exim | 9.8 | 76.3% | 🔒 | 💥 |
+| 733 | P3 | [CVE-2018-18809](../data/cves/2018/CVE-2018-18809.yml) | TIBCO JasperReports Library Directory Traversal Vulnerability | TIBCO JasperReports | 6.5 | 76.2% |  |  |
+| 734 | P2 | [CVE-2020-6418](../data/cves/2020/CVE-2020-6418.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 76.1% |  | 💥🔬 |
+| 735 | P2 | [CVE-2021-30860](../data/cves/2021/CVE-2021-30860.yml) | Apple Multiple Products Integer Overflow Vulnerability | Apple Multiple Products | 7.8 | 76.0% |  |  |
+| 736 | P2 | [CVE-2026-76460](../data/cves/2026/CVE-2026-76460.yml) | Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability | Cisco Identity Services Engine | 10 | 76.0% |  |  |
+| 737 | P2 | [CVE-2026-48356](../data/cves/2026/CVE-2026-48356.yml) | Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability | Adobe Commerce and Magento | 9.3 | 75.9% |  |  |
+| 738 | P2 | [CVE-2015-0016](../data/cves/2015/CVE-2015-0016.yml) | Microsoft Windows TS WebProxy Directory Traversal Vulnerability | Microsoft Windows | 7.8 | 75.8% |  | 💥 |
+| 739 | P2 | [CVE-2023-47565](../data/cves/2023/CVE-2023-47565.yml) | QNAP VioStor NVR OS Command Injection Vulnerability | QNAP VioStor NVR | 8.8 | 75.7% |  |  |
+| 740 | P2 | [CVE-2021-25298](../data/cves/2021/CVE-2021-25298.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 75.7% |  | 💥 |
+| 741 | P3 | [CVE-2016-3718](../data/cves/2016/CVE-2016-3718.yml) | ImageMagick Server-Side Request Forgery (SSRF) Vulnerability | ImageMagick ImageMagick | 5.5 | 75.6% |  | 💥 |
+| 742 | P2 | [CVE-2017-6316](../data/cves/2017/CVE-2017-6316.yml) | Citrix Multiple Products Remote Code Execution Vulnerability | Citrix NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server | 9.8 | 75.5% |  | 💥 |
+| 743 | P2 | [CVE-2025-14847](../data/cves/2025/CVE-2025-14847.yml) | MongoDB and MongoDB Server Improper Handling of Length Parameter Inconsistency Vulnerability | MongoDB MongoDB and MongoDB Server | 8.7 | 75.3% |  | 💥 |
+| 744 | P2 | [CVE-2018-7841](../data/cves/2018/CVE-2018-7841.yml) | Schneider Electric U.motion Builder SQL Injection Vulnerability | Schneider Electric U.motion Builder | 9.8 | 75.2% |  | 💥 |
+| 745 | P2 | [CVE-2021-38406](../data/cves/2021/CVE-2021-38406.yml) | Delta Electronics DOPSoft 2 Improper Input Validation Vulnerability | Delta Electronics DOPSoft 2 | 7.8 | 75.0% |  |  |
+| 746 | P2 | [CVE-2022-44698](../data/cves/2022/CVE-2022-44698.yml) | Microsoft Defender SmartScreen Security Feature Bypass Vulnerability | Microsoft Defender | 5.4 | 75.0% | 🔒 |  |
+| 747 | P2 | [CVE-2023-44221](../data/cves/2023/CVE-2023-44221.yml) | SonicWall SMA100 Appliances OS Command Injection Vulnerability | SonicWall SMA100 Appliances | 7.2 | 74.6% |  |  |
+| 748 | P2 | [CVE-2018-18325](../data/cves/2018/CVE-2018-18325.yml) | DotNetNuke (DNN) Inadequate Encryption Strength Vulnerability | DotNetNuke (DNN) DotNetNuke (DNN) | 7.5 | 74.6% |  | 💥 |
+| 749 | P2 | [CVE-2018-8298](../data/cves/2018/CVE-2018-8298.yml) | ChakraCore Scripting Engine Type Confusion Vulnerability | ChakraCore ChakraCore scripting engine | 7.5 | 74.5% |  | 💥 |
+| 750 | P2 | [CVE-2019-1458](../data/cves/2019/CVE-2019-1458.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 74.4% | 🔒 | 💥🔬 |
+| 751 | P2 | [CVE-2005-2773](../data/cves/2005/CVE-2005-2773.yml) | HP OpenView Network Node Manager Remote Code Execution Vulnerability | Hewlett Packard (HP) OpenView Network Node Manager | 9.8 | 74.4% |  | 💥 |
+| 752 | P2 | [CVE-2025-1316](../data/cves/2025/CVE-2025-1316.yml) | Edimax IC-7100 IP Camera OS Command Injection Vulnerability | Edimax IC-7100 IP Camera | 9.3 | 74.3% |  |  |
+| 753 | P2 | [CVE-2025-20337](../data/cves/2025/CVE-2025-20337.yml) | Cisco Identity Services Engine Injection Vulnerability | Cisco Identity Services Engine | 10 | 74.3% |  |  |
+| 754 | P2 | [CVE-2026-19490](../data/cves/2026/CVE-2026-19490.yml) | Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability | Citrix NetScaler | 9.3 | 74.2% |  |  |
+| 755 | P2 | [CVE-2017-8543](../data/cves/2017/CVE-2017-8543.yml) | Microsoft Windows Search Remote Code Execution Vulnerability | Microsoft Windows | 9.8 | 74.2% |  |  |
+| 756 | P2 | [CVE-2024-21182](../data/cves/2024/CVE-2024-21182.yml) | Oracle WebLogic Server Unspecified Vulnerability | Oracle WebLogic Server | 7.5 | 74.2% |  |  |
+| 757 | P2 | [CVE-2013-2551](../data/cves/2013/CVE-2013-2551.yml) | Microsoft Internet Explorer Use-After-Free Vulnerability | Microsoft Internet Explorer | 8.8 | 74.1% | 🔒 | 💥 |
+| 758 | P2 | [CVE-2019-12991](../data/cves/2019/CVE-2019-12991.yml) | Citrix SD-WAN and NetScaler Command Injection Vulnerability | Citrix SD-WAN and NetScaler | 8.8 | 74.1% |  | 💥 |
+| 759 | P3 | [CVE-2026-48710](../data/cves/2026/CVE-2026-48710.yml) | Kludex Starlette HTTP Request/Response Smuggling Vulnerability | Kludex Starlette | 6.5 | 74.0% |  |  |
+| 760 | P2 | [CVE-2013-3918](../data/cves/2013/CVE-2013-3918.yml) | Microsoft Windows Out-of-Bounds Write Vulnerability | Microsoft Windows | 8.8 | 73.9% |  | 💥 |
+| 761 | P2 | [CVE-2015-3043](../data/cves/2015/CVE-2015-3043.yml) | Adobe Flash Player Memory Corruption Vulnerability | Adobe Flash Player | 9.8 | 73.9% |  | 💥 |
+| 762 | P3 | [CVE-2024-37383](../data/cves/2024/CVE-2024-37383.yml) | RoundCube Webmail Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 73.7% |  | 💥 |
+| 763 | P2 | [CVE-2019-1003029](../data/cves/2019/CVE-2019-1003029.yml) | Jenkins Script Security Plugin Sandbox Bypass Vulnerability | Jenkins Script Security Plugin | 9.9 | 73.6% |  | 💥 |
+| 764 | P2 | [CVE-2025-40536](../data/cves/2025/CVE-2025-40536.yml) | SolarWinds Web Help Desk Security Control Bypass Vulnerability | SolarWinds Web Help Desk | 9.8 | 73.6% |  | 💥🛡 |
+| 765 | P2 | [CVE-2026-97229](../data/cves/2026/CVE-2026-97229.yml) | GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability | GitLab Community Edition and Enterprise Edition | 10 | 73.4% |  | 💥🧪 |
+| 766 | P2 | [CVE-2021-42287](../data/cves/2021/CVE-2021-42287.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 7.5 | 73.3% | 🔒 | 🛡 |
+| 767 | P2 | [CVE-2018-0824](../data/cves/2018/CVE-2018-0824.yml) | Microsoft COM for Windows Deserialization of Untrusted Data Vulnerability | Microsoft Windows | 8.8 | 73.0% |  | 💥 |
+| 768 | P2 | [CVE-2019-7238](../data/cves/2019/CVE-2019-7238.yml) | Sonatype Nexus Repository Manager Incorrect Access Control Vulnerability | Sonatype Nexus Repository Manager | 9.8 | 73.0% |  | 🧪 |
+| 769 | P3 | [CVE-2019-9978](../data/cves/2019/CVE-2019-9978.yml) | WordPress Social Warfare Plugin Cross-Site Scripting (XSS) Vulnerability | WordPress Social Warfare Plugin | 6.1 | 72.9% |  | 💥 |
+| 770 | P2 | [CVE-2018-8581](../data/cves/2018/CVE-2018-8581.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 7.4 | 72.7% | 🔒 |  |
+| 771 | P3 | [CVE-2023-5631](../data/cves/2023/CVE-2023-5631.yml) | Roundcube Webmail Persistent Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 5.4 | 72.7% |  |  |
+| 772 | P2 | [CVE-2016-0034](../data/cves/2016/CVE-2016-0034.yml) | Microsoft Silverlight Runtime Remote Code Execution Vulnerability | Microsoft Silverlight | 8.8 | 72.7% | 🔒 |  |
+| 773 | P2 | [CVE-2022-20699](../data/cves/2022/CVE-2022-20699.yml) | Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability | Cisco Small Business RV160, RV260, RV340, and RV345 Series Routers | 9.8 | 72.6% |  | 💥 |
+| 774 | P2 | [CVE-2017-6334](../data/cves/2017/CVE-2017-6334.yml) | NETGEAR DGN2200 Devices OS Command Injection Vulnerability | NETGEAR DGN2200 Devices | 8.8 | 72.6% |  | 💥 |
+| 775 | P2 | [CVE-2018-8414](../data/cves/2018/CVE-2018-8414.yml) | Microsoft Windows Shell Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 72.6% |  |  |
+| 776 | P2 | [CVE-2018-8120](../data/cves/2018/CVE-2018-8120.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7 | 72.6% | 🔒 | 💥 |
+| 777 | P2 | [CVE-2010-0738](../data/cves/2010/CVE-2010-0738.yml) | Red Hat JBoss Authentication Bypass Vulnerability | Red Hat JBoss | 5.3 | 72.4% | 🔒 | 💥 |
+| 778 | P2 | [CVE-2018-15133](../data/cves/2018/CVE-2018-15133.yml) | Laravel Deserialization of Untrusted Data Vulnerability | Laravel Laravel Framework | 8.1 | 72.3% |  | 💥🧪 |
+| 779 | P1 | [CVE-2017-11357](../data/cves/2017/CVE-2017-11357.yml) | Telerik UI for ASP.NET AJAX Insecure Direct Object Reference Vulnerability | Telerik User Interface (UI) for ASP.NET AJAX | 9.8 | 72.2% | 🔒 | 💥 |
+| 780 | P2 | [CVE-2026-21962](../data/cves/2026/CVE-2026-21962.yml) | Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability | Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in | 10 | 72.1% |  | 🛡 |
+| 781 | P2 | [CVE-2019-2215](../data/cves/2019/CVE-2019-2215.yml) | Android Kernel Use-After-Free Vulnerability | Android Android Kernel | 7.8 | 72.1% |  | 💥🔬 |
+| 782 | P2 | [CVE-2012-1856](../data/cves/2012/CVE-2012-1856.yml) | Microsoft Office MSCOMCTL.OCX Remote Code Execution Vulnerability | Microsoft Office | 8.8 | 72.0% |  |  |
+| 783 | P2 | [CVE-2025-31125](../data/cves/2025/CVE-2025-31125.yml) | Vite Vitejs Improper Access Control Vulnerability | Vite Vitejs | 7.5 | 71.9% |  |  |
+| 784 | P2 | [CVE-2017-8540](../data/cves/2017/CVE-2017-8540.yml) | Microsoft Malware Protection Engine Improper Restriction of Operations Vulnerability | Microsoft Malware Protection Engine | 7.8 | 71.9% |  | 💥 |
+| 785 | P2 | [CVE-2021-25296](../data/cves/2021/CVE-2021-25296.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 71.7% |  | 💥 |
+| 786 | P2 | [CVE-2010-4344](../data/cves/2010/CVE-2010-4344.yml) | Exim Heap-Based Buffer Overflow Vulnerability | Exim Exim | 9.8 | 71.7% |  | 💥 |
+| 787 | P3 | [CVE-2026-42897](../data/cves/2026/CVE-2026-42897.yml) | Microsoft Exchange Server Cross-Site Scripting Vulnerability | Microsoft Microsoft | 6.1 | 71.7% |  |  |
+| 788 | P2 | [CVE-2020-5741](../data/cves/2020/CVE-2020-5741.yml) | Plex Media Server Remote Code Execution Vulnerability | Plex Media Server | 7.2 | 71.5% |  | 💥 |
+| 789 | P2 | [CVE-2016-2386](../data/cves/2016/CVE-2016-2386.yml) | SAP NetWeaver SQL Injection Vulnerability | SAP NetWeaver | 9.8 | 71.5% |  | 💥 |
+| 790 | P3 | [CVE-2022-28810](../data/cves/2022/CVE-2022-28810.yml) | Zoho ManageEngine ADSelfService Plus Remote Code Execution Vulnerability | Zoho ManageEngine | 6.8 | 71.0% |  | 💥 |
+| 791 | P2 | [CVE-2022-2294](../data/cves/2022/CVE-2022-2294.yml) | WebRTC Heap Buffer Overflow Vulnerability | WebRTC WebRTC | 8.8 | 70.8% | 🔒 | 🔬 |
+| 792 | P2 | [CVE-2026-21509](../data/cves/2026/CVE-2026-21509.yml) | Microsoft Office Security Feature Bypass Vulnerability | Microsoft Office | 7.8 | 70.8% |  |  |
+| 793 | P2 | [CVE-2013-3163](../data/cves/2013/CVE-2013-3163.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 70.7% |  | 💥 |
+| 794 | P2 | [CVE-2020-36193](../data/cves/2020/CVE-2020-36193.yml) | PEAR Archive_Tar Improper Link Resolution Vulnerability | PEAR Archive_Tar | 7.5 | 70.6% |  |  |
+| 795 | P2 | [CVE-2017-9248](../data/cves/2017/CVE-2017-9248.yml) | Progress Telerik UI for ASP.NET AJAX and Sitefinity Cryptographic Weakness Vulnerability | Progress ASP.NET AJAX and Sitefinity | 9.8 | 70.5% |  | 💥 |
+| 796 | P2 | [CVE-2012-1535](../data/cves/2012/CVE-2012-1535.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 7.8 | 70.4% |  | 💥 |
+| 797 | P2 | [CVE-2017-6736](../data/cves/2017/CVE-2017-6736.yml) | Cisco IOS and IOS XE Software SNMP Remote Code Execution Vulnerability | Cisco IOS and IOS XE Software | 8.8 | 70.4% |  | 💥 |
+| 798 | P2 | [CVE-2025-59718](../data/cves/2025/CVE-2025-59718.yml) | Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability | Fortinet Multiple Products | 9.8 | 70.1% |  |  |
+| 799 | P2 | [CVE-2018-8453](../data/cves/2018/CVE-2018-8453.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 70.0% | 🔒 | 💥 |
+| 800 | P2 | [CVE-2016-0185](../data/cves/2016/CVE-2016-0185.yml) | Microsoft Windows Media Center Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 69.7% |  | 💥 |
+| 801 | P2 | [CVE-2026-55040](../data/cves/2026/CVE-2026-55040.yml) | Microsoft SharePoint Weak Authentication Vulnerability | Microsoft SharePoint | 9.1 | 69.5% |  |  |
+| 802 | P2 | [CVE-2010-5330](../data/cves/2010/CVE-2010-5330.yml) | Ubiquiti AirOS Command Injection Vulnerability | Ubiquiti AirOS | 9.8 | 69.4% |  | 💥 |
+| 803 | P2 | [CVE-2020-4427](../data/cves/2020/CVE-2020-4427.yml) | IBM Data Risk Manager Security Bypass Vulnerability | IBM Data Risk Manager | 9.8 | 69.3% |  | 💥 |
+| 804 | P3 | [CVE-2013-3896](../data/cves/2013/CVE-2013-3896.yml) | Microsoft Silverlight Information Disclosure Vulnerability | Microsoft Silverlight | 5.5 | 69.3% |  | 💥 |
+| 805 | P2 | [CVE-2025-20333](../data/cves/2025/CVE-2025-20333.yml) | Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability | Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense | 9.9 | 69.3% |  | 🛡 |
+| 806 | P3 | [CVE-2026-32202](../data/cves/2026/CVE-2026-32202.yml) | Microsoft Windows Protection Mechanism Failure Vulnerability | Microsoft Windows | 4.3 | 69.0% |  | 💥 |
+| 807 | P2 | [CVE-2025-30066](../data/cves/2025/CVE-2025-30066.yml) | tj-actions/changed-files GitHub Action Embedded Malicious Code Vulnerability | tj-actions changed-files GitHub Action | 8.6 | 69.0% |  |  |
+| 808 | P2 | [CVE-2025-2746](../data/cves/2025/CVE-2025-2746.yml) | Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability | Kentico Xperience CMS | 9.8 | 68.9% |  |  |
+| 809 | P2 | [CVE-2013-1690](../data/cves/2013/CVE-2013-1690.yml) | Mozilla Firefox and Thunderbird Denial-of-Service Vulnerability | Mozilla Firefox and Thunderbird | 8.8 | 68.7% |  | 💥 |
+| 810 | P2 | [CVE-2021-42278](../data/cves/2021/CVE-2021-42278.yml) | Microsoft Active Directory Domain Services Privilege Escalation Vulnerability | Microsoft Active Directory | 7.5 | 68.7% | 🔒 | 🛡 |
+| 811 | P2 | [CVE-2017-6077](../data/cves/2017/CVE-2017-6077.yml) | NETGEAR DGN2200 Remote Code Execution Vulnerability | NETGEAR Wireless Router DGN2200 | 9.8 | 68.7% |  | 💥 |
+| 812 | P2 | [CVE-2013-2729](../data/cves/2013/CVE-2013-2729.yml) | Adobe Reader and Acrobat Arbitrary Integer Overflow Vulnerability | Adobe Reader and Acrobat | 9.8 | 68.7% |  | 💥 |
+| 813 | P2 | [CVE-2024-30088](../data/cves/2024/CVE-2024-30088.yml) | Microsoft Windows Kernel TOCTOU Race Condition Vulnerability | Microsoft Windows | 7 | 68.6% | 🔒 | 🧪 |
+| 814 | P3 | [CVE-2020-11023](../data/cves/2020/CVE-2020-11023.yml) | JQuery Cross-Site Scripting (XSS) Vulnerability | JQuery JQuery | 6.1 | 68.6% |  | 💥 |
+| 815 | P2 | [CVE-2015-4495](../data/cves/2015/CVE-2015-4495.yml) | Mozilla Firefox Security Feature Bypass Vulnerability | Mozilla Firefox | 8.8 | 68.6% |  | 💥 |
+| 816 | P3 | [CVE-2021-30657](../data/cves/2021/CVE-2021-30657.yml) | Apple macOS Unspecified Vulnerability | Apple macOS | 5.5 | 68.5% |  | 💥 |
+| 817 | P2 | [CVE-2020-0938](../data/cves/2020/CVE-2020-0938.yml) | Microsoft Windows Adobe Font Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 68.5% |  | 🔬 |
+| 818 | P2 | [CVE-2019-18426](../data/cves/2019/CVE-2019-18426.yml) | WhatsApp Cross-Site Scripting Vulnerability | Meta Platforms WhatsApp | 8.2 | 68.1% |  | 💥 |
+| 819 | P1 | [CVE-2023-28461](../data/cves/2023/CVE-2023-28461.yml) | Array Networks AG and vxAG ArrayOS Missing Authentication for Critical Function Vulnerability | Array Networks AG/vxAG ArrayOS | 9.8 | 68.1% | 🔒 |  |
+| 820 | P2 | [CVE-2026-9198](../data/cves/2026/CVE-2026-9198.yml) | IBM Langflow Code Injection Vulnerability | IBM Langflow | 9.8 | 68.1% |  | 💥 |
+| 821 | P2 | [CVE-2026-90436](../data/cves/2026/CVE-2026-90436.yml) | Apache Axis Unsafe Reflection Vulnerability | Apache Axis | 9.8 | 68.0% |  | 💥 |
+| 822 | P2 | [CVE-2015-8651](../data/cves/2015/CVE-2015-8651.yml) | Adobe Flash Player Integer Overflow Vulnerability | Adobe Flash Player | 8.8 | 67.9% |  |  |
+| 823 | P3 | [CVE-2020-4430](../data/cves/2020/CVE-2020-4430.yml) | IBM Data Risk Manager Directory Traversal Vulnerability | IBM Data Risk Manager | 4.3 | 67.8% |  |  |
+| 824 | P2 | [CVE-2009-0556](../data/cves/2009/CVE-2009-0556.yml) | Microsoft Office PowerPoint Code Injection Vulnerability | Microsoft Office | 8.8 | 67.5% |  |  |
+| 825 | P2 | [CVE-2016-3393](../data/cves/2016/CVE-2016-3393.yml) | Microsoft Windows Graphics Device Interface (GDI) Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 67.2% |  |  |
+| 826 | P2 | [CVE-2025-6205](../data/cves/2025/CVE-2025-6205.yml) | Dassault Systèmes DELMIA Apriso Missing Authorization Vulnerability | Dassault Systèmes DELMIA Apriso | 9.1 | 67.2% |  |  |
+| 827 | P2 | [CVE-2024-43572](../data/cves/2024/CVE-2024-43572.yml) | Microsoft Windows Management Console Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 66.9% |  |  |
+| 828 | P2 | [CVE-2020-3259](../data/cves/2020/CVE-2020-3259.yml) | Cisco ASA and FTD Information Disclosure Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7.5 | 66.9% | 🔒 |  |
+| 829 | P2 | [CVE-2021-44026](../data/cves/2021/CVE-2021-44026.yml) | Roundcube Webmail SQL Injection Vulnerability | Roundcube Roundcube Webmail | 9.8 | 66.7% |  |  |
+| 830 | P2 | [CVE-2026-111560](../data/cves/2026/CVE-2026-111560.yml) | Barracuda Networks Multiple Products OS Command Injection Vulnerability | Barracuda Networks Multiple Products | 8.6 | 66.5% |  |  |
+| 831 | P1 | [CVE-2024-57726](../data/cves/2024/CVE-2024-57726.yml) | SimpleHelp Missing Authorization Vulnerability | SimpleHelp SimpleHelp | 9.9 | 66.4% | 🔒 |  |
+| 832 | P2 | [CVE-2013-0631](../data/cves/2013/CVE-2013-0631.yml) | Adobe ColdFusion Information Disclosure Vulnerability | Adobe ColdFusion | 7.5 | 66.4% |  |  |
+| 833 | P2 | [CVE-2018-4939](../data/cves/2018/CVE-2018-4939.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 66.2% |  |  |
+| 834 | P2 | [CVE-2018-7445](../data/cves/2018/CVE-2018-7445.yml) | MikroTik RouterOS Stack-Based Buffer Overflow Vulnerability | MikroTik RouterOS | 9.8 | 65.8% |  | 💥 |
+| 835 | P2 | [CVE-2013-0629](../data/cves/2013/CVE-2013-0629.yml) | Adobe ColdFusion Directory Traversal Vulnerability | Adobe ColdFusion | 7.5 | 65.8% |  | 💥 |
+| 836 | P2 | [CVE-2020-3580](../data/cves/2020/CVE-2020-3580.yml) | Cisco ASA and FTD Cross-Site Scripting (XSS) Vulnerability | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 6.1 | 65.7% | 🔒 |  |
+| 837 | P2 | [CVE-2025-43300](../data/cves/2025/CVE-2025-43300.yml) | Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability | Apple iOS, iPadOS, and macOS | 10 | 65.6% |  |  |
+| 838 | P2 | [CVE-2015-7645](../data/cves/2015/CVE-2015-7645.yml) | Adobe Flash Player Arbitrary Code Execution Vulnerability | Adobe Flash Player | 7.8 | 65.3% | 🔒 | 💥 |
+| 839 | P2 | [CVE-2023-35081](../data/cves/2023/CVE-2023-35081.yml) | Ivanti Endpoint Manager Mobile (EPMM) Path Traversal Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 7.2 | 65.1% |  |  |
 | 840 | P2 | [CVE-2014-1812](../data/cves/2014/CVE-2014-1812.yml) | Microsoft Windows Group Policy Preferences Password Privilege Escalation Vulnerability | Microsoft Windows | 8.8 | 65.1% | 🔒 | 💥 |
-| 841 | P2 | [CVE-2020-1020](../data/cves/2020/CVE-2020-1020.yml) | Microsoft Windows Adobe Font Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 65.0% |  | 🔬 |
-| 842 | P2 | [CVE-2019-0211](../data/cves/2019/CVE-2019-0211.yml) | Apache HTTP Server Privilege Escalation Vulnerability | Apache HTTP Server | 7.8 | 65.0% |  | 💥 |
-| 843 | P1 | [CVE-2021-27877](../data/cves/2021/CVE-2021-27877.yml) | Veritas Backup Exec Agent Improper Authentication Vulnerability | Veritas Backup Exec Agent | 9.8 | 64.9% | 🔒 | 💥 |
-| 844 | P2 | [CVE-2024-55550](../data/cves/2024/CVE-2024-55550.yml) | Mitel MiCollab Path Traversal Vulnerability | Mitel MiCollab | 2.7 | 64.7% | 🔒 |  |
-| 845 | P2 | [CVE-2021-30551](../data/cves/2021/CVE-2021-30551.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 64.7% |  | 🔬 |
-| 846 | P2 | [CVE-2016-7256](../data/cves/2016/CVE-2016-7256.yml) | Microsoft Windows Open Type Font Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 64.6% |  |  |
-| 847 | P2 | [CVE-2024-57728](../data/cves/2024/CVE-2024-57728.yml) | SimpleHelp Path Traversal Vulnerability | SimpleHelp SimpleHelp | 7.2 | 64.5% | 🔒 |  |
-| 848 | P2 | [CVE-2026-76504](../data/cves/2026/CVE-2026-76504.yml) | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | Cisco Catalyst SD-WAN Manager | 9.8 | 64.0% |  | 💥 |
-| 849 | P2 | [CVE-2023-29552](../data/cves/2023/CVE-2023-29552.yml) | Service Location Protocol (SLP) Denial-of-Service Vulnerability | IETF Service Location Protocol (SLP) | 7.5 | 64.0% |  |  |
-| 850 | P2 | [CVE-2020-15999](../data/cves/2020/CVE-2020-15999.yml) | Google Chrome FreeType Heap Buffer Overflow Vulnerability | Google Chrome FreeType | 9.6 | 63.9% |  | 🔬 |
-| 851 | P3 | [CVE-2020-8195](../data/cves/2020/CVE-2020-8195.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Information Disclosure Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 6.5 | 63.9% |  | 💥🛡 |
-| 852 | P2 | [CVE-2023-4911](../data/cves/2023/CVE-2023-4911.yml) | GNU C Library Buffer Overflow Vulnerability | GNU GNU C Library | 7.8 | 63.8% |  | 💥🧪🛡 |
-| 853 | P3 | [CVE-2023-43770](../data/cves/2023/CVE-2023-43770.yml) | Roundcube Webmail Persistent Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 63.7% |  |  |
-| 854 | P2 | [CVE-2015-4068](../data/cves/2015/CVE-2015-4068.yml) | Arcserve Unified Data Protection (UDP) Directory Traversal Vulnerability | Arcserve Unified Data Protection (UDP) | 9.1 | 63.6% |  |  |
-| 855 | P2 | [CVE-2021-22681](../data/cves/2021/CVE-2021-22681.yml) | Rockwell Multiple Products Insufficient Protected Credentials Vulnerability | Rockwell Multiple Products | 9.8 | 63.6% |  |  |
-| 856 | P2 | [CVE-2023-35081](../data/cves/2023/CVE-2023-35081.yml) | Ivanti Endpoint Manager Mobile (EPMM) Path Traversal Vulnerability | Ivanti Endpoint Manager Mobile (EPMM) | 7.2 | 63.6% |  |  |
-| 857 | P2 | [CVE-2011-0609](../data/cves/2011/CVE-2011-0609.yml) | Adobe Flash Player Unspecified Vulnerability | Adobe Flash Player | 7.8 | 63.5% |  | 💥 |
-| 858 | P3 | [CVE-2019-8394](../data/cves/2019/CVE-2019-8394.yml) | Zoho ManageEngine ServiceDesk Plus (SDP) File Upload Vulnerability | Zoho ManageEngine | 6.5 | 63.3% |  | 💥 |
-| 859 | P2 | [CVE-2021-30632](../data/cves/2021/CVE-2021-30632.yml) | Google Chromium V8 Out-of-Bounds Write Vulnerability | Google Chromium V8 | 8.8 | 63.2% |  | 🔬 |
-| 860 | P3 | [CVE-2025-47813](../data/cves/2025/CVE-2025-47813.yml) | Wing FTP Server Information Disclosure Vulnerability | Wing FTP Server Wing FTP Server | 4.3 | 63.2% |  |  |
-| 861 | P2 | [CVE-2026-83549](../data/cves/2026/CVE-2026-83549.yml) | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | SonicWall SMA1000 Appliances | 7.8 | 63.1% |  | 💥 |
-| 862 | P2 | [CVE-2026-82078](../data/cves/2026/CVE-2026-82078.yml) | PaperCut NG/MF Unsafe Reflection Vulnerability | PaperCut NG/MF | 9.4 | 63.0% |  | 💥🛡 |
-| 863 | P2 | [CVE-2026-133968](../data/cves/2026/CVE-2026-133968.yml) | Project MONAI MONAI Label Path Traversal Vulnerability | Project MONAI MONAI Label | 9.8 | 62.9% |  |  |
-| 864 | P2 | [CVE-2016-0151](../data/cves/2016/CVE-2016-0151.yml) | Microsoft Windows CSRSS Security Feature Bypass Vulnerability | Microsoft Client-Server Run-time Subsystem (CSRSS) | 7.8 | 62.8% | 🔒 | 💥 |
-| 865 | P2 | [CVE-2026-0770](../data/cves/2026/CVE-2026-0770.yml) | Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability | Langflow Langflow | 9.8 | 62.6% |  | 💥 |
-| 866 | P2 | [CVE-2025-53690](../data/cves/2025/CVE-2025-53690.yml) | Sitecore Multiple Products Deserialization of Untrusted Data Vulnerability | Sitecore Multiple Products | 9 | 62.5% |  |  |
-| 867 | P2 | [CVE-2025-58034](../data/cves/2025/CVE-2025-58034.yml) | Fortinet FortiWeb OS Command Injection Vulnerability | Fortinet FortiWeb | 7.2 | 62.5% |  | 💥 |
-| 868 | P2 | [CVE-2021-22991](../data/cves/2021/CVE-2021-22991.yml) | F5 BIG-IP Traffic Management Microkernel Buffer Overflow | F5 BIG-IP Traffic Management Microkernel | 9.8 | 62.4% |  |  |
-| 869 | P3 | [CVE-2025-24054](../data/cves/2025/CVE-2025-24054.yml) | Microsoft Windows NTLM Hash Disclosure Spoofing Vulnerability | Microsoft Windows | 5.4 | 62.3% |  | 💥🧪🛡 |
-| 870 | P2 | [CVE-2020-10181](../data/cves/2020/CVE-2020-10181.yml) | Sumavision EMR Cross-Site Request Forgery (CSRF) Vulnerability | Sumavision Enhanced Multimedia Router (EMR) | 9.8 | 62.2% |  | 💥 |
-| 871 | P2 | [CVE-2024-21338](../data/cves/2024/CVE-2024-21338.yml) | Microsoft Windows Kernel Exposed IOCTL with Insufficient Access Control Vulnerability | Microsoft Windows | 7.8 | 62.2% | 🔒 | 💥 |
-| 872 | P3 | [CVE-2017-0059](../data/cves/2017/CVE-2017-0059.yml) | Microsoft Internet Explorer Information Disclosure Vulnerability | Microsoft Internet Explorer | 4.3 | 62.0% |  | 💥 |
-| 873 | P2 | [CVE-2026-33634](../data/cves/2026/CVE-2026-33634.yml) | Aquasecurity Trivy Embedded Malicious Code Vulnerability | Aquasecurity Trivy | 9.4 | 62.0% |  |  |
-| 874 | P2 | [CVE-2018-4939](../data/cves/2018/CVE-2018-4939.yml) | Adobe ColdFusion Deserialization of Untrusted Data Vulnerability | Adobe ColdFusion | 9.8 | 61.8% |  |  |
-| 875 | P2 | [CVE-2018-8373](../data/cves/2018/CVE-2018-8373.yml) | Microsoft Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer Scripting Engine | 7.5 | 61.8% |  |  |
-| 876 | P2 | [CVE-2024-23113](../data/cves/2024/CVE-2024-23113.yml) | Fortinet Multiple Products Format String Vulnerability | Fortinet Multiple Products | 9.8 | 61.7% |  |  |
-| 877 | P2 | [CVE-2015-7755](../data/cves/2015/CVE-2015-7755.yml) | Juniper ScreenOS Improper Authentication Vulnerability | Juniper ScreenOS | 9.8 | 61.4% |  | 💥 |
-| 878 | P2 | [CVE-2026-21510](../data/cves/2026/CVE-2026-21510.yml) | Microsoft Windows Shell Protection Mechanism Failure Vulnerability | Microsoft Windows | 8.8 | 61.2% |  |  |
-| 879 | P2 | [CVE-2025-58360](../data/cves/2025/CVE-2025-58360.yml) | OSGeo GeoServer Improper Restriction of XML External Entity Reference Vulnerability | OSGeo GeoServer | 9.8 | 61.2% |  | 💥 |
-| 880 | P3 | [CVE-2019-5786](../data/cves/2019/CVE-2019-5786.yml) | Google Chrome Blink Use-After-Free Vulnerability | Google Chrome Blink | 6.5 | 61.1% |  | 💥 |
-| 881 | P2 | [CVE-2026-58644](../data/cves/2026/CVE-2026-58644.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 60.9% |  |  |
-| 882 | P2 | [CVE-2024-21410](../data/cves/2024/CVE-2024-21410.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 9.8 | 60.8% |  |  |
-| 883 | P2 | [CVE-2020-4428](../data/cves/2020/CVE-2020-4428.yml) | IBM Data Risk Manager Remote Code Execution Vulnerability | IBM Data Risk Manager | 9.1 | 60.8% |  | 💥 |
-| 884 | P2 | [CVE-2024-54085](../data/cves/2024/CVE-2024-54085.yml) | AMI MegaRAC SPx Authentication Bypass by Spoofing Vulnerability | AMI MegaRAC SPx | 10 | 60.7% |  |  |
-| 885 | P2 | [CVE-2026-102764](../data/cves/2026/CVE-2026-102764.yml) | BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability | BeyondTrust Remote Support | 9.3 | 60.7% |  | 💥 |
-| 886 | P2 | [CVE-2018-6065](../data/cves/2018/CVE-2018-6065.yml) | Google Chromium V8 Integer Overflow Vulnerability | Google Chromium V8 | 8.8 | 60.3% |  | 💥 |
-| 887 | P2 | [CVE-2025-62593](../data/cves/2025/CVE-2025-62593.yml) | Ray-Project Ray Code Injection Vulnerability | Ray-Project Ray | 9.4 | 60.2% |  |  |
-| 888 | P2 | [CVE-2026-85046](../data/cves/2026/CVE-2026-85046.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 60.0% |  |  |
-| 889 | P2 | [CVE-2020-8655](../data/cves/2020/CVE-2020-8655.yml) | EyesOfNetwork Improper Privilege Management Vulnerability | EyesOfNetwork EyesOfNetwork | 7.8 | 59.9% |  | 💥 |
-| 890 | P2 | [CVE-2014-4148](../data/cves/2014/CVE-2014-4148.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 59.9% |  |  |
-| 891 | P2 | [CVE-2009-0563](../data/cves/2009/CVE-2009-0563.yml) | Microsoft Office Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 59.6% |  |  |
-| 892 | P2 | [CVE-2017-11774](../data/cves/2017/CVE-2017-11774.yml) | Microsoft Office Outlook Security Feature Bypass Vulnerability | Microsoft Office | 7.8 | 59.6% |  |  |
-| 893 | P2 | [CVE-2021-33742](../data/cves/2021/CVE-2021-33742.yml) | Microsoft Windows MSHTML Platform Remote Code Execution Vulnerability | Microsoft Windows | 7.5 | 59.4% |  | 🔬 |
-| 894 | P2 | [CVE-2022-21882](../data/cves/2022/CVE-2022-21882.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 59.2% | 🔒 | 💥🔬 |
-| 895 | P2 | [CVE-2026-2441](../data/cves/2026/CVE-2026-2441.yml) | Google Chromium CSS Use-After-Free Vulnerability | Google Chromium | 8.8 | 59.2% |  | 💥 |
-| 896 | P2 | [CVE-2024-8956](../data/cves/2024/CVE-2024-8956.yml) | PTZOptics PT30X-SDI/NDI Cameras Authentication Bypass Vulnerability | PTZOptics PT30X-SDI/NDI Cameras | 9.1 | 59.1% |  |  |
-| 897 | P2 | [CVE-2023-21608](../data/cves/2023/CVE-2023-21608.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 7.8 | 59.0% |  |  |
-| 898 | P2 | [CVE-2016-7262](../data/cves/2016/CVE-2016-7262.yml) | Microsoft Office Security Feature Bypass Vulnerability | Microsoft Excel | 7.8 | 58.8% |  |  |
-| 899 | P2 | [CVE-2021-25297](../data/cves/2021/CVE-2021-25297.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 58.7% |  | 💥 |
-| 900 | P2 | [CVE-2010-2572](../data/cves/2010/CVE-2010-2572.yml) | Microsoft PowerPoint Buffer Overflow Vulnerability | Microsoft PowerPoint | 7.8 | 58.6% |  |  |
-| 901 | P2 | [CVE-2024-9380](../data/cves/2024/CVE-2024-9380.yml) | Ivanti Cloud Services Appliance (CSA) OS Command Injection Vulnerability | Ivanti Cloud Services Appliance (CSA) | 7.2 | 58.3% |  |  |
-| 902 | P2 | [CVE-2023-32434](../data/cves/2023/CVE-2023-32434.yml) | Apple Multiple Products Integer Overflow Vulnerability | Apple Multiple Products | 7.8 | 58.2% |  |  |
-| 903 | P2 | [CVE-2023-21529](../data/cves/2023/CVE-2023-21529.yml) | Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability | Microsoft Exchange Server | 8.8 | 58.1% | 🔒 |  |
-| 904 | P3 | [CVE-2026-42897](../data/cves/2026/CVE-2026-42897.yml) | Microsoft Exchange Server Cross-Site Scripting Vulnerability | Microsoft Microsoft | 6.1 | 58.0% |  |  |
-| 905 | P2 | [CVE-2023-6549](../data/cves/2023/CVE-2023-6549.yml) | Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability | Citrix NetScaler ADC and NetScaler Gateway | 7.5 | 57.6% |  |  |
-| 906 | P2 | [CVE-2016-7193](../data/cves/2016/CVE-2016-7193.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 57.6% |  |  |
-| 907 | P2 | [CVE-2017-0101](../data/cves/2017/CVE-2017-0101.yml) | Microsoft Windows Transaction Manager Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 57.5% | 🔒 | 💥 |
-| 908 | P2 | [CVE-2020-26919](../data/cves/2020/CVE-2020-26919.yml) | Netgear JGS516PE Devices Missing Function Level Access Control Vulnerability | NETGEAR JGS516PE Devices | 9.8 | 57.5% |  |  |
-| 909 | P2 | [CVE-2022-37055](../data/cves/2022/CVE-2022-37055.yml) | D-Link Routers Buffer Overflow Vulnerability | D-Link Routers | 9.8 | 57.4% |  |  |
-| 910 | P2 | [CVE-2019-1068](../data/cves/2019/CVE-2019-1068.yml) | Microsoft SQL Server Remote Code Execution Vulnerability | Microsoft SQL Server | 8.8 | 57.3% |  |  |
-| 911 | P2 | [CVE-2026-119977](../data/cves/2026/CVE-2026-119977.yml) | WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability | WordPress WordPress Core | 8.1 | 57.1% |  |  |
-| 912 | P2 | [CVE-2025-14611](../data/cves/2025/CVE-2025-14611.yml) | Gladinet CentreStack and Triofox Hard Coded Cryptographic Vulnerability | Gladinet CentreStack and Triofox | 7.1 | 56.2% |  | 💥 |
-| 913 | P2 | [CVE-2015-1701](../data/cves/2015/CVE-2015-1701.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 56.2% | 🔒 | 💥 |
-| 914 | P3 | [CVE-2019-5825](../data/cves/2019/CVE-2019-5825.yml) | Google Chromium V8 Out-of-Bounds Write Vulnerability | Google Chromium V8 | 6.5 | 55.9% |  | 💥 |
-| 915 | P2 | [CVE-2019-11708](../data/cves/2019/CVE-2019-11708.yml) | Mozilla Firefox and Thunderbird Sandbox Escape Vulnerability | Mozilla Firefox and Thunderbird | 10 | 55.9% |  | 💥 |
-| 916 | P2 | [CVE-2020-29557](../data/cves/2020/CVE-2020-29557.yml) | D-Link DIR-825 R1 Devices Buffer Overflow Vulnerability | D-Link DIR-825 R1 Devices | 9.8 | 55.7% |  |  |
-| 917 | P2 | [CVE-2026-61500](../data/cves/2026/CVE-2026-61500.yml) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Rejetto HTTP File Server (HFS) | 9.3 | 55.3% |  |  |
-| 918 | P2 | [CVE-2024-9379](../data/cves/2024/CVE-2024-9379.yml) | Ivanti Cloud Services Appliance (CSA) SQL Injection Vulnerability | Ivanti Cloud Services Appliance (CSA) | 7.2 | 55.2% |  |  |
-| 919 | P1 | [CVE-2022-29499](../data/cves/2022/CVE-2022-29499.yml) | Mitel MiVoice Connect Data Validation Vulnerability | Mitel MiVoice Connect | 9.8 | 55.2% | 🔒 |  |
-| 920 | P2 | [CVE-2018-0125](../data/cves/2018/CVE-2018-0125.yml) | Cisco VPN Routers Remote Code Execution Vulnerability | Cisco VPN Routers | 9.8 | 55.2% |  |  |
-| 921 | P2 | [CVE-2006-1547](../data/cves/2006/CVE-2006-1547.yml) | Apache Struts 1 ActionForm Denial-of-Service Vulnerability | Apache Struts 1 | 7.5 | 54.6% |  |  |
-| 922 | P2 | [CVE-2014-4077](../data/cves/2014/CVE-2014-4077.yml) | Microsoft IME Japanese Privilege Escalation Vulnerability | Microsoft Input Method Editor (IME) Japanese | 7.8 | 54.6% |  |  |
-| 923 | P2 | [CVE-2024-38812](../data/cves/2024/CVE-2024-38812.yml) | VMware vCenter Server Heap-Based Buffer Overflow Vulnerability | VMware vCenter Server | 9.8 | 54.6% |  |  |
-| 924 | P2 | [CVE-2016-0984](../data/cves/2016/CVE-2016-0984.yml) | Adobe Flash Player and AIR Use-After-Free Vulnerability | Adobe Flash Player and AIR | 8.8 | 54.5% |  | 💥 |
-| 925 | P2 | [CVE-2019-0808](../data/cves/2019/CVE-2019-0808.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 54.2% |  | 💥 |
-| 926 | P2 | [CVE-2024-43461](../data/cves/2024/CVE-2024-43461.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 8.8 | 54.2% |  |  |
-| 927 | P2 | [CVE-2020-1054](../data/cves/2020/CVE-2020-1054.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7 | 54.2% |  | 💥 |
-| 928 | P2 | [CVE-2021-31196](../data/cves/2021/CVE-2021-31196.yml) | Microsoft Exchange Server Information Disclosure Vulnerability | Microsoft Exchange Server | 7.2 | 54.1% |  |  |
-| 929 | P2 | [CVE-2020-25079](../data/cves/2020/CVE-2020-25079.yml) | D-Link DCS-2530L and DCS-2670L Command Injection Vulnerability | D-Link DCS-2530L and DCS-2670L Devices | 8.8 | 54.0% |  |  |
-| 930 | P2 | [CVE-2022-21971](../data/cves/2022/CVE-2022-21971.yml) | Microsoft Windows Runtime Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 53.9% |  |  |
-| 931 | P2 | [CVE-2025-32463](../data/cves/2025/CVE-2025-32463.yml) | Sudo Inclusion of Functionality from Untrusted Control Sphere Vulnerability | Sudo Sudo | 7.8 | 53.8% |  | 💥🧪🛡 |
-| 932 | P2 | [CVE-2026-64849](../data/cves/2026/CVE-2026-64849.yml) | MLflow Server-Side Request Forgery Vulnerability | MLflow MLflow | 9.3 | 53.7% |  |  |
-| 933 | P2 | [CVE-2014-0130](../data/cves/2014/CVE-2014-0130.yml) | Ruby on Rails Directory Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 53.7% |  |  |
-| 934 | P2 | [CVE-2026-20045](../data/cves/2026/CVE-2026-20045.yml) | Cisco Unified Communications Products Code Injection Vulnerability | Cisco Unified Communications Manager | 9.8 | 53.6% |  |  |
-| 935 | P1 | [CVE-2021-22941](../data/cves/2021/CVE-2021-22941.yml) | Citrix ShareFile Improper Access Control Vulnerability | Citrix ShareFile | 9.8 | 53.6% | 🔒 |  |
-| 936 | P2 | [CVE-2023-45249](../data/cves/2023/CVE-2023-45249.yml) | Acronis Cyber Infrastructure (ACI) Insecure Default Password Vulnerability | Acronis Cyber Infrastructure (ACI) | 9.8 | 53.5% |  | 💥 |
-| 937 | P2 | [CVE-2023-41064](../data/cves/2023/CVE-2023-41064.yml) | Apple iOS, iPadOS, and macOS ImageIO Buffer Overflow Vulnerability | Apple iOS, iPadOS, and macOS | 7.8 | 53.4% |  |  |
-| 938 | P2 | [CVE-2021-22175](../data/cves/2021/CVE-2021-22175.yml) | GitLab Server-Side Request Forgery (SSRF) Vulnerability | GitLab GitLab | 9.8 | 53.4% |  |  |
-| 939 | P3 | [CVE-2025-48927](../data/cves/2025/CVE-2025-48927.yml) | TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability | TeleMessage TM SGNL | 5.3 | 53.4% |  |  |
-| 940 | P2 | [CVE-2021-28550](../data/cves/2021/CVE-2021-28550.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 8.8 | 53.1% |  |  |
-| 941 | P2 | [CVE-2015-1642](../data/cves/2015/CVE-2015-1642.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 53.1% |  |  |
-| 942 | P2 | [CVE-2019-0541](../data/cves/2019/CVE-2019-0541.yml) | Microsoft MSHTML Remote Code Execution Vulnerability | Microsoft MSHTML | 8.8 | 53.0% |  | 💥 |
-| 943 | P2 | [CVE-2012-2539](../data/cves/2012/CVE-2012-2539.yml) | Microsoft Word Remote Code Execution Vulnerability | Microsoft Word | 7.8 | 53.0% |  |  |
-| 944 | P2 | [CVE-2015-2419](../data/cves/2015/CVE-2015-2419.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 53.0% |  | 💥 |
-| 945 | P2 | [CVE-2010-1428](../data/cves/2010/CVE-2010-1428.yml) | Red Hat JBoss Information Disclosure Vulnerability | Red Hat JBoss | 7.5 | 52.9% | 🔒 | 💥 |
-| 946 | P2 | [CVE-2009-0557](../data/cves/2009/CVE-2009-0557.yml) | Microsoft Office Object Record Corruption Vulnerability | Microsoft Office | 7.8 | 52.8% |  |  |
-| 947 | P2 | [CVE-2019-1367](../data/cves/2019/CVE-2019-1367.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 52.4% | 🔒 | 🔬 |
-| 948 | P2 | [CVE-2019-13272](../data/cves/2019/CVE-2019-13272.yml) | Linux Kernel Improper Privilege Management Vulnerability | Linux Kernel | 7.8 | 52.2% |  | 💥 |
-| 949 | P2 | [CVE-2026-129448](../data/cves/2026/CVE-2026-129448.yml) | Apache Roller Deserialization of Untrusted Data Vulnerability | Apache Roller | 9.8 | 51.8% |  |  |
-| 950 | P2 | [CVE-2021-20023](../data/cves/2021/CVE-2021-20023.yml) | SonicWall Email Security Path Traversal Vulnerability | SonicWall SonicWall Email Security | 4.9 | 51.7% | 🔒 |  |
-| 951 | P2 | [CVE-2025-68645](../data/cves/2025/CVE-2025-68645.yml) | Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 8.8 | 51.4% |  |  |
-| 952 | P2 | [CVE-2009-1537](../data/cves/2009/CVE-2009-1537.yml) | Microsoft DirectX NULL Byte Overwrite Vulnerability | Microsoft DirectX | 8.8 | 51.4% |  |  |
-| 953 | P2 | [CVE-2026-42018](../data/cves/2026/CVE-2026-42018.yml) | JFrog Artifactory Improper Authentication Vulnerability | JFrog Artifactory | 7.5 | 51.3% |  |  |
-| 954 | P2 | [CVE-2023-49897](../data/cves/2023/CVE-2023-49897.yml) | FXC AE1021, AE1021PE OS Command Injection Vulnerability | FXC AE1021, AE1021PE | 8.8 | 51.2% |  |  |
-| 955 | P2 | [CVE-2015-2502](../data/cves/2015/CVE-2015-2502.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 51.0% |  |  |
-| 956 | P2 | [CVE-2024-38094](../data/cves/2024/CVE-2024-38094.yml) | Microsoft SharePoint Deserialization Vulnerability | Microsoft SharePoint | 7.2 | 50.9% | 🔒 |  |
-| 957 | P3 | [CVE-2013-5223](../data/cves/2013/CVE-2013-5223.yml) | D-Link DSL-2760U Gateway Cross-Site Scripting Vulnerability | D-Link DSL-2760U | 5.4 | 50.8% |  | 💥 |
-| 958 | P2 | [CVE-2023-20118](../data/cves/2023/CVE-2023-20118.yml) | Cisco Small Business RV Series Routers Command Injection Vulnerability | Cisco Small Business RV Series Routers | 7.2 | 50.7% |  |  |
-| 959 | P3 | [CVE-2013-7331](../data/cves/2013/CVE-2013-7331.yml) | Microsoft Internet Explorer Information Disclosure Vulnerability | Microsoft Internet Explorer | 6.5 | 50.2% |  | 💥 |
-| 960 | P2 | [CVE-2026-102489](../data/cves/2026/CVE-2026-102489.yml) | Zammad GmbH Zammad Session Fixation Vulnerability | Zammad GmbH Zammad | 9.4 | 49.9% |  |  |
-| 961 | P2 | [CVE-2026-49869](../data/cves/2026/CVE-2026-49869.yml) | Kestra OSS OS Command Injection Vulnerability | Kestra Kestra OSS | 10 | 49.7% |  |  |
-| 962 | P2 | [CVE-2019-13720](../data/cves/2019/CVE-2019-13720.yml) | Google Chrome WebAudio Use-After-Free Vulnerability | Google Chrome WebAudio | 8.8 | 49.4% |  | 💥🔬 |
-| 963 | P3 | [CVE-2021-22017](../data/cves/2021/CVE-2021-22017.yml) | VMware vCenter Server Improper Access Control | VMware vCenter Server | 5.3 | 49.2% |  |  |
-| 964 | P2 | [CVE-2021-3493](../data/cves/2021/CVE-2021-3493.yml) | Linux Kernel Privilege Escalation Vulnerability | Linux Kernel | 7.8 | 49.2% |  | 💥 |
-| 965 | P2 | [CVE-2015-1671](../data/cves/2015/CVE-2015-1671.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 49.1% |  |  |
-| 966 | P2 | [CVE-2011-1889](../data/cves/2011/CVE-2011-1889.yml) | Microsoft Forefront TMG Remote Code Execution Vulnerability | Microsoft Forefront Threat Management Gateway (TMG) | 9.8 | 49.0% |  |  |
-| 967 | P2 | [CVE-2023-5217](../data/cves/2023/CVE-2023-5217.yml) | Google Chromium libvpx Heap Buffer Overflow Vulnerability | Google Chromium libvpx | 8.8 | 49.0% |  |  |
-| 968 | P2 | [CVE-2014-4404](../data/cves/2014/CVE-2014-4404.yml) | Apple OS X Heap-Based Buffer Overflow Vulnerability | Apple OS X | 7.8 | 48.9% |  | 💥 |
-| 969 | P3 | [CVE-2023-37580](../data/cves/2023/CVE-2023-37580.yml) | Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 6.1 | 48.9% |  |  |
-| 970 | P2 | [CVE-2023-28252](../data/cves/2023/CVE-2023-28252.yml) | Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 48.9% | 🔒 | 💥🧪🔬 |
-| 971 | P2 | [CVE-2019-15752](../data/cves/2019/CVE-2019-15752.yml) | Docker Desktop Community Edition Privilege Escalation Vulnerability | Docker Desktop Community Edition | 7.8 | 48.8% |  | 💥 |
-| 972 | P1 | [CVE-2023-48365](../data/cves/2023/CVE-2023-48365.yml) | Qlik Sense HTTP Tunneling Vulnerability | Qlik Sense | 9.9 | 48.6% | 🔒 |  |
-| 973 | P2 | [CVE-2022-23227](../data/cves/2022/CVE-2022-23227.yml) | NUUO NVRmini2 Devices Missing Authentication Vulnerability | NUUO NVRmini2 Devices | 9.8 | 48.5% |  |  |
-| 974 | P2 | [CVE-2026-104286](../data/cves/2026/CVE-2026-104286.yml) | Fortinet FortiMail Path Traversal Vulnerability | Fortinet FortiMail | 9.8 | 48.4% |  |  |
-| 975 | P2 | [CVE-2026-18577](../data/cves/2026/CVE-2026-18577.yml) | N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability | N-able N-central | 8.2 | 48.4% |  |  |
-| 976 | P2 | [CVE-2020-16009](../data/cves/2020/CVE-2020-16009.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 48.3% |  | 🔬 |
-| 977 | P2 | [CVE-2016-1646](../data/cves/2016/CVE-2016-1646.yml) | Google Chromium V8 Out-of-Bounds Read Vulnerability | Google Chromium V8 | 8.8 | 48.1% |  |  |
-| 978 | P2 | [CVE-2006-2492](../data/cves/2006/CVE-2006-2492.yml) | Microsoft Word Malformed Object Pointer Vulnerability | Microsoft Word | 8.8 | 48.1% |  |  |
-| 979 | P3 | [CVE-2021-26829](../data/cves/2021/CVE-2021-26829.yml) | OpenPLC ScadaBR Cross-site Scripting Vulnerability | OpenPLC ScadaBR | 5.4 | 47.8% |  |  |
-| 980 | P2 | [CVE-2013-2094](../data/cves/2013/CVE-2013-2094.yml) | Linux Kernel Privilege Escalation Vulnerability | Linux Kernel | 8.4 | 47.7% |  | 💥 |
-| 981 | P2 | [CVE-2021-40407](../data/cves/2021/CVE-2021-40407.yml) | Reolink RLC-410W IP Camera OS Command Injection Vulnerability | Reolink RLC-410W IP Camera | 7.2 | 47.6% |  |  |
-| 982 | P3 | [CVE-2020-8196](../data/cves/2020/CVE-2020-8196.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Information Disclosure Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4.3 | 47.6% |  | 💥🛡 |
-| 983 | P2 | [CVE-2014-4123](../data/cves/2014/CVE-2014-4123.yml) | Microsoft Internet Explorer Privilege Escalation Vulnerability | Microsoft Internet Explorer | 8.8 | 47.1% |  |  |
-| 984 | P2 | [CVE-2024-43573](../data/cves/2024/CVE-2024-43573.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 8.1 | 46.4% |  |  |
-| 985 | P2 | [CVE-2019-17026](../data/cves/2019/CVE-2019-17026.yml) | Mozilla Firefox And Thunderbird Type Confusion Vulnerability | Mozilla Firefox and Thunderbird | 8.8 | 46.3% |  | 💥🔬 |
-| 986 | P1 | [CVE-2021-27104](../data/cves/2021/CVE-2021-27104.yml) | Accellion FTA OS Command Injection Vulnerability | Accellion FTA | 9.8 | 46.2% | 🔒 |  |
-| 987 | P1 | [CVE-2026-12569](../data/cves/2026/CVE-2026-12569.yml) | PTC Windchill and FlexPLM Improper Input Validation Vulnerability | PTC Windchill and FlexPLM | 9.3 | 46.0% | 🔒 |  |
-| 988 | P2 | [CVE-2023-49105](../data/cves/2023/CVE-2023-49105.yml) | ownCloud Improper Authentication Vulnerability | ownCloud ownCloud | 9.8 | 46.0% |  |  |
-| 989 | P2 | [CVE-2025-0411](../data/cves/2025/CVE-2025-0411.yml) | 7-Zip Mark of the Web Bypass Vulnerability | 7-Zip 7-Zip | 7 | 46.0% |  |  |
-| 990 | P2 | [CVE-2017-6862](../data/cves/2017/CVE-2017-6862.yml) | NETGEAR Multiple Devices Buffer Overflow Vulnerability | NETGEAR Multiple Devices | 9.8 | 45.7% |  |  |
-| 991 | P1 | [CVE-2020-12812](../data/cves/2020/CVE-2020-12812.yml) | Fortinet FortiOS SSL VPN Improper Authentication Vulnerability | Fortinet FortiOS | 9.8 | 45.4% | 🔒 |  |
-| 992 | P2 | [CVE-2019-0803](../data/cves/2019/CVE-2019-0803.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 45.2% | 🔒 | 💥 |
-| 993 | P2 | [CVE-2024-29988](../data/cves/2024/CVE-2024-29988.yml) | Microsoft SmartScreen Prompt Security Feature Bypass Vulnerability | Microsoft SmartScreen Prompt | 8.8 | 45.2% |  |  |
-| 994 | P2 | [CVE-2017-6737](../data/cves/2017/CVE-2017-6737.yml) | Cisco IOS and IOS XE Software SNMP Remote Code Execution Vulnerability | Cisco IOS and IOS XE Software | 8.8 | 45.0% |  |  |
-| 995 | P2 | [CVE-2014-9163](../data/cves/2014/CVE-2014-9163.yml) | Adobe Flash Player Stack-Based Buffer Overflow Vulnerability | Adobe Flash Player | 7.8 | 44.9% |  |  |
-| 996 | P2 | [CVE-2015-2425](../data/cves/2015/CVE-2015-2425.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 44.7% |  |  |
-| 997 | P1 | [CVE-2019-7193](../data/cves/2019/CVE-2019-7193.yml) | QNAP QTS Improper Input Validation Vulnerability | QNAP QTS | 9.8 | 44.7% | 🔒 | 💥 |
-| 998 | P3 | [CVE-2013-3900](../data/cves/2013/CVE-2013-3900.yml) | Microsoft WinVerifyTrust function Remote Code Execution | Microsoft WinVerifyTrust function | 5.5 | 44.6% |  |  |
-| 999 | P2 | [CVE-2023-36874](../data/cves/2023/CVE-2023-36874.yml) | Microsoft Windows Error Reporting Service Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 44.4% |  | 💥🛡 |
-| 1000 | P2 | [CVE-2025-9377](../data/cves/2025/CVE-2025-9377.yml) | TP-Link Archer C7(EU) and TL-WR841N/ND(MS) OS Command Injection Vulnerability | TP-Link Multiple Routers | 8.6 | 44.3% |  |  |
+| 841 | P1 | [CVE-2021-27877](../data/cves/2021/CVE-2021-27877.yml) | Veritas Backup Exec Agent Improper Authentication Vulnerability | Veritas Backup Exec Agent | 9.8 | 64.9% | 🔒 | 💥 |
+| 842 | P2 | [CVE-2026-55255](../data/cves/2026/CVE-2026-55255.yml) | Langflow Authorization Bypass Through User-Controlled Key Vulnerability | Langflow Langflow | 8.4 | 64.8% |  |  |
+| 843 | P2 | [CVE-2024-55550](../data/cves/2024/CVE-2024-55550.yml) | Mitel MiCollab Path Traversal Vulnerability | Mitel MiCollab | 2.7 | 64.7% | 🔒 |  |
+| 844 | P2 | [CVE-2016-7256](../data/cves/2016/CVE-2016-7256.yml) | Microsoft Windows Open Type Font Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 64.6% |  |  |
+| 845 | P2 | [CVE-2024-57728](../data/cves/2024/CVE-2024-57728.yml) | SimpleHelp Path Traversal Vulnerability | SimpleHelp SimpleHelp | 7.2 | 64.5% | 🔒 |  |
+| 846 | P2 | [CVE-2023-29552](../data/cves/2023/CVE-2023-29552.yml) | Service Location Protocol (SLP) Denial-of-Service Vulnerability | IETF Service Location Protocol (SLP) | 7.5 | 64.0% |  |  |
+| 847 | P3 | [CVE-2020-8195](../data/cves/2020/CVE-2020-8195.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Information Disclosure Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 6.5 | 63.9% |  | 💥🛡 |
+| 848 | P2 | [CVE-2015-4068](../data/cves/2015/CVE-2015-4068.yml) | Arcserve Unified Data Protection (UDP) Directory Traversal Vulnerability | Arcserve Unified Data Protection (UDP) | 9.1 | 63.6% |  |  |
+| 849 | P2 | [CVE-2021-22681](../data/cves/2021/CVE-2021-22681.yml) | Rockwell Multiple Products Insufficient Protected Credentials Vulnerability | Rockwell Multiple Products | 9.8 | 63.6% |  |  |
+| 850 | P2 | [CVE-2011-0609](../data/cves/2011/CVE-2011-0609.yml) | Adobe Flash Player Unspecified Vulnerability | Adobe Flash Player | 7.8 | 63.5% |  | 💥 |
+| 851 | P2 | [CVE-2021-36934](../data/cves/2021/CVE-2021-36934.yml) | Microsoft Windows SAM Local Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 63.5% |  | 💥🛡 |
+| 852 | P2 | [CVE-2019-0211](../data/cves/2019/CVE-2019-0211.yml) | Apache HTTP Server Privilege Escalation Vulnerability | Apache HTTP Server | 7.8 | 63.3% |  | 💥 |
+| 853 | P3 | [CVE-2019-8394](../data/cves/2019/CVE-2019-8394.yml) | Zoho ManageEngine ServiceDesk Plus (SDP) File Upload Vulnerability | Zoho ManageEngine | 6.5 | 63.3% |  | 💥 |
+| 854 | P3 | [CVE-2025-47813](../data/cves/2025/CVE-2025-47813.yml) | Wing FTP Server Information Disclosure Vulnerability | Wing FTP Server Wing FTP Server | 4.3 | 63.2% |  |  |
+| 855 | P2 | [CVE-2026-83549](../data/cves/2026/CVE-2026-83549.yml) | SonicWall SMA1000 Appliances OS Command Injection Vulnerability | SonicWall SMA1000 Appliances | 7.8 | 63.1% |  | 💥 |
+| 856 | P2 | [CVE-2026-82078](../data/cves/2026/CVE-2026-82078.yml) | PaperCut NG/MF Unsafe Reflection Vulnerability | PaperCut NG/MF | 9.4 | 63.0% |  | 💥🛡 |
+| 857 | P2 | [CVE-2016-0151](../data/cves/2016/CVE-2016-0151.yml) | Microsoft Windows CSRSS Security Feature Bypass Vulnerability | Microsoft Client-Server Run-time Subsystem (CSRSS) | 7.8 | 62.8% | 🔒 | 💥 |
+| 858 | P2 | [CVE-2026-0770](../data/cves/2026/CVE-2026-0770.yml) | Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability | Langflow Langflow | 9.8 | 62.6% |  | 💥 |
+| 859 | P2 | [CVE-2025-53690](../data/cves/2025/CVE-2025-53690.yml) | Sitecore Multiple Products Deserialization of Untrusted Data Vulnerability | Sitecore Multiple Products | 9 | 62.5% |  |  |
+| 860 | P2 | [CVE-2025-58034](../data/cves/2025/CVE-2025-58034.yml) | Fortinet FortiWeb OS Command Injection Vulnerability | Fortinet FortiWeb | 7.2 | 62.5% |  | 💥 |
+| 861 | P2 | [CVE-2021-22991](../data/cves/2021/CVE-2021-22991.yml) | F5 BIG-IP Traffic Management Microkernel Buffer Overflow | F5 BIG-IP Traffic Management Microkernel | 9.8 | 62.4% |  |  |
+| 862 | P2 | [CVE-2020-10181](../data/cves/2020/CVE-2020-10181.yml) | Sumavision EMR Cross-Site Request Forgery (CSRF) Vulnerability | Sumavision Enhanced Multimedia Router (EMR) | 9.8 | 62.2% |  | 💥 |
+| 863 | P2 | [CVE-2024-21338](../data/cves/2024/CVE-2024-21338.yml) | Microsoft Windows Kernel Exposed IOCTL with Insufficient Access Control Vulnerability | Microsoft Windows | 7.8 | 62.2% | 🔒 | 💥 |
+| 864 | P3 | [CVE-2023-43770](../data/cves/2023/CVE-2023-43770.yml) | Roundcube Webmail Persistent Cross-Site Scripting (XSS) Vulnerability | Roundcube Webmail | 6.1 | 62.2% |  |  |
+| 865 | P2 | [CVE-2021-36942](../data/cves/2021/CVE-2021-36942.yml) | Microsoft Windows Local Security Authority (LSA) Spoofing Vulnerability | Microsoft Windows | 7.5 | 62.0% | 🔒 | 💥🛡 |
+| 866 | P3 | [CVE-2017-0059](../data/cves/2017/CVE-2017-0059.yml) | Microsoft Internet Explorer Information Disclosure Vulnerability | Microsoft Internet Explorer | 4.3 | 62.0% |  | 💥 |
+| 867 | P2 | [CVE-2026-33634](../data/cves/2026/CVE-2026-33634.yml) | Aquasecurity Trivy Embedded Malicious Code Vulnerability | Aquasecurity Trivy | 9.4 | 62.0% |  |  |
+| 868 | P2 | [CVE-2018-8373](../data/cves/2018/CVE-2018-8373.yml) | Microsoft Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer Scripting Engine | 7.5 | 61.8% |  |  |
+| 869 | P2 | [CVE-2024-23113](../data/cves/2024/CVE-2024-23113.yml) | Fortinet Multiple Products Format String Vulnerability | Fortinet Multiple Products | 9.8 | 61.7% |  |  |
+| 870 | P2 | [CVE-2015-7755](../data/cves/2015/CVE-2015-7755.yml) | Juniper ScreenOS Improper Authentication Vulnerability | Juniper ScreenOS | 9.8 | 61.4% |  | 💥 |
+| 871 | P2 | [CVE-2026-21510](../data/cves/2026/CVE-2026-21510.yml) | Microsoft Windows Shell Protection Mechanism Failure Vulnerability | Microsoft Windows | 8.8 | 61.2% |  |  |
+| 872 | P2 | [CVE-2025-2776](../data/cves/2025/CVE-2025-2776.yml) | SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability | SysAid SysAid On-Prem | 9.8 | 61.0% |  |  |
+| 873 | P2 | [CVE-2026-58644](../data/cves/2026/CVE-2026-58644.yml) | Microsoft SharePoint Deserialization of Untrusted Data Vulnerability | Microsoft SharePoint | 9.8 | 60.9% |  |  |
+| 874 | P2 | [CVE-2024-21410](../data/cves/2024/CVE-2024-21410.yml) | Microsoft Exchange Server Privilege Escalation Vulnerability | Microsoft Exchange Server | 9.8 | 60.8% |  |  |
+| 875 | P2 | [CVE-2020-4428](../data/cves/2020/CVE-2020-4428.yml) | IBM Data Risk Manager Remote Code Execution Vulnerability | IBM Data Risk Manager | 9.1 | 60.8% |  | 💥 |
+| 876 | P2 | [CVE-2026-76504](../data/cves/2026/CVE-2026-76504.yml) | Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability | Cisco Catalyst SD-WAN Manager | 9.8 | 60.8% |  | 💥 |
+| 877 | P2 | [CVE-2024-54085](../data/cves/2024/CVE-2024-54085.yml) | AMI MegaRAC SPx Authentication Bypass by Spoofing Vulnerability | AMI MegaRAC SPx | 10 | 60.7% |  |  |
+| 878 | P2 | [CVE-2026-102764](../data/cves/2026/CVE-2026-102764.yml) | BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability | BeyondTrust Remote Support | 9.3 | 60.7% |  | 💥 |
+| 879 | P2 | [CVE-2025-62593](../data/cves/2025/CVE-2025-62593.yml) | Ray-Project Ray Code Injection Vulnerability | Ray-Project Ray | 9.4 | 60.2% |  |  |
+| 880 | P2 | [CVE-2020-8655](../data/cves/2020/CVE-2020-8655.yml) | EyesOfNetwork Improper Privilege Management Vulnerability | EyesOfNetwork EyesOfNetwork | 7.8 | 59.9% |  | 💥 |
+| 881 | P2 | [CVE-2017-11774](../data/cves/2017/CVE-2017-11774.yml) | Microsoft Office Outlook Security Feature Bypass Vulnerability | Microsoft Office | 7.8 | 59.9% |  |  |
+| 882 | P2 | [CVE-2014-4148](../data/cves/2014/CVE-2014-4148.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 59.9% |  |  |
+| 883 | P2 | [CVE-2009-0563](../data/cves/2009/CVE-2009-0563.yml) | Microsoft Office Buffer Overflow Vulnerability | Microsoft Office | 7.8 | 59.6% |  |  |
+| 884 | P2 | [CVE-2021-33742](../data/cves/2021/CVE-2021-33742.yml) | Microsoft Windows MSHTML Platform Remote Code Execution Vulnerability | Microsoft Windows | 7.5 | 59.4% |  | 🔬 |
+| 885 | P2 | [CVE-2024-8956](../data/cves/2024/CVE-2024-8956.yml) | PTZOptics PT30X-SDI/NDI Cameras Authentication Bypass Vulnerability | PTZOptics PT30X-SDI/NDI Cameras | 9.1 | 59.1% |  |  |
+| 886 | P2 | [CVE-2023-21608](../data/cves/2023/CVE-2023-21608.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 7.8 | 59.0% |  |  |
+| 887 | P3 | [CVE-2025-24054](../data/cves/2025/CVE-2025-24054.yml) | Microsoft Windows NTLM Hash Disclosure Spoofing Vulnerability | Microsoft Windows | 5.4 | 58.9% |  | 💥🧪🛡 |
+| 888 | P2 | [CVE-2016-7262](../data/cves/2016/CVE-2016-7262.yml) | Microsoft Office Security Feature Bypass Vulnerability | Microsoft Excel | 7.8 | 58.8% |  |  |
+| 889 | P2 | [CVE-2021-25297](../data/cves/2021/CVE-2021-25297.yml) | Nagios XI OS Command Injection | Nagios Nagios XI | 8.8 | 58.7% |  | 💥 |
+| 890 | P2 | [CVE-2010-2572](../data/cves/2010/CVE-2010-2572.yml) | Microsoft PowerPoint Buffer Overflow Vulnerability | Microsoft PowerPoint | 7.8 | 58.6% |  |  |
+| 891 | P2 | [CVE-2021-21220](../data/cves/2021/CVE-2021-21220.yml) | Google Chromium V8 Improper Input Validation Vulnerability | Google Chromium V8 | 8.8 | 58.4% |  | 💥 |
+| 892 | P2 | [CVE-2023-4911](../data/cves/2023/CVE-2023-4911.yml) | GNU C Library Buffer Overflow Vulnerability | GNU GNU C Library | 7.8 | 58.4% |  | 💥🧪🛡 |
+| 893 | P2 | [CVE-2024-9380](../data/cves/2024/CVE-2024-9380.yml) | Ivanti Cloud Services Appliance (CSA) OS Command Injection Vulnerability | Ivanti Cloud Services Appliance (CSA) | 7.2 | 58.3% |  |  |
+| 894 | P2 | [CVE-2025-58360](../data/cves/2025/CVE-2025-58360.yml) | OSGeo GeoServer Improper Restriction of XML External Entity Reference Vulnerability | OSGeo GeoServer | 9.8 | 58.3% |  | 💥 |
+| 895 | P2 | [CVE-2023-32434](../data/cves/2023/CVE-2023-32434.yml) | Apple Multiple Products Integer Overflow Vulnerability | Apple Multiple Products | 7.8 | 58.2% |  |  |
+| 896 | P2 | [CVE-2023-21529](../data/cves/2023/CVE-2023-21529.yml) | Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability | Microsoft Exchange Server | 8.8 | 58.1% | 🔒 |  |
+| 897 | P2 | [CVE-2021-30632](../data/cves/2021/CVE-2021-30632.yml) | Google Chromium V8 Out-of-Bounds Write Vulnerability | Google Chromium V8 | 8.8 | 57.7% |  | 🔬 |
+| 898 | P2 | [CVE-2016-7193](../data/cves/2016/CVE-2016-7193.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 57.6% |  |  |
+| 899 | P2 | [CVE-2017-0101](../data/cves/2017/CVE-2017-0101.yml) | Microsoft Windows Transaction Manager Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 57.5% | 🔒 | 💥 |
+| 900 | P2 | [CVE-2020-26919](../data/cves/2020/CVE-2020-26919.yml) | Netgear JGS516PE Devices Missing Function Level Access Control Vulnerability | NETGEAR JGS516PE Devices | 9.8 | 57.5% |  |  |
+| 901 | P2 | [CVE-2022-37055](../data/cves/2022/CVE-2022-37055.yml) | D-Link Routers Buffer Overflow Vulnerability | D-Link Routers | 9.8 | 57.4% |  |  |
+| 902 | P2 | [CVE-2019-1068](../data/cves/2019/CVE-2019-1068.yml) | Microsoft SQL Server Remote Code Execution Vulnerability | Microsoft SQL Server | 8.8 | 57.3% |  |  |
+| 903 | P2 | [CVE-2025-14611](../data/cves/2025/CVE-2025-14611.yml) | Gladinet CentreStack and Triofox Hard Coded Cryptographic Vulnerability | Gladinet CentreStack and Triofox | 7.1 | 56.2% |  | 💥 |
+| 904 | P2 | [CVE-2015-1701](../data/cves/2015/CVE-2015-1701.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 56.2% | 🔒 | 💥 |
+| 905 | P2 | [CVE-2019-11708](../data/cves/2019/CVE-2019-11708.yml) | Mozilla Firefox and Thunderbird Sandbox Escape Vulnerability | Mozilla Firefox and Thunderbird | 10 | 55.9% |  | 💥 |
+| 906 | P2 | [CVE-2020-29557](../data/cves/2020/CVE-2020-29557.yml) | D-Link DIR-825 R1 Devices Buffer Overflow Vulnerability | D-Link DIR-825 R1 Devices | 9.8 | 55.7% |  |  |
+| 907 | P2 | [CVE-2022-21882](../data/cves/2022/CVE-2022-21882.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 55.7% | 🔒 | 💥🔬 |
+| 908 | P2 | [CVE-2026-85046](../data/cves/2026/CVE-2026-85046.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 55.7% |  |  |
+| 909 | P2 | [CVE-2026-105519](../data/cves/2026/CVE-2026-105519.yml) | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Microsoft Windows | — | 55.5% |  |  |
+| 910 | P2 | [CVE-2026-136716](../data/cves/2026/CVE-2026-136716.yml) | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Drupal Core | 9.8 | 55.3% |  |  |
+| 911 | P2 | [CVE-2024-9379](../data/cves/2024/CVE-2024-9379.yml) | Ivanti Cloud Services Appliance (CSA) SQL Injection Vulnerability | Ivanti Cloud Services Appliance (CSA) | 7.2 | 55.2% |  |  |
+| 912 | P1 | [CVE-2022-29499](../data/cves/2022/CVE-2022-29499.yml) | Mitel MiVoice Connect Data Validation Vulnerability | Mitel MiVoice Connect | 9.8 | 55.2% | 🔒 |  |
+| 913 | P2 | [CVE-2018-0125](../data/cves/2018/CVE-2018-0125.yml) | Cisco VPN Routers Remote Code Execution Vulnerability | Cisco VPN Routers | 9.8 | 55.2% |  |  |
+| 914 | P2 | [CVE-2006-1547](../data/cves/2006/CVE-2006-1547.yml) | Apache Struts 1 ActionForm Denial-of-Service Vulnerability | Apache Struts 1 | 7.5 | 54.6% |  |  |
+| 915 | P2 | [CVE-2016-0984](../data/cves/2016/CVE-2016-0984.yml) | Adobe Flash Player and AIR Use-After-Free Vulnerability | Adobe Flash Player and AIR | 8.8 | 54.5% |  | 💥 |
+| 916 | P2 | [CVE-2010-1428](../data/cves/2010/CVE-2010-1428.yml) | Red Hat JBoss Information Disclosure Vulnerability | Red Hat JBoss | 7.5 | 54.5% | 🔒 | 💥 |
+| 917 | P2 | [CVE-2019-0808](../data/cves/2019/CVE-2019-0808.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 54.2% |  | 💥 |
+| 918 | P2 | [CVE-2024-43461](../data/cves/2024/CVE-2024-43461.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 8.8 | 54.2% |  |  |
+| 919 | P2 | [CVE-2020-1054](../data/cves/2020/CVE-2020-1054.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7 | 54.2% |  | 💥 |
+| 920 | P2 | [CVE-2020-25079](../data/cves/2020/CVE-2020-25079.yml) | D-Link DCS-2530L and DCS-2670L Command Injection Vulnerability | D-Link DCS-2530L and DCS-2670L Devices | 8.8 | 54.0% |  |  |
+| 921 | P2 | [CVE-2022-21971](../data/cves/2022/CVE-2022-21971.yml) | Microsoft Windows Runtime Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 53.9% |  |  |
+| 922 | P2 | [CVE-2026-20045](../data/cves/2026/CVE-2026-20045.yml) | Cisco Unified Communications Products Code Injection Vulnerability | Cisco Unified Communications Manager | 9.8 | 53.6% |  |  |
+| 923 | P2 | [CVE-2026-2441](../data/cves/2026/CVE-2026-2441.yml) | Google Chromium CSS Use-After-Free Vulnerability | Google Chromium | 8.8 | 53.6% |  | 💥 |
+| 924 | P1 | [CVE-2021-22941](../data/cves/2021/CVE-2021-22941.yml) | Citrix ShareFile Improper Access Control Vulnerability | Citrix ShareFile | 9.8 | 53.6% | 🔒 |  |
+| 925 | P2 | [CVE-2023-45249](../data/cves/2023/CVE-2023-45249.yml) | Acronis Cyber Infrastructure (ACI) Insecure Default Password Vulnerability | Acronis Cyber Infrastructure (ACI) | 9.8 | 53.5% |  | 💥 |
+| 926 | P2 | [CVE-2014-4077](../data/cves/2014/CVE-2014-4077.yml) | Microsoft IME Japanese Privilege Escalation Vulnerability | Microsoft Input Method Editor (IME) Japanese | 7.8 | 53.4% |  |  |
+| 927 | P3 | [CVE-2025-48927](../data/cves/2025/CVE-2025-48927.yml) | TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability | TeleMessage TM SGNL | 5.3 | 53.4% |  |  |
+| 928 | P2 | [CVE-2026-61500](../data/cves/2026/CVE-2026-61500.yml) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | Rejetto HTTP File Server (HFS) | 9.3 | 53.2% |  |  |
+| 929 | P2 | [CVE-2020-1020](../data/cves/2020/CVE-2020-1020.yml) | Microsoft Windows Adobe Font Manager Library Remote Code Execution Vulnerability | Microsoft Windows | 8.8 | 53.2% |  | 🔬 |
+| 930 | P2 | [CVE-2021-28550](../data/cves/2021/CVE-2021-28550.yml) | Adobe Acrobat and Reader Use-After-Free Vulnerability | Adobe Acrobat and Reader | 8.8 | 53.1% |  |  |
+| 931 | P2 | [CVE-2015-1642](../data/cves/2015/CVE-2015-1642.yml) | Microsoft Office Memory Corruption Vulnerability | Microsoft Office | 7.8 | 53.1% |  |  |
+| 932 | P2 | [CVE-2019-0541](../data/cves/2019/CVE-2019-0541.yml) | Microsoft MSHTML Remote Code Execution Vulnerability | Microsoft MSHTML | 8.8 | 53.0% |  | 💥 |
+| 933 | P2 | [CVE-2012-2539](../data/cves/2012/CVE-2012-2539.yml) | Microsoft Word Remote Code Execution Vulnerability | Microsoft Word | 7.8 | 53.0% |  |  |
+| 934 | P2 | [CVE-2015-2419](../data/cves/2015/CVE-2015-2419.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 53.0% |  | 💥 |
+| 935 | P2 | [CVE-2009-0557](../data/cves/2009/CVE-2009-0557.yml) | Microsoft Office Object Record Corruption Vulnerability | Microsoft Office | 7.8 | 52.8% |  |  |
+| 936 | P2 | [CVE-2016-4657](../data/cves/2016/CVE-2016-4657.yml) | Apple iOS Webkit Memory Corruption Vulnerability | Apple iOS | 8.8 | 52.8% |  | 💥 |
+| 937 | P2 | [CVE-2019-1367](../data/cves/2019/CVE-2019-1367.yml) | Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability | Microsoft Internet Explorer | 7.5 | 52.4% | 🔒 | 🔬 |
+| 938 | P2 | [CVE-2023-6549](../data/cves/2023/CVE-2023-6549.yml) | Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability | Citrix NetScaler ADC and NetScaler Gateway | 7.5 | 52.0% |  |  |
+| 939 | P2 | [CVE-2019-13272](../data/cves/2019/CVE-2019-13272.yml) | Linux Kernel Improper Privilege Management Vulnerability | Linux Kernel | 7.8 | 52.0% |  | 💥 |
+| 940 | P2 | [CVE-2026-129448](../data/cves/2026/CVE-2026-129448.yml) | Apache Roller Deserialization of Untrusted Data Vulnerability | Apache Roller | 9.8 | 51.8% |  |  |
+| 941 | P2 | [CVE-2021-20023](../data/cves/2021/CVE-2021-20023.yml) | SonicWall Email Security Path Traversal Vulnerability | SonicWall SonicWall Email Security | 4.9 | 51.7% | 🔒 |  |
+| 942 | P2 | [CVE-2009-1537](../data/cves/2009/CVE-2009-1537.yml) | Microsoft DirectX NULL Byte Overwrite Vulnerability | Microsoft DirectX | 8.8 | 51.4% |  |  |
+| 943 | P2 | [CVE-2023-49897](../data/cves/2023/CVE-2023-49897.yml) | FXC AE1021, AE1021PE OS Command Injection Vulnerability | FXC AE1021, AE1021PE | 8.8 | 51.2% |  |  |
+| 944 | P2 | [CVE-2015-2502](../data/cves/2015/CVE-2015-2502.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 51.0% |  |  |
+| 945 | P2 | [CVE-2024-38094](../data/cves/2024/CVE-2024-38094.yml) | Microsoft SharePoint Deserialization Vulnerability | Microsoft SharePoint | 7.2 | 50.9% | 🔒 |  |
+| 946 | P3 | [CVE-2013-5223](../data/cves/2013/CVE-2013-5223.yml) | D-Link DSL-2760U Gateway Cross-Site Scripting Vulnerability | D-Link DSL-2760U | 5.4 | 50.8% |  | 💥 |
+| 947 | P2 | [CVE-2023-20118](../data/cves/2023/CVE-2023-20118.yml) | Cisco Small Business RV Series Routers Command Injection Vulnerability | Cisco Small Business RV Series Routers | 7.2 | 50.7% |  |  |
+| 948 | P2 | [CVE-2021-30551](../data/cves/2021/CVE-2021-30551.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 50.5% |  | 🔬 |
+| 949 | P3 | [CVE-2013-7331](../data/cves/2013/CVE-2013-7331.yml) | Microsoft Internet Explorer Information Disclosure Vulnerability | Microsoft Internet Explorer | 6.5 | 50.2% |  | 💥 |
+| 950 | P3 | [CVE-2019-5825](../data/cves/2019/CVE-2019-5825.yml) | Google Chromium V8 Out-of-Bounds Write Vulnerability | Google Chromium V8 | 6.5 | 50.0% |  | 💥 |
+| 951 | P2 | [CVE-2026-102489](../data/cves/2026/CVE-2026-102489.yml) | Zammad GmbH Zammad Session Fixation Vulnerability | Zammad GmbH Zammad | 9.4 | 49.9% |  |  |
+| 952 | P2 | [CVE-2026-49869](../data/cves/2026/CVE-2026-49869.yml) | Kestra OSS OS Command Injection Vulnerability | Kestra Kestra OSS | 10 | 49.7% |  |  |
+| 953 | P2 | [CVE-2015-1671](../data/cves/2015/CVE-2015-1671.yml) | Microsoft Windows Remote Code Execution Vulnerability | Microsoft Windows | 7.8 | 49.1% |  |  |
+| 954 | P2 | [CVE-2018-6065](../data/cves/2018/CVE-2018-6065.yml) | Google Chromium V8 Integer Overflow Vulnerability | Google Chromium V8 | 8.8 | 49.1% |  | 💥 |
+| 955 | P2 | [CVE-2014-0130](../data/cves/2014/CVE-2014-0130.yml) | Ruby on Rails Directory Traversal Vulnerability | Rails Ruby on Rails | 7.5 | 49.0% |  |  |
+| 956 | P2 | [CVE-2011-1889](../data/cves/2011/CVE-2011-1889.yml) | Microsoft Forefront TMG Remote Code Execution Vulnerability | Microsoft Forefront Threat Management Gateway (TMG) | 9.8 | 49.0% |  |  |
+| 957 | P2 | [CVE-2014-4404](../data/cves/2014/CVE-2014-4404.yml) | Apple OS X Heap-Based Buffer Overflow Vulnerability | Apple OS X | 7.8 | 48.9% |  | 💥 |
+| 958 | P3 | [CVE-2023-37580](../data/cves/2023/CVE-2023-37580.yml) | Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 6.1 | 48.9% |  |  |
+| 959 | P2 | [CVE-2023-28252](../data/cves/2023/CVE-2023-28252.yml) | Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 48.9% | 🔒 | 💥🧪🔬 |
+| 960 | P2 | [CVE-2026-119977](../data/cves/2026/CVE-2026-119977.yml) | WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability | WordPress WordPress Core | 8.1 | 48.8% |  |  |
+| 961 | P2 | [CVE-2019-13720](../data/cves/2019/CVE-2019-13720.yml) | Google Chrome WebAudio Use-After-Free Vulnerability | Google Chrome WebAudio | 8.8 | 48.8% |  | 💥🔬 |
+| 962 | P2 | [CVE-2019-15752](../data/cves/2019/CVE-2019-15752.yml) | Docker Desktop Community Edition Privilege Escalation Vulnerability | Docker Desktop Community Edition | 7.8 | 48.8% |  | 💥 |
+| 963 | P3 | [CVE-2019-5786](../data/cves/2019/CVE-2019-5786.yml) | Google Chrome Blink Use-After-Free Vulnerability | Google Chrome Blink | 6.5 | 48.7% |  | 💥 |
+| 964 | P1 | [CVE-2023-48365](../data/cves/2023/CVE-2023-48365.yml) | Qlik Sense HTTP Tunneling Vulnerability | Qlik Sense | 9.9 | 48.6% | 🔒 |  |
+| 965 | P2 | [CVE-2022-23227](../data/cves/2022/CVE-2022-23227.yml) | NUUO NVRmini2 Devices Missing Authentication Vulnerability | NUUO NVRmini2 Devices | 9.8 | 48.5% |  |  |
+| 966 | P2 | [CVE-2026-104286](../data/cves/2026/CVE-2026-104286.yml) | Fortinet FortiMail Path Traversal Vulnerability | Fortinet FortiMail | 9.8 | 48.4% |  |  |
+| 967 | P2 | [CVE-2026-18577](../data/cves/2026/CVE-2026-18577.yml) | N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability | N-able N-central | 8.2 | 48.4% |  |  |
+| 968 | P2 | [CVE-2020-16009](../data/cves/2020/CVE-2020-16009.yml) | Google Chromium V8 Type Confusion Vulnerability | Google Chromium V8 | 8.8 | 48.3% |  | 🔬 |
+| 969 | P2 | [CVE-2025-32463](../data/cves/2025/CVE-2025-32463.yml) | Sudo Inclusion of Functionality from Untrusted Control Sphere Vulnerability | Sudo Sudo | 7.8 | 48.2% |  | 💥🧪🛡 |
+| 970 | P2 | [CVE-2006-2492](../data/cves/2006/CVE-2006-2492.yml) | Microsoft Word Malformed Object Pointer Vulnerability | Microsoft Word | 8.8 | 48.1% |  |  |
+| 971 | P2 | [CVE-2021-40407](../data/cves/2021/CVE-2021-40407.yml) | Reolink RLC-410W IP Camera OS Command Injection Vulnerability | Reolink RLC-410W IP Camera | 7.2 | 47.9% |  |  |
+| 972 | P3 | [CVE-2020-8196](../data/cves/2020/CVE-2020-8196.yml) | Citrix ADC, Gateway, and SD-WAN WANOP Appliance Information Disclosure Vulnerability | Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4.3 | 47.6% |  | 💥🛡 |
+| 973 | P2 | [CVE-2021-22175](../data/cves/2021/CVE-2021-22175.yml) | GitLab Server-Side Request Forgery (SSRF) Vulnerability | GitLab GitLab | 9.8 | 47.5% |  |  |
+| 974 | P2 | [CVE-2026-64849](../data/cves/2026/CVE-2026-64849.yml) | MLflow Server-Side Request Forgery Vulnerability | MLflow MLflow | 8.6 | 47.4% |  |  |
+| 975 | P2 | [CVE-2014-4123](../data/cves/2014/CVE-2014-4123.yml) | Microsoft Internet Explorer Privilege Escalation Vulnerability | Microsoft Internet Explorer | 8.8 | 47.1% |  |  |
+| 976 | P2 | [CVE-2021-31196](../data/cves/2021/CVE-2021-31196.yml) | Microsoft Exchange Server Information Disclosure Vulnerability | Microsoft Exchange Server | 7.2 | 47.0% |  |  |
+| 977 | P2 | [CVE-2023-49105](../data/cves/2023/CVE-2023-49105.yml) | ownCloud Improper Authentication Vulnerability | ownCloud ownCloud | 9.8 | 46.8% |  |  |
+| 978 | P2 | [CVE-2024-43573](../data/cves/2024/CVE-2024-43573.yml) | Microsoft Windows MSHTML Platform Spoofing Vulnerability | Microsoft Windows | 8.1 | 46.4% |  |  |
+| 979 | P2 | [CVE-2025-68645](../data/cves/2025/CVE-2025-68645.yml) | Synacor Zimbra Collaboration Suite (ZCS) PHP Remote File Inclusion Vulnerability | Synacor Zimbra Collaboration Suite (ZCS) | 8.8 | 46.4% |  |  |
+| 980 | P2 | [CVE-2019-17026](../data/cves/2019/CVE-2019-17026.yml) | Mozilla Firefox And Thunderbird Type Confusion Vulnerability | Mozilla Firefox and Thunderbird | 8.8 | 46.3% |  | 💥🔬 |
+| 981 | P2 | [CVE-2026-42018](../data/cves/2026/CVE-2026-42018.yml) | JFrog Artifactory Improper Authentication Vulnerability | JFrog Artifactory | 7.5 | 46.3% |  |  |
+| 982 | P1 | [CVE-2021-27104](../data/cves/2021/CVE-2021-27104.yml) | Accellion FTA OS Command Injection Vulnerability | Accellion FTA | 9.8 | 46.2% | 🔒 |  |
+| 983 | P2 | [CVE-2025-0411](../data/cves/2025/CVE-2025-0411.yml) | 7-Zip Mark of the Web Bypass Vulnerability | 7-Zip 7-Zip | 7 | 46.0% |  |  |
+| 984 | P2 | [CVE-2017-6862](../data/cves/2017/CVE-2017-6862.yml) | NETGEAR Multiple Devices Buffer Overflow Vulnerability | NETGEAR Multiple Devices | 9.8 | 45.7% |  |  |
+| 985 | P2 | [CVE-2021-3493](../data/cves/2021/CVE-2021-3493.yml) | Linux Kernel Privilege Escalation Vulnerability | Linux Kernel | 7.8 | 45.6% |  | 💥 |
+| 986 | P2 | [CVE-2019-0803](../data/cves/2019/CVE-2019-0803.yml) | Microsoft Win32k Privilege Escalation Vulnerability | Microsoft Win32k | 7.8 | 45.2% | 🔒 | 💥 |
+| 987 | P2 | [CVE-2024-29988](../data/cves/2024/CVE-2024-29988.yml) | Microsoft SmartScreen Prompt Security Feature Bypass Vulnerability | Microsoft SmartScreen Prompt | 8.8 | 45.2% |  |  |
+| 988 | P2 | [CVE-2023-41064](../data/cves/2023/CVE-2023-41064.yml) | Apple iOS, iPadOS, and macOS ImageIO Buffer Overflow Vulnerability | Apple iOS, iPadOS, and macOS | 7.8 | 45.1% |  |  |
+| 989 | P2 | [CVE-2017-6737](../data/cves/2017/CVE-2017-6737.yml) | Cisco IOS and IOS XE Software SNMP Remote Code Execution Vulnerability | Cisco IOS and IOS XE Software | 8.8 | 45.0% |  |  |
+| 990 | P2 | [CVE-2013-2094](../data/cves/2013/CVE-2013-2094.yml) | Linux Kernel Privilege Escalation Vulnerability | Linux Kernel | 8.4 | 44.9% |  | 💥 |
+| 991 | P2 | [CVE-2024-38812](../data/cves/2024/CVE-2024-38812.yml) | VMware vCenter Server Heap-Based Buffer Overflow Vulnerability | VMware vCenter Server | 9.8 | 44.9% |  |  |
+| 992 | P2 | [CVE-2014-9163](../data/cves/2014/CVE-2014-9163.yml) | Adobe Flash Player Stack-Based Buffer Overflow Vulnerability | Adobe Flash Player | 7.8 | 44.9% |  |  |
+| 993 | P3 | [CVE-2021-26829](../data/cves/2021/CVE-2021-26829.yml) | OpenPLC ScadaBR Cross-site Scripting Vulnerability | OpenPLC ScadaBR | 5.4 | 44.8% |  |  |
+| 994 | P2 | [CVE-2015-2425](../data/cves/2015/CVE-2015-2425.yml) | Microsoft Internet Explorer Memory Corruption Vulnerability | Microsoft Internet Explorer | 8.8 | 44.7% |  |  |
+| 995 | P1 | [CVE-2019-7193](../data/cves/2019/CVE-2019-7193.yml) | QNAP QTS Improper Input Validation Vulnerability | QNAP QTS | 9.8 | 44.7% | 🔒 | 💥 |
+| 996 | P2 | [CVE-2023-36874](../data/cves/2023/CVE-2023-36874.yml) | Microsoft Windows Error Reporting Service Privilege Escalation Vulnerability | Microsoft Windows | 7.8 | 44.4% |  | 💥🛡 |
+| 997 | P2 | [CVE-2020-15999](../data/cves/2020/CVE-2020-15999.yml) | Google Chrome FreeType Heap Buffer Overflow Vulnerability | Google Chrome FreeType | 9.6 | 44.3% |  | 🔬 |
+| 998 | P2 | [CVE-2025-9377](../data/cves/2025/CVE-2025-9377.yml) | TP-Link Archer C7(EU) and TL-WR841N/ND(MS) OS Command Injection Vulnerability | TP-Link Multiple Routers | 8.6 | 44.3% |  |  |
+| 999 | P2 | [CVE-2019-1579](../data/cves/2019/CVE-2019-1579.yml) | Palo Alto Networks PAN-OS Remote Code Execution Vulnerability | Palo Alto Networks PAN-OS | 8.1 | 44.2% | 🔒 |  |
+| 1000 | P2 | [CVE-2026-18556](../data/cves/2026/CVE-2026-18556.yml) | N-able N-central Authentication Bypass Using an Alternate Path or Channel Vulnerability | N-able N-central | 8.2 | 43.9% |  |  |
