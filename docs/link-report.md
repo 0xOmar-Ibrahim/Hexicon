@@ -2,7 +2,7 @@
 
 # Link & maintenance report
 
-Checked 2026-12-08. 2 dead links · 5 archived projects · 20 projects without a push in 2+ years.
+Checked 2026-12-16. 1 dead links · 5 archived projects · 19 projects without a push in 2+ years.
 
 Links that fail on two weekly checks in a row are marked *broken* on the website. Please fix the URL or mark the resource `status: archived`.
 
@@ -10,8 +10,7 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 
 | Resource | URL | HTTP | Failed checks |
 |---|---|---|---|
-| `offensive/apisec-university` | https://www.apisecuniversity.com/ | 402 | 1 |
-| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 6 |
+| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 7 |
 
 ## Archived repositories
 
@@ -31,7 +30,6 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 | `cloud/azuregoat` | https://github.com/ine-labs/AzureGoat | 2024-10-30 |
 | `cloud/gcpgoat` | https://github.com/ine-labs/GCPGoat | 2024-10-29 |
 | `defensive/deepbluecli` | https://github.com/sans-blue-team/DeepBlueCLI | 2023-10-14 |
-| `defensive/splunk-boss-of-the-soc-v3-dataset` | https://github.com/splunk/botsv3 | 2020-06-18 |
 | `defensive/swiftonsecurity-sysmon-config` | https://github.com/SwiftOnSecurity/sysmon-config | 2024-07-03 |
 | `defensive/the-threathunting-project` | https://github.com/ThreatHuntingProject/ThreatHunting | 2021-11-17 |
 | `ics-ot/ics-pcap` | https://github.com/automayt/ICS-pcap | 2020-01-03 |

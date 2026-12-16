@@ -2,19 +2,19 @@
  "ai-security/adversarial-robustness-toolbox": {
   "repo": {
    "name": "Trusted-AI/adversarial-robustness-toolbox",
-   "stars": 6336,
-   "forks": 1360,
-   "pushed": "2026-11-27",
+   "stars": 6347,
+   "forks": 1362,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -23,7 +23,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -32,19 +32,19 @@
  "ai-security/anthropic-cybersecurity-skills-community": {
   "repo": {
    "name": "mukul975/Anthropic-Cybersecurity-Skills",
-   "stars": 37253,
-   "forks": 4582,
-   "pushed": "2026-08-31",
+   "stars": 37562,
+   "forks": 4608,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -58,13 +58,13 @@
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -73,8 +73,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -83,8 +83,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -93,8 +93,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -103,8 +103,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -113,8 +113,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -122,19 +122,19 @@
  "ai-security/garak": {
   "repo": {
    "name": "NVIDIA/garak",
-   "stars": 10320,
-   "forks": 1573,
-   "pushed": "2026-12-04",
+   "stars": 10411,
+   "forks": 1608,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -143,8 +143,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -153,8 +153,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -162,19 +162,19 @@
  "ai-security/llm-guard": {
   "repo": {
    "name": "protectai/llm-guard",
-   "stars": 3225,
-   "forks": 480,
+   "stars": 3228,
+   "forks": 481,
    "pushed": "2026-07-08",
    "archived": true,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "archived"
@@ -183,28 +183,28 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
   "repo": {
    "name": "snyk/agent-scan",
-   "stars": 3307,
-   "forks": 307,
-   "pushed": "2026-12-03",
+   "stars": 3332,
+   "forks": 315,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "ai-security/microsoft-ai-red-team": {
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -213,8 +213,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -223,28 +223,28 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
   "repo": {
    "name": "NVIDIA-NeMo/Guardrails",
-   "stars": 7662,
-   "forks": 936,
-   "pushed": "2026-12-08",
+   "stars": 7703,
+   "forks": 952,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "ai-security/nist-ai-risk-management-framework": {
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -253,8 +253,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -263,18 +263,18 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "ai-security/owasp-top-10-for-llm-applications": {
   "link": {
-   "status": "blocked",
-   "code": 403,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-02",
+   "status": "live",
+   "code": 200,
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -283,8 +283,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -292,19 +292,19 @@
  "ai-security/promptfoo": {
   "repo": {
    "name": "promptfoo/promptfoo",
-   "stars": 28044,
-   "forks": 2938,
-   "pushed": "2026-12-05",
+   "stars": 28305,
+   "forks": 3016,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "mit",
    "language": "TypeScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -312,19 +312,19 @@
  "ai-security/purple-llama": {
   "repo": {
    "name": "meta-llama/PurpleLlama",
-   "stars": 4503,
-   "forks": 806,
-   "pushed": "2026-12-04",
+   "stars": 4518,
+   "forks": 813,
+   "pushed": "2026-12-08",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -338,13 +338,13 @@
    "archived": true,
    "license": "mit",
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "archived"
@@ -353,8 +353,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -362,19 +362,19 @@
  "ai-security/textattack": {
   "repo": {
    "name": "QData/TextAttack",
-   "stars": 3483,
+   "stars": 3487,
    "forks": 461,
    "pushed": "2026-08-15",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -383,8 +383,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -393,8 +393,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -403,8 +403,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -412,19 +412,19 @@
  "appsec/bandit": {
   "repo": {
    "name": "PyCQA/bandit",
-   "stars": 8418,
-   "forks": 906,
-   "pushed": "2026-11-30",
+   "stars": 8428,
+   "forks": 913,
+   "pushed": "2026-12-08",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -433,8 +433,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -442,19 +442,19 @@
  "appsec/ci-cd-goat": {
   "repo": {
    "name": "cider-security-research/cicd-goat",
-   "stars": 2327,
-   "forks": 433,
+   "stars": 2337,
+   "forks": 441,
    "pushed": "2024-07-14",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -463,8 +463,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -472,19 +472,19 @@
  "appsec/cosign": {
   "repo": {
    "name": "sigstore/cosign",
-   "stars": 6503,
-   "forks": 862,
-   "pushed": "2026-12-04",
+   "stars": 6525,
+   "forks": 870,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -493,8 +493,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -503,8 +503,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -512,19 +512,19 @@
  "appsec/defectdojo": {
   "repo": {
    "name": "DefectDojo/django-DefectDojo",
-   "stars": 5320,
-   "forks": 2045,
-   "pushed": "2026-12-04",
+   "stars": 5398,
+   "forks": 2079,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "bsd-3-clause",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -532,19 +532,19 @@
  "appsec/gitleaks": {
   "repo": {
    "name": "gitleaks/gitleaks",
-   "stars": 31459,
-   "forks": 2427,
-   "pushed": "2026-11-25",
+   "stars": 31837,
+   "forks": 2482,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -552,19 +552,19 @@
  "appsec/grype": {
   "repo": {
    "name": "anchore/grype",
-   "stars": 13408,
-   "forks": 979,
-   "pushed": "2026-12-04",
+   "stars": 13447,
+   "forks": 992,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -572,19 +572,19 @@
  "appsec/harden-runner": {
   "repo": {
    "name": "step-security/harden-runner",
-   "stars": 1308,
-   "forks": 126,
-   "pushed": "2026-11-25",
+   "stars": 1318,
+   "forks": 127,
+   "pushed": "2026-12-02",
    "archived": false,
    "license": "apache-2.0",
    "language": "TypeScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -593,8 +593,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -602,19 +602,19 @@
  "appsec/openssf-scorecard": {
   "repo": {
    "name": "ossf/scorecard",
-   "stars": 5891,
-   "forks": 798,
-   "pushed": "2026-11-27",
+   "stars": 5917,
+   "forks": 820,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -622,19 +622,19 @@
  "appsec/osv-scanner": {
   "repo": {
    "name": "google/osv-scanner",
-   "stars": 11702,
-   "forks": 884,
-   "pushed": "2026-12-03",
+   "stars": 11755,
+   "forks": 896,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -643,8 +643,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -653,8 +653,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -663,8 +663,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -673,8 +673,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -683,8 +683,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -693,8 +693,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -703,8 +703,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -713,8 +713,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -723,8 +723,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -738,13 +738,13 @@
    "archived": false,
    "license": "agpl-3.0",
    "language": "HTML",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -752,19 +752,19 @@
  "appsec/pytm": {
   "repo": {
    "name": "OWASP/pytm",
-   "stars": 1210,
-   "forks": 241,
-   "pushed": "2026-11-24",
+   "stars": 1213,
+   "forks": 243,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -778,13 +778,13 @@
    "archived": false,
    "license": "lgpl-2.1",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -793,8 +793,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -803,8 +803,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -812,19 +812,19 @@
  "appsec/syft": {
   "repo": {
    "name": "anchore/syft",
-   "stars": 10035,
-   "forks": 1112,
-   "pushed": "2026-12-04",
+   "stars": 10062,
+   "forks": 1124,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -833,8 +833,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -843,8 +843,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -852,19 +852,19 @@
  "appsec/trufflehog": {
   "repo": {
    "name": "trufflesecurity/trufflehog",
-   "stars": 29821,
-   "forks": 2830,
-   "pushed": "2026-12-01",
+   "stars": 29968,
+   "forks": 2856,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "agpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -873,8 +873,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -883,7 +883,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -892,7 +892,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -901,7 +901,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-17",
    "fails": 0
   },
@@ -911,8 +911,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -921,8 +921,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -931,8 +931,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -941,8 +941,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -951,8 +951,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -961,8 +961,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -971,8 +971,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -981,8 +981,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -991,8 +991,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1001,8 +1001,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1011,8 +1011,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1021,8 +1021,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1031,8 +1031,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1041,8 +1041,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1051,8 +1051,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1061,8 +1061,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1071,7 +1071,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -1081,8 +1081,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1091,8 +1091,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1101,18 +1101,18 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "career/isc2-certified-in-cybersecurity-cc": {
   "link": {
-   "status": "blocked",
-   "code": 503,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-02",
+   "status": "live",
+   "code": 200,
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1121,8 +1121,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1131,8 +1131,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1141,8 +1141,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1151,8 +1151,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1161,8 +1161,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1171,8 +1171,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1181,8 +1181,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1191,8 +1191,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1201,8 +1201,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1211,7 +1211,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -1221,8 +1221,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1231,8 +1231,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1241,8 +1241,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1251,8 +1251,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1261,8 +1261,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1276,13 +1276,13 @@
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1291,8 +1291,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1301,8 +1301,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1311,8 +1311,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1321,8 +1321,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1331,8 +1331,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1341,8 +1341,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1356,13 +1356,13 @@
    "archived": false,
    "license": "mit",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1371,8 +1371,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1381,18 +1381,18 @@
   "repo": {
    "name": "ine-labs/AWSGoat",
    "stars": 2065,
-   "forks": 1575,
+   "forks": 1609,
    "pushed": "2026-11-04",
    "archived": false,
    "license": "mit",
    "language": "PHP",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1400,19 +1400,19 @@
  "cloud/azuregoat": {
   "repo": {
    "name": "ine-labs/AzureGoat",
-   "stars": 967,
-   "forks": 257,
+   "stars": 978,
+   "forks": 261,
    "pushed": "2024-10-30",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -1420,19 +1420,19 @@
  "cloud/azurehound": {
   "repo": {
    "name": "SpecterOps/AzureHound",
-   "stars": 997,
+   "stars": 1004,
    "forks": 154,
-   "pushed": "2026-12-03",
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1440,19 +1440,19 @@
  "cloud/checkov": {
   "repo": {
    "name": "bridgecrewio/checkov",
-   "stars": 9190,
-   "forks": 1495,
-   "pushed": "2026-12-01",
+   "stars": 9211,
+   "forks": 1505,
+   "pushed": "2026-12-02",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1460,19 +1460,19 @@
  "cloud/cloudfox": {
   "repo": {
    "name": "BishopFox/cloudfox",
-   "stars": 2636,
-   "forks": 267,
+   "stars": 2645,
+   "forks": 265,
    "pushed": "2026-11-02",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1480,19 +1480,19 @@
  "cloud/cloudgoat": {
   "repo": {
    "name": "RhinoSecurityLabs/cloudgoat",
-   "stars": 3818,
-   "forks": 784,
+   "stars": 3827,
+   "forks": 787,
    "pushed": "2026-11-19",
    "archived": false,
    "license": "bsd-3-clause",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1501,8 +1501,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1516,13 +1516,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1531,8 +1531,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1546,13 +1546,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "C++",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1566,13 +1566,13 @@
    "archived": false,
    "license": "mit",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -1581,8 +1581,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1591,8 +1591,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1600,19 +1600,19 @@
  "cloud/hadolint": {
   "repo": {
    "name": "hadolint/hadolint",
-   "stars": 12563,
-   "forks": 519,
-   "pushed": "2026-10-19",
+   "stars": 12577,
+   "forks": 522,
+   "pushed": "2026-12-08",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Haskell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1620,19 +1620,19 @@
  "cloud/kics": {
   "repo": {
    "name": "Checkmarx/kics",
-   "stars": 2761,
-   "forks": 396,
-   "pushed": "2026-12-07",
+   "stars": 2764,
+   "forks": 399,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "apache-2.0",
    "language": "Open Policy Agent",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1640,19 +1640,19 @@
  "cloud/kube-bench": {
   "repo": {
    "name": "aquasecurity/kube-bench",
-   "stars": 8284,
-   "forks": 1362,
+   "stars": 8296,
+   "forks": 1366,
    "pushed": "2026-11-30",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1666,13 +1666,13 @@
    "archived": false,
    "license": "mit",
    "language": "HTML",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1681,8 +1681,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1690,19 +1690,19 @@
  "cloud/kubescape": {
   "repo": {
    "name": "kubescape/kubescape",
-   "stars": 12033,
-   "forks": 1150,
-   "pushed": "2026-12-03",
+   "stars": 12046,
+   "forks": 1164,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1711,8 +1711,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1720,19 +1720,19 @@
  "cloud/pacu": {
   "repo": {
    "name": "RhinoSecurityLabs/pacu",
-   "stars": 5415,
+   "stars": 5426,
    "forks": 806,
    "pushed": "2026-11-19",
    "archived": false,
    "license": "bsd-3-clause",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1740,19 +1740,19 @@
  "cloud/prowler": {
   "repo": {
    "name": "prowler-cloud/prowler",
-   "stars": 15381,
-   "forks": 2542,
-   "pushed": "2026-12-03",
+   "stars": 15432,
+   "forks": 2579,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1761,8 +1761,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1770,19 +1770,19 @@
  "cloud/roadtools": {
   "repo": {
    "name": "dirkjanm/ROADtools",
-   "stars": 2801,
-   "forks": 406,
+   "stars": 2812,
+   "forks": 409,
    "pushed": "2026-12-07",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1790,19 +1790,19 @@
  "cloud/scoutsuite": {
   "repo": {
    "name": "nccgroup/ScoutSuite",
-   "stars": 7894,
-   "forks": 1240,
+   "stars": 7906,
+   "forks": 1243,
    "pushed": "2025-09-23",
    "archived": false,
    "license": "gpl-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1810,19 +1810,19 @@
  "cloud/tetragon": {
   "repo": {
    "name": "cilium/tetragon",
-   "stars": 5264,
-   "forks": 653,
-   "pushed": "2026-12-05",
+   "stars": 5283,
+   "forks": 662,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "apache-2.0",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1831,8 +1831,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1840,19 +1840,19 @@
  "cloud/trivy": {
   "repo": {
    "name": "aquasecurity/trivy",
-   "stars": 39957,
-   "forks": 983,
-   "pushed": "2026-12-02",
+   "stars": 40174,
+   "forks": 1027,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1861,8 +1861,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1870,19 +1870,19 @@
  "cryptography/age": {
   "repo": {
    "name": "FiloSottile/age",
-   "stars": 24825,
-   "forks": 708,
+   "stars": 24888,
+   "forks": 713,
    "pushed": "2026-12-01",
    "archived": false,
    "license": "bsd-3-clause",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -1891,8 +1891,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1901,8 +1901,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1911,8 +1911,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1921,8 +1921,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1931,8 +1931,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1941,7 +1941,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1950,8 +1950,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1960,8 +1960,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1970,8 +1970,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1980,8 +1980,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1990,8 +1990,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -1999,19 +1999,19 @@
  "cryptography/mastering-ethereum": {
   "repo": {
    "name": "ethereumbook/ethereumbook",
-   "stars": 21555,
-   "forks": 5147,
-   "pushed": "2026-10-12",
+   "stars": 21557,
+   "forks": 5143,
+   "pushed": "2026-12-06",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2020,17 +2020,17 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "cryptography/nist-post-quantum-cryptography": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -2040,8 +2040,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2050,8 +2050,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2059,19 +2059,19 @@
  "cryptography/project-wycheproof": {
   "repo": {
    "name": "C2SP/wycheproof",
-   "stars": 3157,
-   "forks": 344,
-   "pushed": "2026-11-29",
+   "stars": 3163,
+   "forks": 347,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2080,8 +2080,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2090,8 +2090,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2100,8 +2100,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2110,8 +2110,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2119,19 +2119,19 @@
  "cryptography/smallstep-certificates-step-ca": {
   "repo": {
    "name": "smallstep/certificates",
-   "stars": 9142,
-   "forks": 628,
-   "pushed": "2026-12-04",
+   "stars": 9154,
+   "forks": 631,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2145,13 +2145,13 @@
    "archived": false,
    "license": "gpl-2.0",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2160,8 +2160,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2170,8 +2170,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2180,8 +2180,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2190,8 +2190,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2200,8 +2200,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2210,8 +2210,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2220,8 +2220,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2230,8 +2230,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2240,8 +2240,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2249,19 +2249,19 @@
  "cves/cvelistv5": {
   "repo": {
    "name": "CVEProject/cvelistV5",
-   "stars": 3342,
-   "forks": 676,
-   "pushed": "2026-11-30",
+   "stars": 3402,
+   "forks": 685,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2270,8 +2270,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2280,8 +2280,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2290,8 +2290,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2300,8 +2300,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2310,8 +2310,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2320,8 +2320,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2329,19 +2329,19 @@
  "cves/nuclei-templates": {
   "repo": {
    "name": "projectdiscovery/nuclei-templates",
-   "stars": 13485,
-   "forks": 3820,
-   "pushed": "2026-12-07",
+   "stars": 13568,
+   "forks": 3851,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "mit",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2350,8 +2350,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2360,8 +2360,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2369,19 +2369,19 @@
  "cves/vulhub": {
   "repo": {
    "name": "vulhub/vulhub",
-   "stars": 21552,
-   "forks": 4820,
+   "stars": 21589,
+   "forks": 4821,
    "pushed": "2026-10-17",
    "archived": false,
    "license": "mit",
    "language": "Dockerfile",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2390,8 +2390,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2400,8 +2400,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2409,19 +2409,19 @@
  "defensive/atomic-red-team": {
   "repo": {
    "name": "redcanaryco/atomic-red-team",
-   "stars": 12965,
-   "forks": 3285,
-   "pushed": "2026-11-30",
+   "stars": 13008,
+   "forks": 3294,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "mit",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2430,8 +2430,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2440,8 +2440,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2450,8 +2450,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2460,8 +2460,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2475,13 +2475,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -2490,8 +2490,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2505,13 +2505,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "SCSS",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2520,8 +2520,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2529,19 +2529,19 @@
  "defensive/elastic-detection-rules": {
   "repo": {
    "name": "elastic/detection-rules",
-   "stars": 3032,
-   "forks": 773,
-   "pushed": "2026-12-08",
+   "stars": 3046,
+   "forks": 778,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2550,8 +2550,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2565,13 +2565,13 @@
    "archived": false,
    "license": "mit",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2580,8 +2580,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2589,19 +2589,19 @@
  "defensive/lynis": {
   "repo": {
    "name": "CISOfy/lynis",
-   "stars": 16870,
-   "forks": 1661,
+   "stars": 16929,
+   "forks": 1666,
    "pushed": "2026-11-20",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2610,8 +2610,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2619,19 +2619,19 @@
  "defensive/microsoft-sentinel-content": {
   "repo": {
    "name": "Azure/Azure-Sentinel",
-   "stars": 6279,
-   "forks": 3919,
-   "pushed": "2026-12-04",
+   "stars": 6284,
+   "forks": 3920,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "mit",
    "language": "HTML",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2640,8 +2640,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2655,13 +2655,13 @@
    "archived": false,
    "license": "mit",
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2670,8 +2670,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2680,8 +2680,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2690,7 +2690,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -2699,19 +2699,19 @@
  "defensive/opencanary": {
   "repo": {
    "name": "thinkst/opencanary",
-   "stars": 3164,
-   "forks": 436,
-   "pushed": "2026-12-07",
+   "stars": 3192,
+   "forks": 441,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "bsd-3-clause",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2720,8 +2720,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2735,13 +2735,13 @@
    "archived": false,
    "license": "mit",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2755,13 +2755,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2770,8 +2770,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2780,8 +2780,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2789,19 +2789,19 @@
  "defensive/shuffle": {
   "repo": {
    "name": "Shuffle/Shuffle",
-   "stars": 2490,
-   "forks": 442,
-   "pushed": "2026-11-23",
+   "stars": 2519,
+   "forks": 448,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "agpl-3.0",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2810,8 +2810,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2819,29 +2819,29 @@
  "defensive/splunk-boss-of-the-soc-v3-dataset": {
   "repo": {
    "name": "splunk/botsv3",
-   "stars": 504,
-   "forks": 80,
-   "pushed": "2020-06-18",
+   "stars": 539,
+   "forks": 87,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "cc0-1.0",
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
-  "health": "stale"
+  "health": "maintained"
  },
  "defensive/splunk-security-content": {
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2850,8 +2850,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2859,19 +2859,19 @@
  "defensive/swiftonsecurity-sysmon-config": {
   "repo": {
    "name": "SwiftOnSecurity/sysmon-config",
-   "stars": 5759,
-   "forks": 1862,
+   "stars": 5769,
+   "forks": 1863,
    "pushed": "2024-07-03",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -2880,8 +2880,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2889,19 +2889,19 @@
  "defensive/sysmon-modular": {
   "repo": {
    "name": "olafhartong/sysmon-modular",
-   "stars": 3207,
-   "forks": 665,
+   "stars": 3213,
+   "forks": 666,
    "pushed": "2026-10-14",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2915,13 +2915,13 @@
    "archived": false,
    "license": "agpl-3.0",
    "language": "Nim",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2930,8 +2930,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2945,13 +2945,13 @@
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -2960,8 +2960,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2969,19 +2969,19 @@
  "defensive/threathunter-playbook": {
   "repo": {
    "name": "OTRF/ThreatHunter-Playbook",
-   "stars": 4706,
-   "forks": 866,
+   "stars": 4742,
+   "forks": 863,
    "pushed": "2026-01-12",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -2990,7 +2990,7 @@
   "link": {
    "status": "blocked",
    "code": 429,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -2998,19 +2998,19 @@
  "defensive/vectr": {
   "repo": {
    "name": "SecurityRiskAdvisors/VECTR",
-   "stars": 1639,
-   "forks": 175,
+   "stars": 1645,
+   "forks": 177,
    "pushed": "2026-08-14",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3019,8 +3019,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3029,8 +3029,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3039,8 +3039,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3049,8 +3049,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3058,19 +3058,19 @@
  "dfir/aleapp": {
   "repo": {
    "name": "abrignoni/ALEAPP",
-   "stars": 1064,
-   "forks": 272,
-   "pushed": "2026-12-02",
+   "stars": 1081,
+   "forks": 279,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3079,8 +3079,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3089,8 +3089,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3098,19 +3098,19 @@
  "dfir/capa": {
   "repo": {
    "name": "mandiant/capa",
-   "stars": 6382,
-   "forks": 772,
-   "pushed": "2026-12-02",
+   "stars": 6409,
+   "forks": 778,
+   "pushed": "2026-12-04",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3124,13 +3124,13 @@
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3139,28 +3139,28 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
   "repo": {
    "name": "WithSecureOpenSource/chainsaw",
-   "stars": 3745,
-   "forks": 315,
+   "stars": 3771,
+   "forks": 316,
    "pushed": "2026-11-29",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Rust",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "dfir/cisa-stopransomware": {
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3169,8 +3169,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3179,8 +3179,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3189,8 +3189,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3198,19 +3198,19 @@
  "dfir/flare-vm": {
   "repo": {
    "name": "mandiant/flare-vm",
-   "stars": 9389,
-   "forks": 1132,
+   "stars": 9407,
+   "forks": 1140,
    "pushed": "2026-10-07",
    "archived": false,
    "license": "apache-2.0",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3218,19 +3218,19 @@
  "dfir/hayabusa": {
   "repo": {
    "name": "Yamato-Security/hayabusa",
-   "stars": 3530,
-   "forks": 314,
-   "pushed": "2026-12-03",
+   "stars": 3558,
+   "forks": 317,
+   "pushed": "2026-12-08",
    "archived": false,
-   "license": "agpl-3.0",
+   "license": "other",
    "language": "Rust",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3239,8 +3239,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3249,8 +3249,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3258,19 +3258,19 @@
  "dfir/ileapp": {
   "repo": {
    "name": "abrignoni/iLEAPP",
-   "stars": 1480,
-   "forks": 331,
-   "pushed": "2026-12-02",
+   "stars": 1492,
+   "forks": 335,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3284,13 +3284,13 @@
    "archived": false,
    "license": "mit",
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3299,8 +3299,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
@@ -3312,15 +3312,15 @@
    "archived": false,
    "license": "gpl-2.0",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "dfir/malware-data-science": {
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3329,8 +3329,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3344,13 +3344,13 @@
    "archived": false,
    "license": "agpl-3.0",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3359,8 +3359,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3368,28 +3368,28 @@
  "dfir/mobile-verification-toolkit-mvt": {
   "repo": {
    "name": "mvt-project/mvt",
-   "stars": 16263,
-   "forks": 1588,
+   "stars": 16340,
+   "forks": 1596,
    "pushed": "2026-12-01",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
  },
  "dfir/nist-sp-800-61-rev-3-incident-response": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -3399,8 +3399,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3409,8 +3409,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3418,19 +3418,19 @@
  "dfir/plaso-log2timeline": {
   "repo": {
    "name": "log2timeline/plaso",
-   "stars": 2212,
-   "forks": 444,
+   "stars": 2219,
+   "forks": 446,
    "pushed": "2026-11-25",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3439,8 +3439,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3449,8 +3449,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3459,20 +3459,20 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
   "repo": {
    "name": "ev-flow/quark-engine",
-   "stars": 1752,
+   "stars": 1755,
    "forks": 222,
    "pushed": "2026-12-02",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "dfir/regripper-3-0": {
@@ -3484,13 +3484,13 @@
    "archived": false,
    "license": "other",
    "language": "Perl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3499,8 +3499,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3509,8 +3509,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3518,19 +3518,19 @@
  "dfir/signature-base-florian-roth": {
   "repo": {
    "name": "Neo23x0/signature-base",
-   "stars": 3092,
-   "forks": 683,
-   "pushed": "2026-11-30",
+   "stars": 3099,
+   "forks": 682,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "other",
    "language": "YARA",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3539,8 +3539,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3554,13 +3554,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3568,19 +3568,19 @@
  "dfir/velociraptor": {
   "repo": {
    "name": "Velocidex/velociraptor",
-   "stars": 4575,
-   "forks": 769,
-   "pushed": "2026-12-07",
+   "stars": 4615,
+   "forks": 771,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "other",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3589,8 +3589,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3598,19 +3598,19 @@
  "dfir/volatility-3": {
   "repo": {
    "name": "volatilityfoundation/volatility3",
-   "stars": 4654,
-   "forks": 769,
-   "pushed": "2026-12-04",
+   "stars": 4686,
+   "forks": 781,
+   "pushed": "2026-12-07",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3619,8 +3619,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3629,8 +3629,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3639,8 +3639,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3649,8 +3649,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3659,8 +3659,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3669,8 +3669,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3679,7 +3679,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3688,8 +3688,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3697,19 +3697,19 @@
  "fundamentals/cyberchef": {
   "repo": {
    "name": "gchq/CyberChef",
-   "stars": 36665,
-   "forks": 4239,
-   "pushed": "2026-12-04",
+   "stars": 36727,
+   "forks": 4261,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "apache-2.0",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3718,8 +3718,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3728,7 +3728,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -3737,19 +3737,19 @@
  "fundamentals/gtfobins": {
   "repo": {
    "name": "GTFOBins/GTFOBins.github.io",
-   "stars": 13937,
-   "forks": 1740,
+   "stars": 13969,
+   "forks": 1746,
    "pushed": "2026-05-27",
    "archived": false,
    "license": "gpl-3.0",
    "language": "YAML",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3758,8 +3758,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3768,8 +3768,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3778,8 +3778,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3788,8 +3788,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3798,7 +3798,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3807,8 +3807,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3822,13 +3822,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "XSLT",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3837,8 +3837,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3847,8 +3847,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3857,17 +3857,17 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "fundamentals/nist-csrc-glossary": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -3877,8 +3877,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3887,8 +3887,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3897,8 +3897,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3907,8 +3907,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3917,8 +3917,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3927,8 +3927,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3937,8 +3937,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3947,8 +3947,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3957,8 +3957,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3966,19 +3966,19 @@
  "fundamentals/tldr-pages": {
   "repo": {
    "name": "tldr-pages/tldr",
-   "stars": 64371,
-   "forks": 5631,
-   "pushed": "2026-12-06",
+   "stars": 64423,
+   "forks": 5652,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "other",
    "language": "Markdown",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -3987,7 +3987,7 @@
   "link": {
    "status": "blocked",
    "code": 429,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -3996,8 +3996,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4006,8 +4006,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4016,8 +4016,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4026,8 +4026,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4036,8 +4036,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4046,8 +4046,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4056,8 +4056,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4066,8 +4066,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4076,8 +4076,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4085,19 +4085,19 @@
  "grc/ciso-assistant": {
   "repo": {
    "name": "intuitem/ciso-assistant-community",
-   "stars": 4726,
-   "forks": 927,
-   "pushed": "2026-12-07",
+   "stars": 4761,
+   "forks": 938,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4106,8 +4106,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4116,7 +4116,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -4126,8 +4126,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4136,8 +4136,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4146,8 +4146,8 @@
   "link": {
    "status": "live",
    "code": 202,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4156,8 +4156,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4166,8 +4166,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4176,8 +4176,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4186,8 +4186,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4196,8 +4196,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4206,7 +4206,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -4216,8 +4216,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4226,8 +4226,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4236,7 +4236,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4245,8 +4245,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4255,8 +4255,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4265,8 +4265,8 @@
   "link": {
    "status": "live",
    "code": 202,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4275,8 +4275,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4285,17 +4285,17 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "grc/nist-sp-800-207-zero-trust-architecture": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -4303,9 +4303,9 @@
  },
  "grc/nist-sp-800-30-guide-for-conducting-risk-assessments": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -4313,9 +4313,9 @@
  },
  "grc/nist-sp-800-53-rev-5": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -4325,8 +4325,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4335,8 +4335,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4345,8 +4345,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4355,8 +4355,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4365,8 +4365,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4375,8 +4375,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4384,19 +4384,19 @@
  "ics-ot/awesome-industrial-control-system-security": {
   "repo": {
    "name": "hslatman/awesome-industrial-control-system-security",
-   "stars": 2055,
-   "forks": 499,
+   "stars": 2059,
+   "forks": 504,
    "pushed": "2025-10-10",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4405,8 +4405,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4415,8 +4415,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4430,13 +4430,13 @@
    "archived": false,
    "license": "gpl-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4445,8 +4445,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4460,13 +4460,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "C++",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4480,13 +4480,13 @@
    "archived": false,
    "license": null,
    "language": "Lua",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -4495,8 +4495,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4505,8 +4505,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4520,13 +4520,13 @@
    "archived": false,
    "license": "other",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4534,19 +4534,19 @@
  "ics-ot/malcolm": {
   "repo": {
    "name": "cisagov/Malcolm",
-   "stars": 2648,
-   "forks": 473,
-   "pushed": "2026-12-04",
+   "stars": 2664,
+   "forks": 479,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4555,8 +4555,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4565,8 +4565,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4575,16 +4575,16 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "ics-ot/nist-sp-800-82-rev-3-guide-to-ot-security": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 503,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -4594,8 +4594,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4604,8 +4604,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4614,8 +4614,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4623,19 +4623,19 @@
  "ics-ot/pymodbus": {
   "repo": {
    "name": "pymodbus-dev/pymodbus",
-   "stars": 2813,
-   "forks": 1088,
-   "pushed": "2026-12-02",
+   "stars": 2822,
+   "forks": 1093,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4644,8 +4644,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4654,7 +4654,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4663,17 +4663,17 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "offensive/aircrack-ng": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 403,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -4688,13 +4688,13 @@
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -4703,8 +4703,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4718,13 +4718,13 @@
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4738,13 +4738,13 @@
    "archived": false,
    "license": "mit",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -4753,8 +4753,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4763,38 +4763,38 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "offensive/apisec-university": {
   "link": {
-   "status": "dead",
-   "code": 402,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-02",
-   "fails": 1
+   "status": "live",
+   "code": 200,
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
+   "fails": 0
   },
   "health": "unknown"
  },
  "offensive/apk-mitm": {
   "repo": {
    "name": "niklashigi/apk-mitm",
-   "stars": 5150,
-   "forks": 438,
+   "stars": 5155,
+   "forks": 437,
    "pushed": "2024-07-24",
    "archived": false,
    "license": "mit",
    "language": "TypeScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -4802,19 +4802,19 @@
  "offensive/apkleaks": {
   "repo": {
    "name": "dwisiswant0/apkleaks",
-   "stars": 6409,
-   "forks": 605,
+   "stars": 6416,
+   "forks": 607,
    "pushed": "2025-08-20",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4822,19 +4822,19 @@
  "offensive/arjun": {
   "repo": {
    "name": "s0md3v/Arjun",
-   "stars": 6464,
-   "forks": 874,
+   "stars": 6473,
+   "forks": 872,
    "pushed": "2025-02-20",
    "archived": false,
    "license": "agpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4848,13 +4848,13 @@
    "archived": false,
    "license": "other",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4863,8 +4863,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4878,13 +4878,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4893,8 +4893,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4903,8 +4903,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4918,13 +4918,13 @@
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -4933,8 +4933,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -4943,38 +4943,38 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained",
   "repo": {
    "name": "caido/caido",
-   "stars": 2769,
+   "stars": 2778,
    "forks": 155,
-   "pushed": "2026-11-27",
+   "pushed": "2026-12-14",
    "archived": false,
    "license": null,
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   }
  },
  "offensive/certipy": {
   "repo": {
    "name": "ly4k/Certipy",
-   "stars": 3756,
-   "forks": 501,
+   "stars": 3765,
+   "forks": 506,
    "pushed": "2026-07-30",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -4982,19 +4982,19 @@
  "offensive/chipsec": {
   "repo": {
    "name": "chipsec/chipsec",
-   "stars": 3335,
-   "forks": 625,
-   "pushed": "2026-12-07",
+   "stars": 3342,
+   "forks": 626,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "gpl-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5003,8 +5003,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5012,19 +5012,19 @@
  "offensive/coercer": {
   "repo": {
    "name": "p0dalirius/Coercer",
-   "stars": 2362,
+   "stars": 2367,
    "forks": 227,
-   "pushed": "2026-04-24",
+   "pushed": "2026-12-03",
    "archived": false,
    "license": "gpl-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5033,8 +5033,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5043,8 +5043,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5052,19 +5052,19 @@
  "offensive/dalfox": {
   "repo": {
    "name": "hahwul/dalfox",
-   "stars": 5427,
-   "forks": 596,
-   "pushed": "2026-12-05",
+   "stars": 5466,
+   "forks": 598,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "mit",
    "language": "Rust",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5078,13 +5078,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5092,19 +5092,19 @@
  "offensive/dnsx": {
   "repo": {
    "name": "projectdiscovery/dnsx",
-   "stars": 2937,
-   "forks": 340,
-   "pushed": "2026-12-04",
+   "stars": 2942,
+   "forks": 343,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5113,8 +5113,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5128,13 +5128,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "PHP",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5148,13 +5148,13 @@
    "archived": false,
    "license": null,
    "language": "CMake",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5162,19 +5162,19 @@
  "offensive/ffuf": {
   "repo": {
    "name": "ffuf/ffuf",
-   "stars": 17145,
-   "forks": 1647,
+   "stars": 17182,
+   "forks": 1651,
    "pushed": "2026-09-26",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5183,8 +5183,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5192,19 +5192,19 @@
  "offensive/frida": {
   "repo": {
    "name": "frida/frida",
-   "stars": 23130,
-   "forks": 2403,
-   "pushed": "2026-12-03",
+   "stars": 23218,
+   "forks": 2415,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "other",
    "language": "Meson",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5213,8 +5213,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5222,19 +5222,19 @@
  "offensive/gau": {
   "repo": {
    "name": "lc/gau",
-   "stars": 5192,
-   "forks": 532,
+   "stars": 5217,
+   "forks": 534,
    "pushed": "2026-10-12",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5242,19 +5242,19 @@
  "offensive/goad-game-of-active-directory": {
   "repo": {
    "name": "Orange-Cyberdefense/GOAD",
-   "stars": 8709,
-   "forks": 1206,
+   "stars": 8763,
+   "forks": 1212,
    "pushed": "2026-10-23",
    "archived": false,
    "license": "gpl-3.0",
    "language": "PowerShell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5268,13 +5268,13 @@
    "archived": false,
    "license": "other",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5283,8 +5283,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5293,8 +5293,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5303,8 +5303,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5313,8 +5313,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5323,8 +5323,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5333,8 +5333,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5348,13 +5348,13 @@
    "archived": true,
    "license": "gpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "archived"
@@ -5363,8 +5363,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5378,13 +5378,13 @@
    "archived": false,
    "license": "mit",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5398,13 +5398,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5412,19 +5412,19 @@
  "offensive/httpx": {
   "repo": {
    "name": "projectdiscovery/httpx",
-   "stars": 10695,
-   "forks": 1151,
-   "pushed": "2026-12-04",
+   "stars": 10743,
+   "forks": 1154,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5432,19 +5432,19 @@
  "offensive/impacket": {
   "repo": {
    "name": "fortra/impacket",
-   "stars": 16369,
-   "forks": 4005,
-   "pushed": "2026-12-02",
+   "stars": 16386,
+   "forks": 4019,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5458,13 +5458,13 @@
    "archived": true,
    "license": "apache-2.0",
    "language": "Kotlin",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "archived"
@@ -5472,19 +5472,19 @@
  "offensive/interactsh": {
   "repo": {
    "name": "projectdiscovery/interactsh",
-   "stars": 4685,
-   "forks": 495,
-   "pushed": "2026-12-07",
+   "stars": 4701,
+   "forks": 494,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5493,8 +5493,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5503,8 +5503,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5513,8 +5513,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5522,19 +5522,19 @@
  "offensive/jhaddix-tbhm": {
   "repo": {
    "name": "jhaddix/tbhm",
-   "stars": 4426,
+   "stars": 4427,
    "forks": 827,
    "pushed": "2023-08-01",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5543,8 +5543,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5552,19 +5552,19 @@
  "offensive/jsluice": {
   "repo": {
    "name": "BishopFox/jsluice",
-   "stars": 1983,
-   "forks": 163,
+   "stars": 1989,
+   "forks": 164,
    "pushed": "2024-05-22",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5578,13 +5578,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5592,19 +5592,19 @@
  "offensive/katana": {
   "repo": {
    "name": "projectdiscovery/katana",
-   "stars": 17939,
-   "forks": 1261,
-   "pushed": "2026-12-04",
+   "stars": 17992,
+   "forks": 1269,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5612,19 +5612,19 @@
  "offensive/kingofbugbountytips": {
   "repo": {
    "name": "KingOfBugbounty/KingOfBugBountyTips",
-   "stars": 5607,
-   "forks": 988,
-   "pushed": "2026-10-21",
+   "stars": 5613,
+   "forks": 992,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": null,
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5632,19 +5632,19 @@
  "offensive/kiterunner": {
   "repo": {
    "name": "assetnote/kiterunner",
-   "stars": 3313,
-   "forks": 354,
+   "stars": 3322,
+   "forks": 349,
    "pushed": "2026-07-10",
    "archived": false,
    "license": "agpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5652,19 +5652,19 @@
  "offensive/ligolo-ng": {
   "repo": {
    "name": "nicocha30/ligolo-ng",
-   "stars": 5219,
-   "forks": 508,
-   "pushed": "2026-09-26",
+   "stars": 5238,
+   "forks": 509,
+   "pushed": "2026-12-04",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5678,13 +5678,13 @@
    "archived": false,
    "license": "other",
    "language": "Ruby",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5693,8 +5693,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5708,13 +5708,13 @@
    "archived": false,
    "license": null,
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5722,19 +5722,19 @@
  "offensive/mobsf": {
   "repo": {
    "name": "MobSF/Mobile-Security-Framework-MobSF",
-   "stars": 22419,
-   "forks": 3849,
-   "pushed": "2026-12-02",
+   "stars": 22498,
+   "forks": 3860,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5748,13 +5748,13 @@
    "archived": false,
    "license": "other",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5762,19 +5762,19 @@
  "offensive/naabu": {
   "repo": {
    "name": "projectdiscovery/naabu",
-   "stars": 6434,
-   "forks": 755,
-   "pushed": "2026-12-07",
+   "stars": 6450,
+   "forks": 763,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5782,19 +5782,19 @@
  "offensive/nahamsec-beginner-bug-bounty-resources": {
   "repo": {
    "name": "nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters",
-   "stars": 12376,
-   "forks": 2055,
+   "stars": 12387,
+   "forks": 2053,
    "pushed": "2024-07-23",
    "archived": false,
    "license": null,
    "language": null,
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -5808,13 +5808,13 @@
    "archived": false,
    "license": "bsd-2-clause",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5823,8 +5823,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5832,19 +5832,19 @@
  "offensive/nikto": {
   "repo": {
    "name": "sullo/nikto",
-   "stars": 10901,
-   "forks": 1490,
-   "pushed": "2026-11-15",
+   "stars": 10920,
+   "forks": 1492,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "other",
    "language": "Perl",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5853,8 +5853,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5863,8 +5863,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5872,19 +5872,19 @@
  "offensive/nuclei": {
   "repo": {
    "name": "projectdiscovery/nuclei",
-   "stars": 33626,
-   "forks": 4118,
-   "pushed": "2026-12-07",
+   "stars": 33784,
+   "forks": 4106,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5892,19 +5892,19 @@
  "offensive/objection": {
   "repo": {
    "name": "sensepost/objection",
-   "stars": 9497,
-   "forks": 1011,
+   "stars": 9560,
+   "forks": 1015,
    "pushed": "2026-10-27",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5913,8 +5913,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5923,8 +5923,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5938,13 +5938,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5953,8 +5953,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5962,19 +5962,19 @@
  "offensive/owasp-juice-shop": {
   "repo": {
    "name": "juice-shop/juice-shop",
-   "stars": 14575,
-   "forks": 21155,
-   "pushed": "2026-11-28",
+   "stars": 14707,
+   "forks": 21337,
+   "pushed": "2026-12-08",
    "archived": false,
    "license": "mit",
    "language": "TypeScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -5983,8 +5983,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -5998,13 +5998,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -6012,19 +6012,19 @@
  "offensive/owasp-mastg-on-github": {
   "repo": {
    "name": "OWASP/mastg",
-   "stars": 13399,
-   "forks": 2866,
-   "pushed": "2026-12-04",
+   "stars": 13410,
+   "forks": 2870,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "cc-by-sa-4.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6033,8 +6033,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6043,8 +6043,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6053,8 +6053,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6062,19 +6062,19 @@
  "offensive/payloadsallthethings": {
   "repo": {
    "name": "swisskyrepo/PayloadsAllTheThings",
-   "stars": 83003,
-   "forks": 17626,
-   "pushed": "2026-10-30",
+   "stars": 83399,
+   "forks": 17656,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6082,19 +6082,19 @@
  "offensive/peass-ng-linpeas-winpeas": {
   "repo": {
    "name": "peass-ng/PEASS-ng",
-   "stars": 20927,
-   "forks": 3418,
-   "pushed": "2026-12-02",
+   "stars": 20977,
+   "forks": 3423,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "other",
    "language": "C#",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6103,8 +6103,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6113,8 +6113,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6123,17 +6123,17 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
  },
  "offensive/phirojshah-bug-bounty-methodology-2025": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 403,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -6141,9 +6141,9 @@
  },
  "offensive/phirojshah-bug-hunting-methodology": {
   "link": {
-   "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
+   "status": "blocked",
+   "code": 403,
+   "checked": "2026-12-16",
    "last_ok": "2026-12-08",
    "fails": 0
   },
@@ -6152,19 +6152,19 @@
  "offensive/pingcastle": {
   "repo": {
    "name": "netwrix/pingcastle",
-   "stars": 3017,
+   "stars": 3025,
    "forks": 354,
    "pushed": "2026-11-05",
    "archived": false,
    "license": "other",
    "language": "C#",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6173,8 +6173,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6183,8 +6183,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6193,8 +6193,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6203,8 +6203,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6212,19 +6212,19 @@
  "offensive/pwntools": {
   "repo": {
    "name": "Gallopsled/pwntools",
-   "stars": 13915,
-   "forks": 1889,
-   "pushed": "2026-11-25",
+   "stars": 13929,
+   "forks": 1890,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6233,8 +6233,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6242,19 +6242,19 @@
  "offensive/reconftw": {
   "repo": {
    "name": "six2dez/reconftw",
-   "stars": 8323,
-   "forks": 1264,
-   "pushed": "2026-10-29",
+   "stars": 8462,
+   "forks": 1278,
+   "pushed": "2026-11-30",
    "archived": false,
    "license": "mit",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6263,8 +6263,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6273,8 +6273,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6288,13 +6288,13 @@
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6308,13 +6308,13 @@
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6323,8 +6323,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6332,19 +6332,19 @@
  "offensive/rubeus": {
   "repo": {
    "name": "GhostPack/Rubeus",
-   "stars": 5252,
-   "forks": 913,
+   "stars": 5262,
+   "forks": 910,
    "pushed": "2026-05-21",
    "archived": false,
    "license": "other",
    "language": "C#",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6352,19 +6352,19 @@
  "offensive/seclists": {
   "repo": {
    "name": "danielmiessler/SecLists",
-   "stars": 75078,
-   "forks": 25203,
-   "pushed": "2026-12-01",
+   "stars": 75305,
+   "forks": 25208,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "mit",
    "language": "PHP",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6373,8 +6373,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6382,19 +6382,19 @@
  "offensive/sliver": {
   "repo": {
    "name": "BishopFox/sliver",
-   "stars": 12499,
-   "forks": 1711,
-   "pushed": "2026-12-05",
+   "stars": 12541,
+   "forks": 1721,
+   "pushed": "2026-12-13",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6402,19 +6402,19 @@
  "offensive/social-engineer-toolkit-set": {
   "repo": {
    "name": "trustedsec/social-engineer-toolkit",
-   "stars": 15548,
+   "stars": 15560,
    "forks": 3434,
    "pushed": "2026-06-04",
    "archived": false,
    "license": null,
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6428,13 +6428,13 @@
    "archived": false,
    "license": "other",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6442,19 +6442,19 @@
  "offensive/subzy": {
   "repo": {
    "name": "PentestPad/subzy",
-   "stars": 1619,
-   "forks": 205,
+   "stars": 1622,
+   "forks": 204,
    "pushed": "2024-09-10",
    "archived": false,
    "license": "gpl-2.0",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "stale"
@@ -6462,19 +6462,19 @@
  "offensive/thc-hydra": {
   "repo": {
    "name": "vanhauser-thc/thc-hydra",
-   "stars": 12640,
-   "forks": 2722,
+   "stars": 12674,
+   "forks": 2727,
    "pushed": "2026-11-27",
    "archived": true,
    "license": "agpl-3.0",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "archived"
@@ -6483,8 +6483,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6493,8 +6493,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6503,8 +6503,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6512,19 +6512,19 @@
  "offensive/vampi": {
   "repo": {
    "name": "erev0s/VAmPI",
-   "stars": 1362,
-   "forks": 623,
-   "pushed": "2026-04-07",
+   "stars": 1364,
+   "forks": 632,
+   "pushed": "2026-12-09",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6532,19 +6532,19 @@
  "offensive/waymore": {
   "repo": {
    "name": "xnl-h4ck3r/waymore",
-   "stars": 2813,
-   "forks": 299,
+   "stars": 2828,
+   "forks": 301,
    "pushed": "2026-06-11",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6553,8 +6553,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6563,8 +6563,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6578,13 +6578,13 @@
    "archived": false,
    "license": "apache-2.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6593,8 +6593,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6602,19 +6602,19 @@
  "reverse-engineering/androguard": {
   "repo": {
    "name": "androguard/androguard",
-   "stars": 6476,
-   "forks": 1175,
+   "stars": 6487,
+   "forks": 1176,
    "pushed": "2026-10-25",
    "archived": false,
    "license": "apache-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6623,8 +6623,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6638,13 +6638,13 @@
    "archived": false,
    "license": "other",
    "language": "YARA",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6653,8 +6653,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6663,8 +6663,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6673,8 +6673,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6683,8 +6683,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6692,19 +6692,19 @@
  "reverse-engineering/binwalk": {
   "repo": {
    "name": "ReFirmLabs/binwalk",
-   "stars": 14757,
-   "forks": 1897,
+   "stars": 14780,
+   "forks": 1904,
    "pushed": "2026-08-11",
    "archived": false,
    "license": "mit",
    "language": "Rust",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6712,19 +6712,19 @@
  "reverse-engineering/bytecode-viewer": {
   "repo": {
    "name": "Konloch/bytecode-viewer",
-   "stars": 15727,
+   "stars": 15731,
    "forks": 1304,
    "pushed": "2026-10-30",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6733,8 +6733,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6743,8 +6743,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6753,8 +6753,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6762,19 +6762,19 @@
  "reverse-engineering/detect-it-easy": {
   "repo": {
    "name": "horsicq/Detect-It-Easy",
-   "stars": 12050,
-   "forks": 1014,
-   "pushed": "2026-12-02",
+   "stars": 12132,
+   "forks": 1021,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "mit",
    "language": "JavaScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6782,19 +6782,19 @@
  "reverse-engineering/dnspyex": {
   "repo": {
    "name": "dnSpyEx/dnSpy",
-   "stars": 11594,
-   "forks": 812,
-   "pushed": "2026-11-21",
+   "stars": 11635,
+   "forks": 815,
+   "pushed": "2026-12-04",
    "archived": false,
    "license": "gpl-3.0",
    "language": "C#",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6802,19 +6802,19 @@
  "reverse-engineering/emba": {
   "repo": {
    "name": "e-m-b-a/emba",
-   "stars": 3797,
-   "forks": 355,
-   "pushed": "2026-12-04",
+   "stars": 3802,
+   "forks": 357,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Shell",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6822,19 +6822,19 @@
  "reverse-engineering/firmae": {
   "repo": {
    "name": "pr0v3rbs/FirmAE",
-   "stars": 982,
+   "stars": 985,
    "forks": 160,
    "pushed": "2026-06-24",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6843,8 +6843,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6858,13 +6858,13 @@
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6872,19 +6872,19 @@
  "reverse-engineering/ghidra": {
   "repo": {
    "name": "NationalSecurityAgency/ghidra",
-   "stars": 102194,
-   "forks": 11657,
-   "pushed": "2026-12-04",
+   "stars": 102839,
+   "forks": 11764,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "apache-2.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6893,8 +6893,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6903,8 +6903,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6912,19 +6912,19 @@
  "reverse-engineering/ilspy": {
   "repo": {
    "name": "icsharpcode/ILSpy",
-   "stars": 27280,
-   "forks": 3863,
-   "pushed": "2026-12-06",
+   "stars": 27336,
+   "forks": 3865,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "mit",
    "language": "C#",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6932,19 +6932,19 @@
  "reverse-engineering/imhex": {
   "repo": {
    "name": "WerWolv/ImHex",
-   "stars": 56204,
-   "forks": 2662,
-   "pushed": "2026-12-06",
+   "stars": 56325,
+   "forks": 2669,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "gpl-2.0",
    "language": "C++",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6952,19 +6952,19 @@
  "reverse-engineering/jadx": {
   "repo": {
    "name": "skylot/jadx",
-   "stars": 52179,
-   "forks": 5999,
-   "pushed": "2026-11-25",
+   "stars": 52334,
+   "forks": 6009,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "apache-2.0",
    "language": "Java",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -6973,8 +6973,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6983,8 +6983,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -6993,8 +6993,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7003,8 +7003,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7013,8 +7013,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7028,13 +7028,13 @@
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7043,8 +7043,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7052,19 +7052,19 @@
  "reverse-engineering/reflutter": {
   "repo": {
    "name": "Impact-I/reFlutter",
-   "stars": 2823,
-   "forks": 296,
-   "pushed": "2026-10-24",
+   "stars": 2822,
+   "forks": 298,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "gpl-3.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7073,8 +7073,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7083,8 +7083,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7093,8 +7093,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7102,19 +7102,19 @@
  "reverse-engineering/uefitool": {
   "repo": {
    "name": "LongSoft/UEFITool",
-   "stars": 5833,
-   "forks": 767,
-   "pushed": "2026-12-06",
+   "stars": 5852,
+   "forks": 768,
+   "pushed": "2026-12-14",
    "archived": false,
    "license": "bsd-2-clause",
    "language": "C",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7123,8 +7123,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7133,8 +7133,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7143,8 +7143,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7153,8 +7153,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7163,8 +7163,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7173,8 +7173,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7183,8 +7183,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7193,8 +7193,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7203,8 +7203,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7213,8 +7213,8 @@
   "link": {
    "status": "dead",
    "code": 0,
-   "checked": "2026-12-08",
-   "fails": 6
+   "checked": "2026-12-16",
+   "fails": 7
   },
   "health": "broken"
  },
@@ -7222,8 +7222,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7232,8 +7232,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7242,8 +7242,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7252,8 +7252,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7262,8 +7262,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7272,8 +7272,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7282,8 +7282,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7292,8 +7292,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7301,19 +7301,19 @@
  "threat-intel/misp": {
   "repo": {
    "name": "MISP/MISP",
-   "stars": 6756,
-   "forks": 1700,
-   "pushed": "2026-12-08",
+   "stars": 6784,
+   "forks": 1709,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "agpl-3.0",
    "language": "PHP",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7322,8 +7322,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7332,8 +7332,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7341,19 +7341,19 @@
  "threat-intel/opencti": {
   "repo": {
    "name": "OpenCTI-Platform/opencti",
-   "stars": 10487,
-   "forks": 1540,
-   "pushed": "2026-12-03",
+   "stars": 10538,
+   "forks": 1553,
+   "pushed": "2026-12-10",
    "archived": false,
    "license": "other",
    "language": "TypeScript",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7362,8 +7362,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7372,8 +7372,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7381,19 +7381,19 @@
  "threat-intel/owasp-amass": {
   "repo": {
    "name": "owasp-amass/amass",
-   "stars": 15593,
-   "forks": 2224,
-   "pushed": "2026-12-04",
+   "stars": 15625,
+   "forks": 2228,
+   "pushed": "2026-12-11",
    "archived": false,
    "license": "other",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7402,8 +7402,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7411,19 +7411,19 @@
  "threat-intel/sherlock": {
   "repo": {
    "name": "sherlock-project/sherlock",
-   "stars": 121873,
-   "forks": 13798,
-   "pushed": "2026-12-07",
+   "stars": 123043,
+   "forks": 13948,
+   "pushed": "2026-12-15",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7432,7 +7432,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "last_ok": "2026-11-14",
    "fails": 0
   },
@@ -7441,19 +7441,19 @@
  "threat-intel/spiderfoot": {
   "repo": {
    "name": "smicallef/spiderfoot",
-   "stars": 25233,
-   "forks": 4218,
+   "stars": 25568,
+   "forks": 4271,
    "pushed": "2026-04-13",
    "archived": false,
    "license": "mit",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7462,8 +7462,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7471,19 +7471,19 @@
  "threat-intel/subfinder": {
   "repo": {
    "name": "projectdiscovery/subfinder",
-   "stars": 14938,
-   "forks": 1684,
-   "pushed": "2026-12-07",
+   "stars": 14945,
+   "forks": 1686,
+   "pushed": "2026-12-08",
    "archived": false,
    "license": "mit",
    "language": "Go",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7492,8 +7492,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7502,8 +7502,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7511,9 +7511,9 @@
  "threat-intel/the-pyramid-of-pain": {
   "link": {
    "status": "live",
-   "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "code": 204,
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7522,8 +7522,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7531,19 +7531,19 @@
  "threat-intel/theharvester": {
   "repo": {
    "name": "laramies/theHarvester",
-   "stars": 18550,
-   "forks": 2781,
-   "pushed": "2026-12-04",
+   "stars": 18651,
+   "forks": 2800,
+   "pushed": "2026-12-12",
    "archived": false,
    "license": "gpl-2.0",
    "language": "Python",
-   "checked": "2026-12-08"
+   "checked": "2026-12-16"
   },
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "maintained"
@@ -7552,8 +7552,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7562,7 +7562,7 @@
   "link": {
    "status": "blocked",
    "code": 403,
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
@@ -7571,8 +7571,8 @@
   "link": {
    "status": "live",
    "code": 200,
-   "checked": "2026-12-08",
-   "last_ok": "2026-12-08",
+   "checked": "2026-12-16",
+   "last_ok": "2026-12-16",
    "fails": 0
   },
   "health": "unknown"
