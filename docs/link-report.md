@@ -2,7 +2,7 @@
 
 # Link & maintenance report
 
-Checked 2026-12-16. 1 dead links · 5 archived projects · 19 projects without a push in 2+ years.
+Checked 2026-12-22. 2 dead links · 5 archived projects · 19 projects without a push in 2+ years.
 
 Links that fail on two weekly checks in a row are marked *broken* on the website. Please fix the URL or mark the resource `status: archived`.
 
@@ -10,7 +10,8 @@ Links that fail on two weekly checks in a row are marked *broken* on the website
 
 | Resource | URL | HTTP | Failed checks |
 |---|---|---|---|
-| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 7 |
+| `career/picoctf` | https://picoctf.org/ | no response | 1 |
+| `threat-intel/eg-cert-egypt` | https://www.egcert.eg/ | no response | 8 |
 
 ## Archived repositories
 
